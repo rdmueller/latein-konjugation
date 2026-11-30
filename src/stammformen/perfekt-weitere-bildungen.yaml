@@ -224,7 +224,7 @@ blocks:
         task: Was steht im Heft des Großvaters? Übersetze ins Deutsche.
         languages: { source: de, target: la }
         direction: to-source
-        form: { punctuation: ok, case: ok, accents: ok }
+        form: { punctuation: ok, case: ok }
         items:
           - source: (Der Großvater|Opa) (kam|ist gekommen) und (lachte|hat gelacht).
             target: Avus vēnit et rīsit.

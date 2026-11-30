@@ -1,0 +1,231 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Stammformen: vier Formen, ein Verb"
+description: Die Stammformen eines Verbs nennen und aus einer Verbform die Grundform erschließen.
+competencies: [stammformen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Nicht im Wörterbuch?
+    blocks:
+      - type: text
+        text: |
+          Tullia liest im Heft des Großvaters „mīsērunt“ und sucht das Wort in der Wörterliste.
+
+          **Tullia:** „Unter mīs… steht nichts!“
+
+          **Großvater:** „Natürlich nicht. Gesucht wird unter der 1. Person Singular Präsens. Dafür lernt man die
+          Stammformen.“
+
+          Auf der Seite davor hast du gesehen, wie verschieden Perfektstämme aussehen. Nach dieser Seite kannst du die
+          Stammformen eines Verbs nennen und von einer Form zur Grundform zurückfinden.
+      - type: single-choice
+        id: unter-welchem-wort
+        text: "mīsērunt heißt „sie haben geschickt“. Unter welchem Wort steht es in der Wörterliste?"
+        options:
+          - text: mīsō
+            correct: false
+            info: Ein Verb mīsō gibt es nicht. mīs- ist nur der Perfektstamm.
+          - text: mittō
+            correct: true
+            info: "mittō (ich schicke) ist die 1. Person Singular Präsens; dahinter stehen mittere, mīsī, missum."
+          - text: mīsērunt
+            correct: false
+            info: Eine Wörterliste nennt keine Personalformen wie mīsērunt, sondern die Stammformen.
+        explanation: In Wörterlisten steht ein Verb unter der 1. Person Singular Präsens, gefolgt von den anderen Stammformen.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – vier Stammformen
+    blocks:
+      - type: text
+        text: |
+          Die **Stammformen** sind die Formen, die du von einem Verb auswendig lernst. Aus ihnen baust du alle anderen:
+
+          1. **1. Person Singular Präsens** (dūcō): Sie zeigt den Präsensstamm.
+          2. **Infinitiv** (dūcere): Er zeigt die Konjugationsgruppe.
+          3. **1. Person Singular Perfekt** (dūxī): Sie zeigt den Perfektstamm.
+          4. Die vierte Form (ductum) brauchst du später.
+
+          Für den Weg zurück gehst du rückwärts: Endung abtrennen, den Stamm in den Stammformen suchen, die Grundform
+          ablesen. dūxērunt → dūx- → dūcō, dūcere, dūxī → Grundform dūcere.
+      - type: figure
+        image: images/baukasten-stammformen.svg
+        alt: "Die Stammformen von dūcere aus Steinen: dūc und ō; dūc, e und re; dūx und ī mit unterstrichenem x; darunter ohne Steine: ductum – brauchst du später."
+        caption: Die ersten beiden Stammformen zeigen den blauen Präsensstamm, die dritte den gestreiften Perfektstamm.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Stammformen der Verben aus den Beispielen
+        header: [Präsens und Infinitiv, Perfekt und 4. Form]
+        rows:
+          - ["dūcō, dūcere", "dūxī, ductum"]
+          - ["veniō, venīre", "vēnī, ventum"]
+          - ["vocō, vocāre", "vocāvī, vocātum"]
+          - ["currō, currere", "cucurrī, cursum"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Vom Perfektstamm kommst du nicht immer durch Raten zum Präsens: mīs- gehört zu mittō, cēp- zu capiō. Darum
+              lernst du die Stammformen zusammen.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Ab jetzt stehen die Verben wie in Wörterlisten mit allen vier Stammformen.
+      - type: vocabulary
+        caption: Verben mit Stammformen
+        languages: { source: de, target: la }
+        entries:
+          - target: mittō
+            source: schicken
+            forms: [mittere, mīsī, missum]
+          - target: legō
+            source: lesen
+            forms: [legere, lēgī, lēctum]
+          - target: videō
+            source: sehen
+            forms: [vidēre, vīdī, vīsum]
+          - target: agō
+            source: tun, handeln
+            forms: [agere, ēgī, āctum]
+          - target: dō
+            source: geben
+            forms: [dare, dedī, datum]
+          - target: capiō
+            source: fangen, nehmen
+            forms: [capere, cēpī, captum]
+          - target: maneō
+            source: bleiben
+            forms: [manēre, mānsī, mānsum]
+          - target: scrībō
+            source: schreiben
+            forms: [scrībere, scrīpsī, scrīptum]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: weg-zurueck
+        text: Wie findest du die Grundform von legērunt?
+        options:
+          - text: "Endung -ērunt abtrennen, -re anhängen: lēgere."
+            correct: false
+            info: lēg- ist der Perfektstamm. Mit -re entsteht keine echte Form.
+          - text: "Endung -ērunt abtrennen, lēg- in den Stammformen suchen: legō, legere, lēgī – also legere."
+            correct: true
+            info: "So gehst du rückwärts: Endung weg, Stamm suchen, Grundform ablesen."
+          - text: "Das ē in -ērunt zeigt die e-Konjugation: legēre."
+            correct: false
+            info: Das ē gehört zur Perfekt-Endung -ērunt, nicht zum Stamm.
+        explanation: Aus einer Perfektform findest du die Grundform über den Perfektstamm in den Stammformen.
+
+      - type: matching
+        id: grundform-finden
+        text: Zu welcher Grundform gehört die Form? Ordne zu.
+        pairs:
+          - { left: cēpērunt, right: capere }
+          - { left: dedistī, right: dare }
+          - { left: ēgistis, right: agere }
+          - { left: vīdit, right: vidēre }
+          - { left: mīsī, right: mittere }
+        distractors: [dūcere, manēre, venīre]
+        explanation: "Trenne die Endung ab und suche den Perfektstamm in den Stammformen: cēp- → capiō, ded- → dō, ēg- → agō, vīd- → videō, mīs- → mittō."
+
+      - type: true-false
+        id: perfektstamm-raten
+        text: Aus dem Perfektstamm kann man die Grundform immer sicher erraten.
+        answer: false
+        hint: Vergleiche mīs- mit mittere und cēp- mit capere.
+        explanation: "Manche Perfektstämme sehen dem Präsens kaum ähnlich. Nur die Stammformen zeigen sicher, wozu sie gehören."
+
+      - type: vue-component
+        id: stammformen-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue die Perfektform „sie haben gelesen“ (legō, legere, lēgī, lēctum)."
+              teile: [{ art: perfektstamm, text: lēg }, { art: endung, text: ērunt }]
+              wahl: [[leg, lēg], [ērunt, istis]]
+              regeln: &regeln-sf
+                - "Das Perfekt baut auf dem Perfektstamm auf: Er steht in der 3. Stammform vor dem ‑ī."
+                - "Die Perfekt-Endungen: ‑ī, ‑istī, ‑it, ‑imus, ‑istis, ‑ērunt."
+            - modus: bauen
+              auftrag: "Baue die Perfektform „wir haben gesehen“ (videō, vidēre, vīdī, vīsum)."
+              teile: [{ art: perfektstamm, text: vīd }, { art: endung, text: imus }]
+              wahl: [[vīd, vid], [istis, imus]]
+              regeln: *regeln-sf
+            - modus: bauen
+              auftrag: "Baue die Perfektform „du hast geschickt“ (mittō, mittere, mīsī, missum)."
+              teile: [{ art: perfektstamm, text: mīs }, { art: endung, text: istī }]
+              wahl: [[mitt, mīs], [istī, it]]
+              regeln: *regeln-sf
+            - modus: bauen
+              auftrag: "Baue die Perfektform „er hat genommen“ (capiō, capere, cēpī, captum)."
+              teile: [{ art: perfektstamm, text: cēp }, { art: endung, text: it }]
+              wahl: [[cēp, cap], [imus, it]]
+              regeln: *regeln-sf
+        examples:
+          accepted: [{ answer: [lēg, ērunt], seed: 1 }, { answer: [vīd, imus], seed: 2 }]
+          rejected: [{ answer: [leg, ērunt], seed: 1 }, { answer: [vid, imus], seed: 2 }]
+
+      - type: language-task
+        id: dritte-stammform
+        task: Ergänze die 3. Stammform (Perfekt). Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok, punctuation: ok }
+        items:
+          - cue: "agō, agere, …"
+            target: ēgī
+            mistakes:
+              - answer: agī
+                message: "agere hat ein Dehnungsperfekt mit anderem Vokal: Schau in die Stammformen."
+          - cue: "maneō, manēre, …"
+            target: mānsī
+            mistakes:
+              - answer: manuī
+                message: "manēre gehört zur e-Konjugation, hat aber kein u-Perfekt, sondern ein s-Perfekt."
+          - cue: "dō, dare, …"
+            target: dedī
+            mistakes:
+              - answer: dāvī
+                message: "dare hat kein v-Perfekt, sondern ein Reduplikationsperfekt."
+          - cue: "scrībō, scrībere, …"
+            target: scrīpsī
+            mistakes:
+              - answer: scrībsī
+                message: "Vor s wird das b zu p."
+
+      - type: language-task
+        id: grundform-schreiben
+        task: Schreib die Grundform (Infinitiv) zu der Form. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok, punctuation: ok }
+        items:
+          - cue: dedērunt
+            target: dare
+            mistakes:
+              - answer: dedere
+                message: "ded- ist der Perfektstamm. Die Grundform steht in den Stammformen: dō, …"
+          - cue: ēgimus
+            target: agere
+            mistakes:
+              - answer: ēgere
+                message: "ēg- ist der Perfektstamm. Die Grundform steht in den Stammformen: agō, …"
+          - cue: cēpistis
+            target: capere
+            mistakes:
+              - answer: cēpere
+                message: "cēp- ist der Perfektstamm. Die Grundform steht in den Stammformen: capiō, …"
+
+      - type: text
+        text: Als Nächstes geht es in die Vorvergangenheit – was vor einer vergangenen Handlung schon geschehen war.

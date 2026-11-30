@@ -217,7 +217,7 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Bilder: Merkmal-Unterstreichung im Perfektstamm, Baukasten-Bilder für Kapitel 3/4, Zeitleiste mit Vorvergangenheit und historischem Präsens (ich, kein Sub-Agent)
 - [x] Seite stammformen/perfekt-weitere-bildungen (Musterseite): s-, Dehnungs-, Reduplikations- und Stammperfekt erkennen (ich)
-- [ ] Seite stammformen/stammformen: vier Stammformen nennen, Grundform aus einer Form erschließen (ich)
+- [x] Seite stammformen/stammformen: vier Stammformen nennen, Grundform aus einer Form erschließen (ich)
 - [ ] Seite stammformen/plusquamperfekt: Perfektstamm + -era- + Endung, Vorvergangenheit (ich)
 - [ ] Seite stammformen/historisches-praesens: Erzählung mit historischem Präsens, Rückblick Kapitel 3 (ich)
 - [ ] Seite eigener-kopf/wiederholung: recap latein/lautgesetze (ich)
