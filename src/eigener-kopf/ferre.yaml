@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Tullia und Lucius wollen dem Großvater auf dem Forum helfen. Tullia fragt:
+          Tullia und Lucius sollen dem Großvater Wasser und Essen zum Forum bringen. Vor dem Aufbruch fragt Tullia:
 
           **Tullia:** „Quid fers?“ – „Was trägst du?“
 
@@ -133,7 +133,7 @@ blocks:
             info: "abs-tul-ērunt: Perfekt von auferre, sie haben weggetragen."
           - text: fugit
             correct: false
-            info: "fug-i-t gehört zu fugere: er flieht."
+            info: "fugit gehört zu fugere: er flieht (mit langem u, fūgit: er ist geflohen)."
           - text: īnfert
             correct: true
             info: "īn-fer-t: Präsens von īnferre, er trägt hinein – ohne Bindevokal."
@@ -212,7 +212,7 @@ blocks:
 
       - type: language-task
         id: ferre-uebersetzen
-        task: Was passiert auf dem Forum? Übersetze ins Deutsche.
+        task: Was passiert vor dem Aufbruch? Übersetze ins Deutsche.
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }

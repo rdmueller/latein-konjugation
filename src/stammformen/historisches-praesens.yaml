@@ -11,7 +11,7 @@ blocks:
         text: |
           Der Großvater erzählt eine Geschichte aus seiner Kindheit am Hafen.
 
-          **Tullia:** „Moment – eben hast du noch nāvigābat gesagt, jetzt sagst du currit. Ist das jetzt?“
+          **Tullia:** „Moment – eben hast du noch spectābat gesagt, jetzt sagst du currit. Ist das jetzt?“
 
           **Großvater:** „Nein, das war vor sechzig Jahren. Aber es war so spannend, als wäre es jetzt.“
 
@@ -59,7 +59,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: Sprich pīrāta wie „pirata“ mit langem i und a.
+        text: Sprich pīrāta mit langem i und langem erstem a; das a am Ende ist kurz.
       - type: vocabulary
         caption: Wörter der Geschichte
         languages: { source: de, target: la }
@@ -189,7 +189,7 @@ blocks:
               auftrag: "Zerlege die Form aus Satz 6 in ihre Steine: capiunt."
               teile: [{ art: stamm, text: capi }, { art: bindevokal, text: u }, { art: endung, text: nt }]
               regeln:
-                - "Gemischte Konjugation: Der Stamm reicht bis zum i (wie audi‑u‑nt)."
+                - "Gemischte Konjugation: Der Stamm reicht bis zum i (wie capi‑s); vor ‑nt steht der Bindevokal u."
                 - "Vor ‑nt steht der Bindevokal u."
                 - "Die Personalendung steht ganz am Ende."
             - modus: zerlegen
@@ -243,7 +243,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Dein Perfektstamm-Stein kennt jetzt alle Gesichter: v oder u, s, Dehnung, Verdopplung und keine Veränderung.
+          Dein Perfektstamm-Stein kennt jetzt die wichtigsten Gesichter: v oder u, s, Dehnung, Verdopplung und keine Veränderung.
           Mit den Stammformen findest du von jeder Form zur Grundform zurück. Auf der Zeitleiste liegen jetzt das
           Plusquamperfekt vor dem Perfekt und das historische Präsens mitten in der Vergangenheit. Im nächsten Kapitel
           triffst du Verben, die sich an keine Regel ganz halten.

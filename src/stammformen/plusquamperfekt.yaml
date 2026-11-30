@@ -224,7 +224,7 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Lucius (hatte schon geschlafen|war schon eingeschlafen).
+          - source: Lucius hatte schon geschlafen.
             target: Lūcius iam dormīverat.
             mistakes:
               - answer: Lucius schlief schon.

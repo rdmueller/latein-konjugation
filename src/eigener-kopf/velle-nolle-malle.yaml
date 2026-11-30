@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Kurz vor dem Aufbruch gibt es Streit.
+          Am nächsten Tag soll es wieder zum Forum gehen – und es gibt Streit.
 
           **Lucius:** „Ad forum īre volō!“ – „Ich will zum Forum gehen!“
 
@@ -30,7 +30,7 @@ blocks:
           - text: ich kann nicht
             correct: false
             info: „Ich kann nicht“ hieße nōn possum.
-        explanation: Wie posse steht auch velle oft mit einem Infinitiv – hier īre und manēre.
+        explanation: Wie posse stehen auch velle, nōlle und mālle oft mit einem Infinitiv – hier īre und manēre.
 
   - type: section
     id: baukasten

@@ -42,7 +42,7 @@ blocks:
           unterstrichen; eine eigene Steinart braucht es nicht:
 
           - **s-Perfekt:** Ein s kommt an den Stamm, oft versteckt: dūc-s- wird dūx- (x = c + s). Dabei ändert sich
-            der Stamm oft: b wird vor s zu p (scrīpsī), d oder t fallen weg (rīsī, mīsī).
+            der Stamm oft: b wird vor s zu p (scrīpsī), d oder t fallen weg, und der Vokal wird oft lang (rīsī, mīsī).
           - **Dehnungsperfekt:** Der Vokal im Stamm wird lang: veniō → vēnī (das i vor der Endung fällt weg).
             Manchmal ändert sich der Vokal dabei: agō → ēgī.
           - **Reduplikationsperfekt:** Vorne kommt eine Silbe dazu, die den Anfang des Stamms wiederholt, oft mit e:
@@ -145,14 +145,14 @@ blocks:
           - text: scrīpsit
             correct: true
             info: "scrīps- ist der Perfektstamm von scrībere (s-Perfekt): er hat geschrieben."
-        explanation: Alle fünf Formen enden auf -it. Nur der Stamm zeigt, ob es Präsens oder Perfekt ist.
+        explanation: Vier der fünf Formen enden auf -it. Nur der Stamm zeigt, ob es Präsens oder Perfekt ist.
 
       - type: true-false
-        id: respondit-zwei
-        text: respondit kann Präsens oder Perfekt sein.
+        id: ascendit-zwei
+        text: ascendit kann Präsens oder Perfekt sein.
         answer: true
-        hint: Vergleiche respondeō mit respondī. Ändert sich der Stamm?
-        explanation: "respondēre bildet das Perfekt ohne Stammveränderung: respondit heißt „er antwortet“ oder „er hat geantwortet“."
+        hint: Vergleiche ascendō mit ascendī. Ändert sich der Stamm?
+        explanation: "ascendere bildet das Perfekt ohne Stammveränderung: ascendit heißt „er steigt hinauf“ oder „er ist hinaufgestiegen“. Bei respondēre ist das anders: respondet (Präsens), respondit (Perfekt)."
 
       - type: vue-component
         id: perfektstamm-zerlegen
@@ -235,7 +235,11 @@ blocks:
               { accepted: [Der Großvater ist gekommen und hat gelacht], rejected: [Der Großvater kommt und lacht.] }
           - source: Tullia und Lucius antworteten (sofort|gleich).
             target: Tullia et Lūcius statim respondērunt.
-            accepted: [Tullia und Lucius haben sofort geantwortet., Tullia und Lucius haben gleich geantwortet.]
+            accepted:
+              - Tullia und Lucius haben sofort geantwortet.
+              - Tullia und Lucius haben gleich geantwortet.
+              - Sofort antworteten Tullia und Lucius.
+              - Gleich antworteten Tullia und Lucius.
             mistakes:
               - answer: Tullia und Lucius antworten sofort.
                 message: "-ērunt ist eine Perfekt-Endung: Vergangenheit."

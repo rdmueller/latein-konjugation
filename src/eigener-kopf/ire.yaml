@@ -11,9 +11,9 @@ blocks:
         text: |
           Das Wasser ist getragen. Jetzt soll es losgehen.
 
-          **Tullia:** „Ad forum eō.“ – „Ich gehe zum Forum.“
+          **Lucius:** „Ad forum eō.“ – „Ich gehe zum Forum.“
 
-          **Lucius:** „Et ego!“ – „Ich auch!“
+          **Großvater:** „Et ego!“ – „Ich auch!“
 
           Du kennst die Personalendungen und das v-Perfekt. Nach dieser Seite kannst du die Formen von īre und seinen
           Zusammensetzungen bilden und erkennen – eines der kürzesten Verben überhaupt.
@@ -35,10 +35,10 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Stamm von īre ist nur ein Vokal. Vor einem Vokal heißt er **e-**, vor einem Konsonanten **i-** (meist
-          lang): **e-ō**, **e-u-nt**, aber **ī-s**, **i-t**, **ī-mus**, **ī-tis**.
+          Der Stamm von īre ist nur ein Vokal. Im Präsens heißt er vor einem Vokal **e-**, vor einem Konsonanten **i-**
+          (meist lang): **e-ō**, **e-u-nt**, aber **ī-s**, **i-t**, **ī-mus**, **ī-tis**.
 
-          Das Imperfekt bildet īre mit **-ba-** wie die a-Konjugation: **ī-ba-m** (ich ging). Das Perfekt heißt **iī**
+          Das Imperfekt bildet īre mit **-ba-** direkt am Stamm, ohne -ē- (wie vocā-ba-m): **ī-ba-m** (ich ging). Das Perfekt hat den Stamm **i-**: **iī**
           (seltener īvī), er ist gegangen heißt **iit**, sie sind gegangen **iērunt**. Grundform: **īre**, Befehle:
           **ī! īte!** Die Stammformen: eō, īre, iī, itum.
 
@@ -47,7 +47,7 @@ blocks:
       - type: figure
         image: images/baukasten-ire.svg
         alt: "Drei Zeilen: e und ō neben ī und s; e, u und nt neben ī, ba und m; der gestreifte Perfektstamm i und ī neben ī und re."
-        caption: Der blaue Stamm ist nur e- oder ī-; die anderen Steine kennst du.
+        caption: Der blaue Stamm ist nur e- oder i-; die anderen Steine kennst du.
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: table
@@ -61,7 +61,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: e- steht vor Vokalen (eō, eunt), i- vor Konsonanten (īs, it, ībam). Das Imperfekt hat -ba-, nicht -ēba-.
+            text: Im Präsens steht e- vor Vokalen (eō, eunt), i- vor Konsonanten (īs, it); das Imperfekt ībam hat -ba-, nicht -ēba-.
 
   - type: section
     id: woerter
@@ -94,6 +94,9 @@ blocks:
             forms: [ad forum (zum Forum)]
           - target: domum
             source: nach Hause
+          - target: avus
+            source: der Großvater
+            gender: m
 
   - type: section
     id: uebung
@@ -153,7 +156,7 @@ blocks:
               auftrag: "Trenne Stamm, Bindevokal und Endung: eunt."
               teile: [{ art: stamm, text: e }, { art: bindevokal, text: u }, { art: endung, text: nt }]
               regeln: &regeln-ire
-                - "Der Stamm von īre ist nur ein Buchstabe: e‑ vor Vokal, i‑ vor Konsonant."
+                - "Der Stamm von īre ist nur ein Buchstabe: im Präsens e‑ vor Vokal, i‑ vor Konsonant."
                 - "Danach folgt, was du kennst: Bindevokal, Tempuszeichen oder gleich die Endung."
                 - "Die Personalendung steht ganz am Ende."
             - modus: zerlegen
@@ -202,12 +205,12 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Tullia und Lucius gehen zum Forum.
-            target: Tullia et Lūcius ad forum eunt.
+          - source: Lucius und der Großvater gehen zum Forum.
+            target: Lūcius et avus ad forum eunt.
             mistakes:
-              - answer: Tullia und Lucius gingen zum Forum.
+              - answer: Lucius und der Großvater gingen zum Forum.
                 message: "eunt ist Präsens."
-            examples: { accepted: [tullia und lucius gehen zum forum], rejected: [Tullia geht zum Forum.] }
+            examples: { accepted: [lucius und der großvater gehen zum forum], rejected: [Lucius geht zum Forum.] }
           - source: (Der Großvater|Opa) (ist nach Hause zurückgekehrt|kehrte nach Hause zurück|ging nach Hause zurück|ist nach Hause zurückgegangen).
             target: Avus domum rediit.
             mistakes:

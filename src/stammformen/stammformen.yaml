@@ -30,7 +30,7 @@ blocks:
             info: "mittō (ich schicke) ist die 1. Person Singular Präsens; dahinter stehen mittere, mīsī, missum."
           - text: mīsērunt
             correct: false
-            info: Eine Wörterliste nennt keine Personalformen wie mīsērunt, sondern die Stammformen.
+            info: Eine Wörterliste nennt nicht jede Personalform wie mīsērunt, sondern die Stammformen.
         explanation: In Wörterlisten steht ein Verb unter der 1. Person Singular Präsens, gefolgt von den anderen Stammformen.
 
   - type: section
@@ -75,7 +75,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: Ab jetzt stehen die Verben wie in Wörterlisten mit allen vier Stammformen.
+        text: Ab jetzt stehen die Verben wie in Wörterlisten mit ihren Stammformen, meist vier.
       - type: vocabulary
         caption: Verben mit Stammformen
         languages: { source: de, target: la }
@@ -111,7 +111,7 @@ blocks:
     blocks:
       - type: single-choice
         id: weg-zurueck
-        text: Wie findest du die Grundform von legērunt?
+        text: Wie findest du die Grundform von lēgērunt?
         options:
           - text: "Endung -ērunt abtrennen, -re anhängen: lēgere."
             correct: false
