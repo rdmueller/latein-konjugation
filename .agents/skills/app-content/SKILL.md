@@ -293,6 +293,8 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 - Check subject–verb agreement (Kongruenz) in every Latin sentence.
 - No single trick that solves all exercises of a page; exercises are not solvable by comparing letters or sounds alone.
 - An ambiguous form is never „heißt nicht X, sondern Y“: name every reading (dēfendit: Präsens oder Perfekt).
+  „Präsens = Perfekt“ only for verbs of the consonantal conjugation without stem change (dēfendit, ascendit,
+  ostendit); never respondēre (respondet / respondit) – error found in the increment-2 review.
 - Every page is understandable without its recap page.
 - Never „jeder/alle“ where exceptions exist („meist“).
 - Check every fact of the story before each sentence (who, where, what happened before).
