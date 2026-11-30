@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: { checks-pass: 1 }
+failedChecks: { checks-pass: 2 }
 ---
 
 # Plan: latein-konjugation, first version
@@ -366,7 +366,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Daten und Bilder: src/data/steine.yaml, src/data/verben.yaml (Längen aus Wiktionary), scripts/baukasten.mjs erzeugt Baukasten- und Zeitleisten-SVGs; zeigt: Steine mit Legende bei 640 px
-- [ ] Komponente Baukasten (bauen, zerlegen) mit Logikmodul und Tests; zeigt: Form aus Steinen bauen bzw. zerlegen, Rückmeldung pro Stein, Tastatur, aria-live, 360 px
+- [x] Komponente Baukasten (bauen, zerlegen) mit Logikmodul und Tests; zeigt: Form aus Steinen bauen bzw. zerlegen, Rückmeldung pro Stein, Tastatur, aria-live, 360 px
 - [ ] Musterseite praesens/personalendungen mit Wiederholungsseite praesens/wiederholung; zeigt: Einstieg, Baukasten-Bild, Wörter, mind. 4 Übungen leicht bis schwer
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix

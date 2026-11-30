@@ -35,13 +35,14 @@ const art = (id: string): Steinart => {
   return found;
 };
 
-const BREITE = 640;
+const BREITE = 440; // the drawing's own width; it is shown 640 px wide, so its letters are larger than their size
+const ANZEIGE = 640;
 const SCHRIFT = 30; // letters on stones
 const TEXT = 24; // labels
 const ZEICHEN = SCHRIFT * 0.6; // width of a letter in the monospace font
 const HOEHE = 56;
 const MONO = "DejaVu Sans Mono, Menlo, Consolas, monospace";
-const SANS = "Source Sans 3, Helvetica, Arial, sans-serif";
+const SANS = "'Source Sans 3', Helvetica, Arial, sans-serif";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
 const plain = (s: string) => s.replace(/_/g, "");
@@ -133,8 +134,8 @@ function bild(b: Bild): string {
   return svg(height, body);
 }
 
-const svg = (height: number, body: string) =>
-  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${BREITE} ${height}" width="${BREITE}" height="${height}">${defs}<rect width="${BREITE}" height="${height}" rx="12" fill="#ffffff"/>${body}</svg>\n`;
+const svg = (height: number, body: string, breite = BREITE) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${breite} ${height}" width="${ANZEIGE}" height="${Math.round((height * ANZEIGE) / breite)}">${defs}<rect width="${breite}" height="${height}" rx="12" fill="#ffffff"/>${body}</svg>\n`;
 
 const bilder: Bild[] = [
   {
@@ -205,7 +206,7 @@ function zeitleistePraesens(): string {
     `<text x="540" y="${y + 44}" font-family="${SANS}" font-size="${TEXT}" text-anchor="middle" fill="#1a1a1a">Zukunft</text>` +
     `<circle cx="380" cy="${y}" r="14" fill="#1a1a1a"/>` +
     `<text x="380" y="${y - 30}" font-family="${SANS}" font-size="${TEXT}" text-anchor="middle" fill="#1a1a1a">Präsens</text>`;
-  return svg(250, body);
+  return svg(250, body, 640);
 }
 
 writeFileSync(new URL("src/images/zeitleiste-praesens.svg", root), zeitleistePraesens());

@@ -1,0 +1,269 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Personalendungen: Wer tut was?"
+description: An der Endung eines lateinischen Verbs erkennen, wer handelt, und Person und Zahl bestimmen.
+competencies: [personalendungen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer ruft da?
+    blocks:
+      - type: text
+        text: |
+          Im Haus von Tullia (11) und ihrem Bruder Lucius (9) in Rom ist es laut. Alle rufen durcheinander. Tullia,
+          Lucius und ihr Großvater sind erfundene Figuren; sie begleiten dich durch diese App.
+
+          Im Deutschen sagt ein Wort **vor** dem Verb, wer handelt: *ich* rufe, *wir* rufen. Nach dieser Seite kannst du
+          an der lateinischen Verbform selbst ablesen, wer handelt.
+      - type: single-choice
+        id: wer-ruft
+        text: "Clāmō heißt „ich rufe“, clāmās heißt „du rufst“. Welcher Teil zeigt, wer ruft?"
+        options:
+          - text: der Anfang clām-
+            correct: false
+            info: Der Anfang ist in beiden Formen gleich. Er sagt, was jemand tut, nämlich rufen.
+          - text: das Ende -ō oder -s
+            correct: true
+            info: Nur das Ende ist verschieden. Es zeigt, ob ich rufe oder du rufst.
+          - text: das ganze Wort
+            correct: false
+            info: Ein Teil des Wortes bleibt gleich. Vergleiche die beiden Formen Buchstabe für Buchstabe.
+        explanation: Was in beiden Formen gleich bleibt, sagt, was getan wird. Was sich ändert, sagt, wer es tut.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – Stamm und Endung
+    blocks:
+      - type: text
+        text: |
+          Eine lateinische Verbform ist gebaut wie aus Steinen eines Baukastens, dem **Konjugationsbaukasten**. Auf
+          dieser Seite brauchst du zwei Steinarten:
+
+          - Der blaue, eckige Stein ist der **Stamm**. Er sagt, *was* getan wird: clāmā- heißt rufen.
+          - Der lila Stein mit der Kerbe ist die **Personalendung**. Sie sagt, *wer* es tut.
+
+          Die Personalendung zeigt zwei Dinge: die **Person** (1. Person: ich, wir; 2. Person: du, ihr; 3. Person: er,
+          sie, es, sie) und die **Zahl (Numerus)**: **Singular** (Einzahl, eine Person) oder **Plural** (Mehrzahl,
+          mehrere).
+      - type: figure
+        image: images/baukasten-endungen-singular.svg
+        alt: "Drei Formen von clāmāre aus je zwei Steinen: clām und ō (ich rufe), clāmā und s (du rufst), clāma und t (er, sie, es ruft)."
+        caption: "Singular: Der blaue Stamm sagt „rufen“, die lila Endung sagt, wer ruft."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/baukasten-endungen-plural.svg
+        alt: "Drei Formen von clāmāre aus je zwei Steinen: clāmā und mus (wir rufen), clāmā und tis (ihr ruft), clāma und nt (sie rufen)."
+        caption: "Plural: Dieselben Stämme, aber andere Endungen."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Die Personalendungen im Singular
+        header: [Endung, Person]
+        rows:
+          - ["-ō oder -m", "1. Person: ich"]
+          - ["-s", "2. Person: du"]
+          - ["-t", "3. Person: er, sie, es"]
+      - type: table
+        caption: Die Personalendungen im Plural
+        header: [Endung, Person]
+        rows:
+          - ["-mus", "1. Person: wir"]
+          - ["-tis", "2. Person: ihr"]
+          - ["-nt", "3. Person: sie"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Im Lateinischen steht meist kein Wort für ich, du oder wir: **Clāmō.** heißt schon „Ich rufe.“ Die Endung
+              sagt es. Die 1. Person Singular endet auf -ō, bei manchen Verben und Zeiten auf -m (das kommt bald).
+
+              Der Stamm sieht nicht immer gleich aus: Vor -ō fällt das a weg, vor -t und -nt wird es kurz gesprochen.
+              Warum, erfährst du bei der a-Konjugation.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: |
+          So sprichst du: v wie w (vocat klingt „wokat“), c immer wie k. Ein Strich über einem Vokal (ā) heißt: lang
+          sprechen. Im Wörterbuch steht ein Verb in der **Grundform (Infinitiv)**, zum Beispiel vocāre: rufen.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: vocāre
+            source: rufen
+            forms: [vocō]
+          - target: laudāre
+            source: loben
+            forms: [laudō]
+          - target: labōrāre
+            source: arbeiten
+            forms: [labōrō]
+          - target: cantāre
+            source: singen
+            forms: [cantō]
+          - target: avus
+            source: der Großvater
+            gender: m
+          - target: et
+            source: und
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: endungen-zuordnen
+        text: Welche Person steckt in der Form? Ordne zu.
+        pairs:
+          - { left: vocās, right: 2. Person Singular (du) }
+          - { left: vocant, right: 3. Person Plural (sie) }
+          - { left: vocāmus, right: 1. Person Plural (wir) }
+          - { left: vocō, right: 1. Person Singular (ich) }
+          - { left: vocātis, right: 2. Person Plural (ihr) }
+          - { left: vocat, right: "3. Person Singular (er, sie, es)" }
+        explanation: Schau nur auf das Ende der Form. Die Endung zeigt Person und Zahl.
+
+      - type: true-false
+        id: ohne-pronomen
+        text: "Labōrō heißt „ich arbeite“, obwohl kein eigenes Wort für „ich“ dasteht."
+        answer: true
+        hint: Schau auf die Endung -ō.
+        explanation: Die Endung -ō zeigt die 1. Person Singular. Ein Wort für „ich“ braucht das Lateinische nicht.
+
+      - type: language-task
+        id: form-im-satz
+        task: Lucius ruft durchs Haus, wer was tut. Wähle die passende Form.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Tullia singt.
+            target: Tullia [cantat].
+            distractors: [[cantant, cantās]]
+            mistakes:
+              - answer: Tullia cantant.
+                message: "-nt steht für mehrere (3. Person Plural). Tullia ist aber eine Person."
+          - source: Wir rufen.
+            target: "[Vocāmus]."
+            distractors: [[Vocātis, Vocant]]
+            mistakes:
+              - answer: Vocātis.
+                message: "-tis steht für ihr (2. Person Plural). Gesucht ist wir."
+          - source: Tullia und Lucius loben.
+            target: Tullia et Lūcius [laudant].
+            distractors: [[laudat, laudāmus]]
+            mistakes:
+              - answer: Tullia et Lūcius laudat.
+                message: "Tullia und Lucius sind zwei, also Plural. -t steht für eine Person."
+          - source: Der Großvater arbeitet.
+            target: Avus [labōrat].
+            distractors: [[labōrō, labōrant]]
+            mistakes:
+              - answer: Avus labōrō.
+                message: "-ō steht für ich (1. Person Singular). Hier arbeitet der Großvater: 3. Person."
+
+      - type: vue-component
+        id: endung-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b}"
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue die Form: wir singen."
+              teile: [{ art: stamm, text: cantā }, { art: endung, text: mus }]
+              wahl: [[laudā, cantā, labōrā], [tis, mus, nt, s]]
+              regeln: &regeln-bauen
+                - "Der Stamm zeigt, was jemand tut: cantā- singen, laudā- loben, labōrā- arbeiten."
+                - "Die Endung zeigt, wer handelt: ‑s du, ‑t er/sie/es, ‑mus wir, ‑tis ihr, ‑nt sie."
+            - modus: bauen
+              auftrag: "Baue die Form: ihr arbeitet."
+              teile: [{ art: stamm, text: labōrā }, { art: endung, text: tis }]
+              wahl: [[cantā, labōrā, laudā], [nt, mus, tis, t]]
+              regeln: *regeln-bauen
+            - modus: bauen
+              auftrag: "Baue die Form: du lobst."
+              teile: [{ art: stamm, text: laudā }, { art: endung, text: s }]
+              wahl: [[laudā, labōrā, cantā], [t, s, ō, tis]]
+              regeln: *regeln-bauen
+            - modus: bauen
+              auftrag: "Baue die Form: wir arbeiten."
+              teile: [{ art: stamm, text: labōrā }, { art: endung, text: mus }]
+              wahl: [[labōrā, cantā, laudā], [mus, nt, tis, s]]
+              regeln: *regeln-bauen
+            - modus: bauen
+              auftrag: "Baue die Form: ihr lobt."
+              teile: [{ art: stamm, text: laudā }, { art: endung, text: tis }]
+              wahl: [[cantā, laudā, labōrā], [mus, s, nt, tis]]
+              regeln: *regeln-bauen
+            - modus: bauen
+              auftrag: "Baue die Form: du singst."
+              teile: [{ art: stamm, text: cantā }, { art: endung, text: s }]
+              wahl: [[labōrā, laudā, cantā], [s, t, mus, ō]]
+              regeln: *regeln-bauen
+        examples:
+          accepted: [{ answer: [cantā, mus], seed: 1 }, { answer: [labōrā, tis], seed: 2 }]
+          rejected: [{ answer: [cantā, nt], seed: 1 }, { answer: [laudā, tis], seed: 2 }]
+
+      - type: vue-component
+        id: form-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          trennen: "Trennstrich nach {b}"
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: vocātis."
+              teile: [{ art: stamm, text: vocā }, { art: endung, text: tis }]
+              regeln: &regeln-zerlegen
+                - "Der Stamm ist der Teil, der in allen Formen gleich bleibt (bis auf die Länge des a)."
+                - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: laudant."
+              teile: [{ art: stamm, text: lauda }, { art: endung, text: nt }]
+              regeln: *regeln-zerlegen
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: cantāmus."
+              teile: [{ art: stamm, text: cantā }, { art: endung, text: mus }]
+              regeln: *regeln-zerlegen
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: labōrās."
+              teile: [{ art: stamm, text: labōrā }, { art: endung, text: s }]
+              regeln: *regeln-zerlegen
+        examples:
+          accepted: [{ answer: [vocā, tis], seed: 1 }, { answer: [lauda, nt], seed: 2 }]
+          rejected: [{ answer: [vocāt, is], seed: 1 }, { answer: [laudant], seed: 2 }]
+
+      - type: language-task
+        id: saetze-uebersetzen
+        task: Was rufen sich die drei zu? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Ihr arbeitet.
+            target: Labōrātis.
+            mistakes:
+              - answer: Sie arbeiten.
+                message: "-tis steht für ihr (2. Person Plural), nicht für sie."
+            examples: { accepted: [ihr arbeitet], rejected: [Ihr arbeitetet.] }
+          - source: (Der |)Großvater singt.
+            target: Avus cantat.
+            mistakes:
+              - answer: Der Großvater singen.
+                message: "-t steht für eine Person (3. Person Singular): er singt."
+            examples: { accepted: [Großvater singt.], rejected: [Der Großvater sang.] }
+          - source: Wir loben.
+            target: Laudāmus.
+            mistakes:
+              - answer: Ihr lobt.
+                message: "-mus steht für wir (1. Person Plural)."
+            examples: { accepted: [wir loben], rejected: [Wir lobten.] }
+
+      - type: text
+        text: Als Nächstes lernst du esse (sein) und posse (können) kennen. Sie haben einen eigenen Stamm, aber dieselben Endungen.
