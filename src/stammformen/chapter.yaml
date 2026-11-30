@@ -2,3 +2,16 @@
 title: Stammformen und Vorvergangenheit
 summary: Alle Perfektbildungen erkennen, Stammformen nennen, das Plusquamperfekt bilden und das historische Präsens deuten.
 pages: [perfekt-weitere-bildungen, stammformen, plusquamperfekt, historisches-praesens]
+selfAssessment:
+  pages:
+    - exercises:
+        - /stammformen/perfekt-weitere-bildungen/#perfekt-erkennen
+        - /stammformen/perfekt-weitere-bildungen/#perfektstamm-zerlegen
+        - /stammformen/stammformen/#stammformen-bauen
+    - exercises:
+        - /stammformen/stammformen/#grundform-schreiben
+        - /stammformen/plusquamperfekt/#pqp-zerlegen
+        - /stammformen/plusquamperfekt/#pqp-bilden
+    - exercises:
+        - /stammformen/historisches-praesens/#zeit-am-stein
+        - /stammformen/historisches-praesens/#muss-praesens
