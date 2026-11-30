@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "subject": "latein",
+  "pages": [
+    {
+      "path": "praesens/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "latein/wortarten"
+    },
+    {
+      "path": "praesens/personalendungen/",
+      "title": "Personalendungen: Wer tut was?",
+      "competencies": [
+        "personalendungen"
+      ]
+    },
+    {
+      "path": "praesens/esse-und-posse/",
+      "title": "esse und posse: sein und können",
+      "competencies": [
+        "esse-und-posse"
+      ]
+    },
+    {
+      "path": "praesens/a-und-e-konjugation/",
+      "title": "Präsens: a- und e-Konjugation",
+      "competencies": [
+        "praesens-a-e-konjugation"
+      ]
+    },
+    {
+      "path": "praesens/konsonantische-und-i-konjugation/",
+      "title": "Präsens: konsonantische, i- und gemischte Konjugation",
+      "competencies": [
+        "praesens-konsonantische-und-i-konjugation"
+      ]
+    },
+    {
+      "path": "praesens/infinitiv/",
+      "title": "Die Grundform: Infinitiv Präsens",
+      "competencies": [
+        "infinitiv-praesens"
+      ]
+    },
+    {
+      "path": "praesens/imperativ/",
+      "title": "Die Befehlsform: Imperativ",
+      "competencies": [
+        "imperativ"
+      ]
+    },
+    {
+      "path": "vergangenheit/imperfekt/",
+      "title": "Imperfekt: das Tempuszeichen -ba-",
+      "competencies": [
+        "imperfekt",
+        "esse-und-posse"
+      ]
+    },
+    {
+      "path": "vergangenheit/perfekt/",
+      "title": "Perfekt: Perfektstamm mit v oder u",
+      "competencies": [
+        "perfekt-v-und-u",
+        "esse-und-posse"
+      ]
+    },
+    {
+      "path": "vergangenheit/infinitiv-perfekt/",
+      "title": "Der Infinitiv Perfekt",
+      "competencies": [
+        "infinitiv-perfekt"
+      ]
+    },
+    {
+      "path": "vergangenheit/erzaehlen/",
+      "title": "Erzählen: Imperfekt und Perfekt",
+      "competencies": [
+        "imperfekt-und-perfekt-gebrauch"
+      ]
+    }
+  ]
+}
