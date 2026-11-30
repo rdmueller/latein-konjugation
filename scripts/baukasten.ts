@@ -140,7 +140,7 @@ function bild(b: Bild): string {
       body += stone(t, x, y);
       x += (t[0] === "bindevokal" ? width(t[1]) - 8 : width(t[1])) + 4;
     }
-    y += HOEHE + 6;
+    if (z.teile.length > 0) y += HOEHE + 6;
     body += `<text x="16" y="${y + 24}" font-family="${SANS}" font-size="${TEXT}" fill="#1a1a1a">${esc(z.text)}</text>`;
     y += 44;
   }
@@ -494,6 +494,236 @@ const bilder: Bild[] = [
       },
     ],
   },
+  {
+    datei: "baukasten-perfektbildungen.svg",
+    titel: "Präsensstamm und Perfektstamm",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "dūc"],
+          ["endung", "ō"],
+          ["_", ""],
+          ["perfektstamm", "dū_x_"],
+          ["endung", "ī"],
+        ],
+        text: "s-Perfekt: ich führe – ich habe geführt",
+      },
+      {
+        teile: [
+          ["stamm", "veni"],
+          ["endung", "ō"],
+          ["_", ""],
+          ["perfektstamm", "v_ē_n"],
+          ["endung", "ī"],
+        ],
+        text: "Dehnung: ich komme – ich bin gekommen",
+      },
+      {
+        teile: [
+          ["stamm", "curr"],
+          ["endung", "ō"],
+          ["_", ""],
+          ["perfektstamm", "_cu_curr"],
+          ["endung", "ī"],
+        ],
+        text: "Reduplikation: ich laufe – ich bin gelaufen",
+      },
+      {
+        teile: [
+          ["stamm", "dēfend"],
+          ["endung", "ō"],
+          ["_", ""],
+          ["perfektstamm", "dēfend"],
+          ["endung", "ī"],
+        ],
+        text: "ohne Veränderung: ich verteidige – ich habe verteidigt",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-stammformen.svg",
+    titel: "Die Stammformen von dūcere",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "dūc"],
+          ["endung", "ō"],
+        ],
+        text: "1. Präsens: dūcō – ich führe",
+      },
+      {
+        teile: [
+          ["stamm", "dūc"],
+          ["bindevokal", "e"],
+          ["infinitiv", "re"],
+        ],
+        text: "2. Infinitiv: dūcere – führen",
+      },
+      {
+        teile: [
+          ["perfektstamm", "dū_x_"],
+          ["endung", "ī"],
+        ],
+        text: "3. Perfekt: dūxī – ich habe geführt",
+      },
+      { teile: [], text: "4. ductum – brauchst du später" },
+    ],
+  },
+  {
+    datei: "baukasten-plusquamperfekt.svg",
+    titel: "Perfektstamm, -era-, Endung",
+    zeilen: [
+      {
+        teile: [
+          ["perfektstamm", "clāmā_v_"],
+          ["tempus", "era"],
+          ["endung", "m"],
+          ["_", ""],
+          ["perfektstamm", "clāmā_v_"],
+          ["tempus", "erā"],
+          ["endung", "mus"],
+        ],
+        text: "ich hatte gerufen – wir hatten gerufen",
+      },
+      {
+        teile: [
+          ["perfektstamm", "v_ē_n"],
+          ["tempus", "era"],
+          ["endung", "t"],
+          ["_", ""],
+          ["perfektstamm", "v_ē_n"],
+          ["tempus", "era"],
+          ["endung", "nt"],
+        ],
+        text: "er war gekommen – sie waren gekommen",
+      },
+      {
+        teile: [
+          ["perfektstamm", "fu"],
+          ["tempus", "era"],
+          ["endung", "t"],
+          ["_", ""],
+          ["perfektstamm", "pot_u_"],
+          ["tempus", "era"],
+          ["endung", "t"],
+        ],
+        text: "er war gewesen – er hatte gekonnt",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-ferre.svg",
+    titel: "ferre (tragen)",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "fer"],
+          ["endung", "s"],
+          ["_", ""],
+          ["stamm", "fer"],
+          ["endung", "t"],
+        ],
+        text: "du trägst – er, sie, es trägt",
+      },
+      {
+        teile: [
+          ["stamm", "fer"],
+          ["bindevokal", "i"],
+          ["endung", "mus"],
+          ["_", ""],
+          ["stamm", "fer"],
+          ["bindevokal", "u"],
+          ["endung", "nt"],
+        ],
+        text: "wir tragen – sie tragen",
+      },
+      {
+        teile: [
+          ["stamm", "fer"],
+          ["infinitiv", "re"],
+          ["_", ""],
+          ["perfektstamm", "tul"],
+          ["endung", "ī"],
+        ],
+        text: "tragen – ich habe getragen",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-ire.svg",
+    titel: "īre (gehen)",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "e"],
+          ["endung", "ō"],
+          ["_", ""],
+          ["stamm", "ī"],
+          ["endung", "s"],
+        ],
+        text: "ich gehe – du gehst",
+      },
+      {
+        teile: [
+          ["stamm", "e"],
+          ["bindevokal", "u"],
+          ["endung", "nt"],
+          ["_", ""],
+          ["stamm", "ī"],
+          ["tempus", "ba"],
+          ["endung", "m"],
+        ],
+        text: "sie gehen – ich ging",
+      },
+      {
+        teile: [
+          ["perfektstamm", "i"],
+          ["endung", "ī"],
+          ["_", ""],
+          ["stamm", "ī"],
+          ["infinitiv", "re"],
+        ],
+        text: "ich bin gegangen – gehen",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-velle.svg",
+    titel: "velle, nōlle, mālle",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "vol"],
+          ["endung", "ō"],
+          ["_", ""],
+          ["stamm", "vul"],
+          ["endung", "t"],
+        ],
+        text: "ich will – er, sie, es will",
+      },
+      {
+        teile: [
+          ["stamm", "nōl"],
+          ["endung", "ō"],
+          ["_", ""],
+          ["stamm", "māl"],
+          ["endung", "ō"],
+        ],
+        text: "ich will nicht – ich will lieber",
+      },
+      {
+        teile: [
+          ["stamm", "vol"],
+          ["tempus", "ēba"],
+          ["endung", "m"],
+          ["_", ""],
+          ["stamm", "vel"],
+          ["infinitiv", "le"],
+        ],
+        text: "ich wollte – wollen",
+      },
+    ],
+  },
 ];
 
 /** The Zeitleiste of chapter 1: the arrow of time with the Präsens at "jetzt". */
@@ -534,8 +764,45 @@ function zeitleisteVergangenheit(mitPerfekt: boolean): string {
   return svg(330, body, 640);
 }
 
+/** The Zeitleiste of chapter 3: Plusquamperfekt before the Perfekt, or the historic present inside the past. */
+function zeitleisteKapitel3(variante: "vorvergangenheit" | "historisch"): string {
+  const y = 230;
+  const t = (x: number, yy: number, text: string, anchor = "start", weight = "400") =>
+    `<text x="${x}" y="${yy}" font-family="${SANS}" font-size="${TEXT}" font-weight="${weight}" text-anchor="${anchor}" fill="#1a1a1a">${esc(text)}</text>`;
+  const arrow =
+    `<line x1="24" y1="${y}" x2="596" y2="${y}" stroke="#1a1a1a" stroke-width="4"/>` +
+    `<polygon points="616,${y} 594,${y - 12} 594,${y + 12}" fill="#1a1a1a"/>` +
+    t(24, y + 44, "Vergangenheit") +
+    `<circle cx="520" cy="${y}" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>` +
+    t(520, y + 44, "jetzt", "middle");
+  if (variante === "vorvergangenheit") {
+    const body =
+      t(16, 42, "Vorvergangenheit", "start", "700") +
+      `<rect x="160" y="118" width="300" height="34" rx="10" fill="#c9d6ea" stroke="#1a1a1a" stroke-width="1.5"/>` +
+      t(160, 100, "Imperfekt (Band) und Perfekt (Punkte)") +
+      [240, 340, 420].map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`).join("") +
+      `<rect x="72" y="123" width="24" height="24" fill="${art("tempus").farbe}" stroke="#1a1a1a" stroke-width="1.5"/>` +
+      t(24, 190, "Plusquamperfekt: noch früher (Quadrat)") +
+      arrow;
+    return svg(330, body, 640);
+  }
+  const body =
+    t(16, 42, "Historisches Präsens", "start", "700") +
+    `<rect x="60" y="118" width="380" height="34" rx="10" fill="#c9d6ea" stroke="#1a1a1a" stroke-width="1.5"/>` +
+    t(60, 100, "Erzählung in der Vergangenheit") +
+    [120, 200].map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`).join("") +
+    [290, 360]
+      .map((x) => `<circle cx="${x}" cy="135" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>`)
+      .join("") +
+    t(24, 190, "Präsens mitten in der Vergangenheit (Ringe)") +
+    arrow;
+  return svg(330, body, 640);
+}
+
+writeFileSync(new URL("src/images/zeitleiste-vorvergangenheit.svg", root), zeitleisteKapitel3("vorvergangenheit"));
+writeFileSync(new URL("src/images/zeitleiste-historisch.svg", root), zeitleisteKapitel3("historisch"));
 writeFileSync(new URL("src/images/zeitleiste-praesens.svg", root), zeitleistePraesens());
 writeFileSync(new URL("src/images/zeitleiste-imperfekt.svg", root), zeitleisteVergangenheit(false));
 writeFileSync(new URL("src/images/zeitleiste-vergangenheit.svg", root), zeitleisteVergangenheit(true));
 for (const b of bilder) writeFileSync(new URL(`src/images/${b.datei}`, root), bild(b));
-console.log(`${bilder.length + 3} Bilder geschrieben.`);
+console.log(`${bilder.length + 5} Bilder geschrieben.`);

@@ -213,9 +213,9 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Bilder: Merkmal-Unterstreichung im Perfektstamm, Baukasten-Bilder für Kapitel 3/4, Zeitleiste mit Vorvergangenheit und historischem Präsens (ich, kein Sub-Agent)
+- [x] Bilder: Merkmal-Unterstreichung im Perfektstamm, Baukasten-Bilder für Kapitel 3/4, Zeitleiste mit Vorvergangenheit und historischem Präsens (ich, kein Sub-Agent)
 - [ ] Seite stammformen/perfekt-weitere-bildungen (Musterseite): s-, Dehnungs-, Reduplikations- und Stammperfekt erkennen (ich)
 - [ ] Seite stammformen/stammformen: vier Stammformen nennen, Grundform aus einer Form erschließen (ich)
 - [ ] Seite stammformen/plusquamperfekt: Perfektstamm + -era- + Endung, Vorvergangenheit (ich)
