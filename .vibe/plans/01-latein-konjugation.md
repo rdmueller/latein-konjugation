@@ -375,7 +375,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
       Creator: Musterseite personalendungen + Baukasten: Ja, freigegeben – die übrigen 10 Seiten nach diesem Muster (einstieg/baukasten/woerter/uebung, je eine Bauen- oder Zerlegen-Aufgabe, ≥ 4 gemischte Übungen). Zerlegen-Regel je Konjugation anpassen; Perfekt: eine Darstellung durchhalten.
 - [x] Seite praesens/esse-und-posse; zeigt: sum/possum mit denselben Endungen
 - [x] Seite praesens/a-und-e-konjugation; zeigt: Stamm am Infinitiv, vocō/moneō
-- [ ] Seite praesens/konsonantische-und-i-konjugation; zeigt: Bindevokal, i-Konjugation, gemischte als eigene Gruppe
+- [x] Seite praesens/konsonantische-und-i-konjugation; zeigt: Bindevokal, i-Konjugation, gemischte als eigene Gruppe
 - [ ] Seite praesens/infinitiv; zeigt: Grundform und Infinitiv mit posse/dēbēre
 - [ ] Seite praesens/imperativ; zeigt: Befehlsform Singular und Plural, Kapitelrückblick
 - [ ] Seite vergangenheit/imperfekt; zeigt: Tempuszeichen -ba-, eram/poteram, Zeitleiste mit Band
