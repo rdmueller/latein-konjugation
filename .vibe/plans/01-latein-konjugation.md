@@ -377,7 +377,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [x] Seite praesens/a-und-e-konjugation; zeigt: Stamm am Infinitiv, vocō/moneō
 - [x] Seite praesens/konsonantische-und-i-konjugation; zeigt: Bindevokal, i-Konjugation, gemischte als eigene Gruppe
 - [x] Seite praesens/infinitiv; zeigt: Grundform und Infinitiv mit posse/dēbēre
-- [ ] Seite praesens/imperativ; zeigt: Befehlsform Singular und Plural, Kapitelrückblick
+- [x] Seite praesens/imperativ; zeigt: Befehlsform Singular und Plural, Kapitelrückblick
 - [ ] Seite vergangenheit/imperfekt; zeigt: Tempuszeichen -ba-, eram/poteram, Zeitleiste mit Band
 - [ ] Seite vergangenheit/perfekt; zeigt: Perfektstamm mit v/u, Perfekt-Endungen, fuī/potuī
 - [ ] Seite vergangenheit/infinitiv-perfekt; zeigt: Perfektstamm + -isse
