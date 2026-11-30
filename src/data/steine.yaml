@@ -1,7 +1,7 @@
 # Die Steinarten des Konjugationsbaukastens. Jede Art hat Farbe und Form. Spätere Explainer ergänzen hier eine Zeile
 # (Passiv-Endung, Modus-Stein) – Skript und Komponente lesen die Arten aus dieser Datei.
 # id: Art · name: wie die Seiten sie nennen · farbe: Füllung · schrift: Textfarbe (Kontrast ≥ 4,5:1) ·
-# form: rechteck | streifen | keil | sechseck | kerbe
+# form: rechteck | streifen | keil | sechseck | kerbe | spitze
 - id: stamm
   name: Stamm
   farbe: "#1f5fa8"
@@ -27,3 +27,8 @@
   farbe: "#6b3fa0"
   schrift: "#ffffff"
   form: kerbe
+- id: infinitiv
+  name: Infinitivendung
+  farbe: "#a3326e"
+  schrift: "#ffffff"
+  form: spitze

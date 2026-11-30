@@ -9,10 +9,10 @@ interface Steinart {
   name: string;
   farbe: string;
   schrift: string;
-  form: "rechteck" | "streifen" | "keil" | "sechseck" | "kerbe";
+  form: "rechteck" | "streifen" | "keil" | "sechseck" | "kerbe" | "spitze";
 }
 
-/** One stone of a form: its kind and its letters. `_v_` underlines v (the Perfektkennzeichen). */
+/** One stone of a form: its kind and its letters. `_v_` underlines v (the Perfektkennzeichen). Kind "_": a gap between two forms of a row. */
 type Teil = [art: string, text: string];
 
 interface Zeile {
@@ -72,6 +72,8 @@ function shape(form: Steinart["form"], x: number, y: number, w: number, h: numbe
       return `<polygon points="${x},${y} ${x + w},${y} ${x + w - 6},${y + h} ${x + 6},${y + h}"`;
     case "sechseck":
       return `<polygon points="${x + 12},${y} ${x + w - 12},${y} ${x + w},${y + h / 2} ${x + w - 12},${y + h} ${x + 12},${y + h} ${x},${y + h / 2}"`;
+    case "spitze":
+      return `<polygon points="${x},${y} ${x + w - 12},${y} ${x + w},${y + h / 2} ${x + w - 12},${y + h} ${x},${y + h}"`;
     case "kerbe":
       return `<path d="M${x},${y} H${x + w - 8} Q${x + w},${y} ${x + w},${y + 8} V${y + h - 8} Q${x + w},${y + h} ${x + w - 8},${y + h} H${x} L${x + 12},${y + h / 2} Z"`;
   }
@@ -91,14 +93,14 @@ function stone([id, text]: Teil, x: number, y: number, h = HOEHE, size = SCHRIFT
 const defs = `<defs><pattern id="streifen" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="10" fill="#ffffff" opacity="0.18"/></pattern></defs>`;
 
 /** A legend row of the kinds used: a small stone and its name each, wrapping at the width. */
-function legend(ids: string[], y: number): { svg: string; height: number } {
+function legend(ids: string[], y: number, breite = BREITE): { svg: string; height: number } {
   let x = 16;
   let row = y;
   let svg = "";
   for (const id of ids) {
     const name = art(id).name;
     const need = 40 + 10 + name.length * TEXT * 0.55 + 24;
-    if (x + need > BREITE - 16) {
+    if (x + need > breite - 16) {
       x = 16;
       row += 44;
     }
@@ -110,18 +112,31 @@ function legend(ids: string[], y: number): { svg: string; height: number } {
 }
 
 function bild(b: Bild): string {
-  const used = [...new Set(b.zeilen.flatMap((z) => z.teile.map(([id]) => id)))].sort(
-    (p, q) => arten.findIndex((a) => a.id === p) - arten.findIndex((a) => a.id === q),
+  const used = [...new Set(b.zeilen.flatMap((z) => z.teile.map(([id]) => id)))]
+    .filter((id) => id !== "_")
+    .sort((p, q) => arten.findIndex((a) => a.id === p) - arten.findIndex((a) => a.id === q));
+  const stoneWidth = (t: Teil) => (t[0] === "_" ? 28 : (t[0] === "bindevokal" ? width(t[1]) - 8 : width(t[1])) + 4);
+  const breite = Math.ceil(
+    Math.max(
+      BREITE,
+      (TEXT + 2) * 0.56 * b.titel.length + 32,
+      ...b.zeilen.map((z) => z.teile.reduce((sum, t) => sum + stoneWidth(t), 0) + 32),
+      ...b.zeilen.map((z) => TEXT * 0.52 * z.text.length + 32),
+    ),
   );
   let y = 16;
   let body = `<text x="16" y="${y + 26}" font-family="${SANS}" font-size="${TEXT + 2}" font-weight="700" fill="#1a1a1a">${esc(b.titel)}</text>`;
   y += 48;
-  const l = legend(used, y);
+  const l = legend(used, y, breite);
   body += l.svg;
   y += l.height + 12;
   for (const z of b.zeilen) {
     let x = 16;
     for (const t of z.teile) {
+      if (t[0] === "_") {
+        x += 28;
+        continue;
+      }
       body += stone(t, x, y);
       x += (t[0] === "bindevokal" ? width(t[1]) - 8 : width(t[1])) + 4;
     }
@@ -131,7 +146,7 @@ function bild(b: Bild): string {
   }
   // the bottom right corner stays free for the licence badge
   const height = y + 40;
-  return svg(height, body);
+  return svg(height, body, breite);
 }
 
 const svg = (height: number, body: string, breite = BREITE) =>
@@ -192,6 +207,293 @@ const bilder: Bild[] = [
       },
     ],
   },
+  {
+    datei: "baukasten-esse.svg",
+    titel: "esse (sein) – Singular und Plural",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "su"],
+          ["endung", "m"],
+          ["_", ""],
+          ["stamm", "su"],
+          ["endung", "mus"],
+        ],
+        text: "ich bin – wir sind",
+      },
+      {
+        teile: [
+          ["stamm", "es"],
+          ["_", ""],
+          ["stamm", "es"],
+          ["endung", "tis"],
+        ],
+        text: "du bist – ihr seid",
+      },
+      {
+        teile: [
+          ["stamm", "es"],
+          ["endung", "t"],
+          ["_", ""],
+          ["stamm", "su"],
+          ["endung", "nt"],
+        ],
+        text: "er, sie, es ist – sie sind",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-a-e.svg",
+    titel: "Stamm aus der Grundform",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "amā"],
+          ["infinitiv", "re"],
+          ["_", ""],
+          ["stamm", "am"],
+          ["endung", "ō"],
+        ],
+        text: "a-Konjugation: lieben – ich liebe",
+      },
+      {
+        teile: [
+          ["stamm", "monē"],
+          ["infinitiv", "re"],
+          ["_", ""],
+          ["stamm", "mone"],
+          ["endung", "ō"],
+        ],
+        text: "e-Konjugation: mahnen – ich mahne",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-kons-i.svg",
+    titel: "Stamm, Bindevokal, Endung",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "reg"],
+          ["bindevokal", "i"],
+          ["endung", "t"],
+          ["_", ""],
+          ["stamm", "reg"],
+          ["bindevokal", "u"],
+          ["endung", "nt"],
+        ],
+        text: "konsonantisch: er lenkt – sie lenken",
+      },
+      {
+        teile: [
+          ["stamm", "audi"],
+          ["endung", "t"],
+          ["_", ""],
+          ["stamm", "audi"],
+          ["bindevokal", "u"],
+          ["endung", "nt"],
+        ],
+        text: "i-Konjugation: er hört – sie hören",
+      },
+      {
+        teile: [
+          ["stamm", "capi"],
+          ["endung", "t"],
+          ["_", ""],
+          ["stamm", "capi"],
+          ["bindevokal", "u"],
+          ["endung", "nt"],
+        ],
+        text: "gemischt: er fängt – sie fangen",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-infinitiv.svg",
+    titel: "Die Grundform (Infinitiv)",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "vocā"],
+          ["infinitiv", "re"],
+          ["_", ""],
+          ["stamm", "monē"],
+          ["infinitiv", "re"],
+        ],
+        text: "a- und e-Konjugation",
+      },
+      {
+        teile: [
+          ["stamm", "reg"],
+          ["bindevokal", "e"],
+          ["infinitiv", "re"],
+          ["_", ""],
+          ["stamm", "audī"],
+          ["infinitiv", "re"],
+        ],
+        text: "konsonantisch und i-Konjugation",
+      },
+      {
+        teile: [
+          ["stamm", "cap"],
+          ["bindevokal", "e"],
+          ["infinitiv", "re"],
+          ["_", ""],
+          ["stamm", "es"],
+          ["infinitiv", "se"],
+        ],
+        text: "gemischt und esse",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-imperativ.svg",
+    titel: "Die Befehlsform (Imperativ)",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "amā"],
+          ["_", ""],
+          ["stamm", "amā"],
+          ["endung", "te"],
+        ],
+        text: "Liebe! – Liebt!",
+      },
+      {
+        teile: [
+          ["stamm", "monē"],
+          ["_", ""],
+          ["stamm", "monē"],
+          ["endung", "te"],
+        ],
+        text: "Mahne! – Mahnt!",
+      },
+      {
+        teile: [
+          ["stamm", "reg"],
+          ["bindevokal", "e"],
+          ["_", ""],
+          ["stamm", "reg"],
+          ["bindevokal", "i"],
+          ["endung", "te"],
+        ],
+        text: "Lenke! – Lenkt!",
+      },
+      {
+        teile: [
+          ["stamm", "audī"],
+          ["_", ""],
+          ["stamm", "audī"],
+          ["endung", "te"],
+        ],
+        text: "Höre! – Hört!",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-imperfekt.svg",
+    titel: "Das Tempuszeichen des Imperfekts",
+    zeilen: [
+      {
+        teile: [
+          ["stamm", "clāmā"],
+          ["tempus", "ba"],
+          ["endung", "m"],
+          ["_", ""],
+          ["stamm", "clāmā"],
+          ["tempus", "bā"],
+          ["endung", "mus"],
+        ],
+        text: "ich rief – wir riefen",
+      },
+      {
+        teile: [
+          ["stamm", "reg"],
+          ["tempus", "ēba"],
+          ["endung", "t"],
+          ["_", ""],
+          ["stamm", "reg"],
+          ["tempus", "ēba"],
+          ["endung", "nt"],
+        ],
+        text: "er lenkte – sie lenkten",
+      },
+      {
+        teile: [
+          ["stamm", "audi"],
+          ["tempus", "ēba"],
+          ["endung", "t"],
+          ["_", ""],
+          ["stamm", "capi"],
+          ["tempus", "ēba"],
+          ["endung", "t"],
+        ],
+        text: "er hörte – er fing",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-perfekt.svg",
+    titel: "Perfektstamm und Perfekt-Endung",
+    zeilen: [
+      {
+        teile: [
+          ["perfektstamm", "clāmā_v_"],
+          ["endung", "ī"],
+          ["_", ""],
+          ["perfektstamm", "clāmā_v_"],
+          ["endung", "imus"],
+        ],
+        text: "ich habe gerufen – wir haben gerufen",
+      },
+      {
+        teile: [
+          ["perfektstamm", "mon_u_"],
+          ["endung", "it"],
+          ["_", ""],
+          ["perfektstamm", "mon_u_"],
+          ["endung", "ērunt"],
+        ],
+        text: "er hat gemahnt – sie haben gemahnt",
+      },
+      {
+        teile: [
+          ["perfektstamm", "audī_v_"],
+          ["endung", "istī"],
+          ["_", ""],
+          ["perfektstamm", "audī_v_"],
+          ["endung", "istis"],
+        ],
+        text: "du hast gehört – ihr habt gehört",
+      },
+    ],
+  },
+  {
+    datei: "baukasten-infinitiv-perfekt.svg",
+    titel: "Der Infinitiv Perfekt",
+    zeilen: [
+      {
+        teile: [
+          ["perfektstamm", "clāmā_v_"],
+          ["infinitiv", "isse"],
+          ["_", ""],
+          ["perfektstamm", "mon_u_"],
+          ["infinitiv", "isse"],
+        ],
+        text: "gerufen haben – gemahnt haben",
+      },
+      {
+        teile: [
+          ["perfektstamm", "audī_v_"],
+          ["infinitiv", "isse"],
+          ["_", ""],
+          ["perfektstamm", "fu"],
+          ["infinitiv", "isse"],
+        ],
+        text: "gehört haben – gewesen sein",
+      },
+    ],
+  },
 ];
 
 /** The Zeitleiste of chapter 1: the arrow of time with the Präsens at "jetzt". */
@@ -209,6 +511,28 @@ function zeitleistePraesens(): string {
   return svg(250, body, 640);
 }
 
+/** The Zeitleiste of chapter 2: a band for the Imperfekt (background), points for the Perfekt (events). */
+function zeitleisteVergangenheit(): string {
+  const y = 230;
+  const t = (x: number, yy: number, text: string, anchor = "start", weight = "400") =>
+    `<text x="${x}" y="${yy}" font-family="${SANS}" font-size="${TEXT}" font-weight="${weight}" text-anchor="${anchor}" fill="#1a1a1a">${esc(text)}</text>`;
+  const points = [90, 190, 290].map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`).join("");
+  const body =
+    t(16, 42, "Erzählen in der Vergangenheit", "start", "700") +
+    `<rect x="24" y="118" width="330" height="34" rx="10" fill="#c9d6ea" stroke="#1a1a1a" stroke-width="1.5"/>` +
+    t(24, 100, "Imperfekt: Hintergrund (Band)") +
+    points +
+    t(24, 190, "Perfekt: Handlung (Punkte)") +
+    `<line x1="24" y1="${y}" x2="596" y2="${y}" stroke="#1a1a1a" stroke-width="4"/>` +
+    `<polygon points="616,${y} 594,${y - 12} 594,${y + 12}" fill="#1a1a1a"/>` +
+    t(24, y + 44, "Vergangenheit") +
+    `<circle cx="470" cy="${y}" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>` +
+    t(470, y - 28, "Präsens", "middle") +
+    t(470, y + 44, "jetzt", "middle");
+  return svg(330, body, 640);
+}
+
 writeFileSync(new URL("src/images/zeitleiste-praesens.svg", root), zeitleistePraesens());
+writeFileSync(new URL("src/images/zeitleiste-vergangenheit.svg", root), zeitleisteVergangenheit());
 for (const b of bilder) writeFileSync(new URL(`src/images/${b.datei}`, root), bild(b));
-console.log(`${bilder.length + 1} Bilder geschrieben.`);
+console.log(`${bilder.length + 2} Bilder geschrieben.`);

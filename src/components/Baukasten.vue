@@ -232,6 +232,11 @@ function toggle(index: number): void {
   padding-left: 1.3rem;
 }
 
+.baukasten-form-spitze {
+  clip-path: polygon(0 0, calc(100% - 0.7rem) 0, 100% 50%, calc(100% - 0.7rem) 100%, 0 100%);
+  padding-right: 1.3rem;
+}
+
 .baukasten-form-streifen {
   background-image: repeating-linear-gradient(45deg, rgb(255 255 255 / 18%) 0 4px, transparent 4px 10px);
 }

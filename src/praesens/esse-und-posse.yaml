@@ -1,0 +1,191 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "esse und posse: sein und können"
+description: Die Formen von esse (sein) und posse (können) im Präsens bilden und übersetzen.
+competencies: [esse-und-posse]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer ist wo?
+    blocks:
+      - type: text
+        text: |
+          Tullia ruft durch den Hof: „Lūcius, ubi es?“ – „Lucius, wo bist du?“ Das wichtigste Verb heißt auch im
+          Lateinischen „sein“: **esse**. Und gleich danach kommt **posse**, „können“.
+
+          Nach dieser Seite kannst du alle Formen von esse und posse im Präsens bilden und übersetzen. Die Endungen
+          kennst du schon von der Seite davor.
+      - type: single-choice
+        id: endung-in-sumus
+        text: "Sumus heißt „wir sind“. Welche Endung kennst du schon?"
+        options:
+          - text: -mus
+            correct: true
+            info: "-mus zeigt die 1. Person Plural, wie bei clāmāmus (wir rufen)."
+          - text: -us
+            correct: false
+            info: Eine Endung -us gibt es bei den Verben nicht. Schau, welche Endung für „wir“ steht.
+          - text: -s
+            correct: false
+            info: "-s zeigt die 2. Person Singular (du). Sumus heißt aber „wir sind“."
+        explanation: Auch esse hat die Personalendungen, die du schon kennst.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – der Stamm wechselt
+    blocks:
+      - type: text
+        text: |
+          Bei esse wechselt der Stamm: mal heißt er **su-**, mal **es-**. Die Endungen sind die bekannten, nur steht in
+          der 1. Person Singular **-m** statt -ō: su-m. In **es** (du bist) steckt das -s schon im Stamm.
+      - type: figure
+        image: images/baukasten-esse.svg
+        alt: "Formen von esse aus Stamm und Endung: su und m (ich bin), su und mus (wir sind), es (du bist), es und tis (ihr seid), es und t (er, sie, es ist), su und nt (sie sind)."
+        caption: Der blaue Stamm wechselt zwischen su- und es-, die lila Endungen kennst du schon.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: text
+        text: |
+          **posse** ist esse mit einer Vorsilbe: **pot-** (fähig). Vor einem s wird pot- zu **pos-**: pos-sum, aber
+          pot-est. (Warum, erklären die Lautgesetze.) Du hängst also pot- oder pos- vor die Formen von esse.
+      - type: table
+        caption: Präsens von esse und posse – Singular
+        header: [esse, posse]
+        rows:
+          - ["sum – ich bin", "possum – ich kann"]
+          - ["es – du bist", "potes – du kannst"]
+          - ["est – er, sie, es ist", "potest – er, sie, es kann"]
+      - type: table
+        caption: Präsens von esse und posse – Plural
+        header: [esse, posse]
+        rows:
+          - ["sumus – wir sind", "possumus – wir können"]
+          - ["estis – ihr seid", "potestis – ihr könnt"]
+          - ["sunt – sie sind", "possunt – sie können"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Vor s steht pos-, vor e steht pot-. posse heißt „können“, nicht „müssen“.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: So sprichst du ubi wie „ubi“, hodiē wie „hodi-e“ mit langem e am Ende.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: ubi
+            source: wo
+          - target: hodiē
+            source: heute
+          - target: nōn
+            source: nicht
+          - target: laetus
+            source: froh
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: esse-zuordnen
+        text: Was heißt die Form? Ordne zu.
+        pairs:
+          - { left: estis, right: ihr seid }
+          - { left: possumus, right: wir können }
+          - { left: sunt, right: sie sind }
+          - { left: potes, right: du kannst }
+          - { left: est, right: "er, sie, es ist" }
+        distractors: [ihr könnt]
+        explanation: Mit pot- oder pos- vorne heißt die Form „können“, ohne Vorsilbe „sein“.
+
+      - type: true-false
+        id: potsum
+        text: "„Ich kann“ heißt potsum."
+        answer: false
+        hint: Vor einem s wird pot- zu pos-.
+        explanation: "Vor s steht pos-: possum. Nur vor e bleibt pot-: potes, potest, potestis."
+
+      - type: language-task
+        id: posse-tabelle
+        task: Ergänze die Formen von posse. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: posse im Präsens
+          header: [Singular, Plural]
+          rows:
+            - ["[possum]", possumus]
+            - [potes, "[potestis]"]
+            - ["[potest]", "[possunt]"]
+
+      - type: vue-component
+        id: esse-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach {b}"
+          zuViele: "Diese Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue die Form: wir sind."
+              teile: [{ art: stamm, text: su }, { art: endung, text: mus }]
+              wahl: [[es, su], [tis, mus, nt]]
+              regeln: &regeln-esse
+                - "esse hat zwei Stämme: su- vor -m, -mus und -nt, es- vor -t und -tis."
+                - "Die Endung zeigt, wer handelt: ‑m ich, ‑t er/sie/es, ‑mus wir, ‑tis ihr, ‑nt sie."
+            - modus: bauen
+              auftrag: "Baue die Form: ihr seid."
+              teile: [{ art: stamm, text: es }, { art: endung, text: tis }]
+              wahl: [[su, es], [mus, nt, tis]]
+              regeln: *regeln-esse
+            - modus: bauen
+              auftrag: "Baue die Form: sie sind."
+              teile: [{ art: stamm, text: su }, { art: endung, text: nt }]
+              wahl: [[es, su], [nt, tis, mus]]
+              regeln: *regeln-esse
+            - modus: bauen
+              auftrag: "Baue die Form: er ist."
+              teile: [{ art: stamm, text: es }, { art: endung, text: t }]
+              wahl: [[su, es], [m, t, nt]]
+              regeln: *regeln-esse
+        examples:
+          accepted: [{ answer: [su, mus], seed: 1 }, { answer: [es, tis], seed: 2 }]
+          rejected: [{ answer: [es, mus], seed: 1 }, { answer: [es, mus], seed: 2 }]
+
+      - type: language-task
+        id: saetze-esse
+        task: Was sagen Tullia und Lucius? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Wo seid ihr?
+            target: Ubi estis?
+            mistakes:
+              - answer: Wo sind sie?
+                message: "-tis zeigt die 2. Person Plural (ihr)."
+            examples: { accepted: [wo seid ihr], rejected: [Wo bist du?] }
+          - source: (Heute bist du nicht froh|Du bist heute nicht froh).
+            target: Hodiē nōn laetus es.
+            mistakes:
+              - answer: Heute ist er nicht froh.
+                message: "es ist die 2. Person Singular: du bist."
+            examples: { accepted: [Du bist heute nicht froh], rejected: [Heute bist du froh.] }
+          - source: Wir können( es|).
+            target: Possumus.
+            mistakes:
+              - answer: Wir müssen.
+                message: "posse heißt können, nicht müssen."
+              - answer: Ihr könnt.
+                message: "-mus zeigt die 1. Person Plural, nicht die 2."
+            examples: { accepted: [wir können es], rejected: [Wir sind.] }
+
+      - type: text
+        text: >-
+          Als Nächstes geht es um Verben wie amāre und monēre: Woran erkennst du, wie sie ihre Formen bilden?

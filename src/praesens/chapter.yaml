@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: "Wer tut was? Das Präsens"
 summary: Personalendungen, esse und posse, die Konjugationen im Präsens, Grundform und Befehlsform.
-pages: [wiederholung, personalendungen]
+pages: [wiederholung, personalendungen, esse-und-posse]
