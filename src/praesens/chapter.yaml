@@ -11,3 +11,21 @@ pages:
     infinitiv,
     imperativ,
   ]
+selfAssessment:
+  pages:
+    - exercises:
+        - /praesens/personalendungen/#endungen-zuordnen
+        - /praesens/personalendungen/#endung-bauen
+        - /praesens/esse-und-posse/#esse-zuordnen
+    - exercises:
+        - /praesens/esse-und-posse/#esse-bauen
+        - /praesens/a-und-e-konjugation/#a-e-zerlegen
+        - /praesens/a-und-e-konjugation/#formen-bilden
+    - exercises:
+        - /praesens/konsonantische-und-i-konjugation/#gruppe-erkennen
+        - /praesens/konsonantische-und-i-konjugation/#formen-bilden-kons
+        - /praesens/infinitiv/#grundform-bilden
+    - exercises:
+        - /praesens/infinitiv/#grundform-bauen
+        - /praesens/imperativ/#befehl-bauen
+        - /praesens/imperativ/#befehle-bilden

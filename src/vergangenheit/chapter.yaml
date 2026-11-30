@@ -2,3 +2,16 @@
 title: Erzählen in der Vergangenheit
 summary: Imperfekt und Perfekt bilden, den Infinitiv Perfekt erkennen und in einer Erzählung Hintergrund und Handlung unterscheiden.
 pages: [imperfekt, perfekt, infinitiv-perfekt, erzaehlen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /vergangenheit/imperfekt/#imperfekt-zerlegen
+        - /vergangenheit/imperfekt/#imperfekt-bilden
+        - /vergangenheit/perfekt/#perfekt-zerlegen
+    - exercises:
+        - /vergangenheit/perfekt/#perfekt-bilden
+        - /vergangenheit/infinitiv-perfekt/#inf-perf-bauen
+        - /vergangenheit/infinitiv-perfekt/#inf-perf-bilden
+    - exercises:
+        - /vergangenheit/erzaehlen/#zeit-erkennen
+        - /vergangenheit/erzaehlen/#tullia-erzaehlt

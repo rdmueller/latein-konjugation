@@ -249,6 +249,7 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 4. Create `src/<chapter>/chapter.yaml` and one page per competency with the sections of „Content structure“, add the
    chapter to `chapters` in `src/app.yaml`.
 5. Exercises from the patterns above, at least 4 per page, mixed kinds, a `Baukasten` task where forms are built.
+   1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`; then commit with Conventional Commits.
 
 ## Rules learned from mistakes

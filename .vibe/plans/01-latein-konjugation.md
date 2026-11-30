@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: code
+phase: commit
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -170,6 +170,26 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - Datenumfang: fünf Konjugationsgruppen (a, e, konsonantisch, i, gemischt) mit je zwei bis vier Übungsverben, dazu esse
   und posse; im Perfekt nur Verben mit vī- oder uī-Perfekt. Kein vollständiger Wortschatz eines Lernjahrs.
 - Sprache: deutsche Erklärungen, lateinische Beispiele mit Makrons; keine Audioaufgaben (keine Stimmen für Latein).
+
+### Gesamtprüfung (Lernenden-Check Kl. 6 und Fachprüfung Latein), behoben
+
+- Rückmeldungen und Zerlege-Regeln nannten die Zielform oder das abgefragte Verb: jetzt Regel mit fremdem Beispiel.
+- Imperativ der gemischten Konjugation fehlte in der Regel (cap-e, cap-i-te); Stamm capi- mit „i fällt vor e weg“
+  auf allen Seiten gleich erklärt.
+- Zerlegen-Zeile bei 360 px abgeschnitten: jetzt jeder Buchstabe ein Knopf, Trennstrich als Balken rechts davon,
+  eine Zeile auch bei nāvigāvērunt; Hinweistext „Tippe auf den letzten Buchstaben eines Steins“.
+- Einstiege, die die Antwort schon nannten (Imperfekt, Infinitiv Perfekt), umgeschrieben; Übersetzung wiederholte
+  den Erzählsatz (ersetzt); Mehrfachauswahl auf „Erzählen“ fragte dieselben Verben wie der Einstieg (ersetzt).
+- Markdown-Liste durch „1. Person“ am Zeilenanfang; mehrdeutige Einstiegsfrage (-e) auf a-/e-Seite; posse-Baustein
+  pot-/pos- als „Stamm“ (Aufgabe durch dēbēre ersetzt); Begriffe vereinheitlicht (Bindevokal, Perfekt-Endungen als
+  Personalendungen des Perfekts, clāmāre = rufen); Varianten ergänzt (fröhlich, Matrose, rennt, Grossvater,
+  „wir sind oft gesegelt“); Sonderimperative mit Herkunft, es! erklärt.
+- Offen, Runtime: Tabellen-Lücken zeigen nach falscher Antwort „[possum]: nicht richtig“ (Lösung in Klammern),
+  „Lösung“-Knopf steht bei Komponenten über der Rückmeldung, Dropdowns ~30 px hoch und alphabetisch, alte Rückmeldung
+  bleibt bis zum nächsten „Prüfen“, „Loslegen“ überspringt die Wiederholungsseite, Wiederholungs-Link zeigt die Id
+  „latein/wortarten“, letzte Seite ohne „Weiter“, Zuordnen-Rückmeldung allgemein.
+- Bewusst gelassen: generierte Aufgabe „gruppe-erkennen“ zieht auch Verben ohne Wörterliste; die Bedeutung steht in
+  der Aufgabe.
 
 ### Quellen
 
@@ -384,11 +404,11 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [x] Seite vergangenheit/erzaehlen; zeigt: Erzählung des Großvaters, Hintergrund und Handlung, Kapitelrückblick
 - [x] src/data/verben.yaml mit dem ersten generated-Exercise anlegen (Datensätze aus der Wortliste des Content-Guides)
 <!-- tasks: pages (10 added): the other pages or screens, after the pattern -->
-- [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
-- [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
+- [x] Update the content guide so that it describes the app as built (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
+- [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds and write under "Notes" what you
       fixed.
 
 ## Commit
@@ -401,7 +421,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 
 ### Tasks
 
-- [ ] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
+- [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
 - [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
