@@ -44,9 +44,31 @@ Chapter 2 `vergangenheit` – „Erzählen in der Vergangenheit“ (5-6):
 `esse-und-posse` stands on three pages on purpose (creator's decision): Präsens in chapter 1, eram/poteram and
 fuī/potuī where the tense is introduced.
 
-Later increments (not built): chapter 3 `stammformen` (7-8: perfekt-weitere-bildungen, stammformen,
-plusquamperfekt, historisches-praesens), chapter 4 `eigener-kopf` (7-8: ferre, ire, velle-nolle-malle), chapter 5
-`zukunft` (9-10: futur-i, futur-ii, defektive-verben).
+Chapter 3 `stammformen` – „Stammformen und Vorvergangenheit“ (7-8, increment 2):
+
+| File | `competencies` | „Ich kann …“ (map) |
+|---|---|---|
+| `src/stammformen/perfekt-weitere-bildungen.yaml` | `perfekt-weitere-bildungen` | das s-, Dehnungs-, Reduplikations- und Perfekt ohne Stammveränderung erkennen |
+| `src/stammformen/stammformen.yaml` | `stammformen` | die Stammformen eines Verbs nennen und aus einer Verbform die Grundform erschließen |
+| `src/stammformen/plusquamperfekt.yaml` | `plusquamperfekt` | das Plusquamperfekt Aktiv bilden und erkennen und als Vorvergangenheit erklären |
+| `src/stammformen/historisches-praesens.yaml` | `historisches-praesens` | das historische Präsens erkennen und entscheiden, ob Präsens oder Präteritum |
+
+Chapter 4 `eigener-kopf` – „Verben mit eigenem Kopf“ (7-8, increment 2):
+
+| File | `competencies` / `recap` | „Ich kann …“ (map) |
+|---|---|---|
+| `src/eigener-kopf/wiederholung.yaml` | `recap: [latein/lautgesetze]` | Lautveränderungen wie die Assimilation (ad-ferre → afferre) … erkennen (latein-wortbaum) |
+| `src/eigener-kopf/ferre.yaml` | `ferre` | die Formen von ferre und seinen Komposita wie auferre erkennen |
+| `src/eigener-kopf/ire.yaml` | `ire` | die Formen von ire und seinen Komposita wie redire bilden und erkennen |
+| `src/eigener-kopf/velle-nolle-malle.yaml` | `velle-nolle-malle` | die Formen von velle, nolle und malle erkennen und übersetzen |
+
+Later increment (not built): chapter 5 `zukunft` (9-10: futur-i, futur-ii, defektive-verben).
+
+Decisions of increment 2 (creator): the Perfektstamm stone carries every perfect formation without a tense sign; its
+feature is underlined in figures (dū<x>-, v<ē>n-, <cu>curr-, dēfend- without). Plusquamperfekt = Perfektstamm | -era- |
+Endung. Stammformen are named with four forms; the 4th is marked „brauchst du später“, never practised or explained.
+Historic present: „meist Präteritum, Präsens möglich, wo der deutsche Text es trägt“. īre without Futur; velle/nōlle/
+mālle with all Präsens and Imperfekt forms, Perfekt only named. Recap pages bring no setting (`recap-no-setting`).
 
 Out of scope: Passiv and Deponentien (#535), Konjunktiv (#536), Partizipien and nd-Formen (#534); sound laws are not
 explained (#528), only pointed to (pot- + s → poss-).
@@ -71,6 +93,10 @@ the grown Baukasten). The page `erzaehlen` has a section `geschichte` before `ue
 A recap page (`wiederholung`) is short, names its competency with the map's „Ich kann …“ sentence, and has at most
 one exercise. Chapter pages end with a look back on the last page (`imperativ`, `erzaehlen`): the Baukasten as it
 stands now.
+
+Story chapters 3–4 (grade band 7-8: short dialogues instead of drawn scenes): the grandfather's notebook and the storm
+again (perfect formations, Vorvergangenheit), a story from his childhood at the harbour with pirates (historic present,
+told about sixty years ago), then the children carry water to the Forum and argue who wants to go (ferre, īre, velle).
 
 Story (invented, marked as invented on the first page): Tullia (11, dark curls, yellow tunic) and her brother Lucius
 (9, short brown hair, green tunic) live in Rome with their grandfather (grey hair, beard; Latin `avus`). Chapter 1:
@@ -156,7 +182,10 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 - Figures in the app: baukasten-endungen-singular/-plural (personalendungen), baukasten-esse, baukasten-a-e,
   baukasten-kons-i, baukasten-infinitiv, baukasten-imperativ, zeitleiste-praesens (imperativ, Rückblick),
   baukasten-imperfekt + zeitleiste-imperfekt (imperfekt), baukasten-perfekt, baukasten-infinitiv-perfekt,
-  zeitleiste-vergangenheit (erzaehlen). A row may hold two forms (kind `_` = gap).
+  zeitleiste-vergangenheit (erzaehlen); baukasten-perfektbildungen, baukasten-stammformen (a row without stones is
+  text only: the 4th form), baukasten-plusquamperfekt + zeitleiste-vorvergangenheit (orange square before the band),
+  zeitleiste-historisch (rings = present inside the past), baukasten-ferre, baukasten-ire, baukasten-velle. A row may
+  hold two forms (kind `_` = gap). `_x_` in a stone's text underlines x (the feature of a perfect stem).
 - SVG rules: drawn at least 440 wide (wider when a row needs it) and shown 640 px wide, font size ≥ 24 (names 30), white text on stones with contrast ≥ 4.5:1, bottom right corner
   (licence badge) left empty; `alt` says what is shown, `caption` what to look at; no figure answers an exercise of
   the same page.
@@ -230,6 +259,13 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 
 - Zerlegen: each letter but the last is a button; pressed, a cut stands after it (bar on its right). Props `hinweis`
   (how to cut) and `trennen` ({b} letter, {n} position).
+- Increment 2, checked in Wiktionary (`la-verb`) or by the creator: scrībō scrīpsī scrīptum, mittō mīsī missum, maneō
+  mānsī mānsum, rīdeō rīsī, legō lēgī lēctum, videō vīdī vīsum, agō ēgī āctum, faciō fēcī, dō dare dedī datum, stō
+  stāre stetī, respondeō respondī respōnsum, ascendō ascendī, capiō cēpī captum, dēfendō dēfendī dēfēnsum, currō
+  cucurrī cursum, dūcō dūxī ductum, veniō vēnī ventum, parō, habitō, spectō, lūdō lūsī lūsum; ferō ferre tulī lātum,
+  afferō attulī allātum, auferō abstulī ablātum, īnferō intulī illātum; eō īre iī itum (iit, iērunt), redeō, exeō,
+  abeō, adeō; volō velle voluī, nōlō nōlle nōluī, mālō mālle māluī; puer, portus (in portū), ūnō diē, amīcus, pīrāta
+  (m), adsum adesse adfuī, arma (n Pl.), cibus, aqua, quis, quid, domī, domum, forum, nunc.
 - Further words, checked in Wiktionary (la-noun/la-adv/la-adj): avus (m), et, ubi, hodiē, nōn, laetus, quid, iam, nauta
   (m), ōlim, cotīdiē, saepe, subitō, mare (n), tranquillus, tempestās (f), appāreō/appārēre/appāruī, statim, tandem,
   nāvis (f, nāvem), posteā, sed, dē; servō/servāre/servāvī (retten), nāvigō/nāvigāre/nāvigāvī (segeln). Add new words

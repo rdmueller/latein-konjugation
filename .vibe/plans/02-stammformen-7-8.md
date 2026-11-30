@@ -225,11 +225,12 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
 - [x] Seite eigener-kopf/ire: Formen und Komposita (ich)
 - [x] Seite eigener-kopf/velle-nolle-malle: Präsens, Imperfekt, mit Infinitiv; Rückblick Kapitel 4 (ich)
 <!-- tasks: slices (9 added): one per competency, as written in Plan -->
-- [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
+- [x] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
-- [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
-- [ ] Run `npx --no -- lernapps check` until it passes.
+      Creator: Musterseite perfekt-weitere-bildungen: Ja, freigegeben – die übrigen 7 Seiten nach diesem Muster.
+- [x] Update the content guide so that it describes the app as it is now (`app-content-matches`).
+- [x] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every changed screen, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
 
 ## Commit
