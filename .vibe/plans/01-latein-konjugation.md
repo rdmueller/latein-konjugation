@@ -8,7 +8,7 @@ phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: latein-konjugation, first version
@@ -52,6 +52,8 @@ Perfekt zu bilden, zu bestimmen und in einer Erzählung zu deuten (erste Version
   Kapitel 2 eine Seefahrt erzählt (guess).
 - Komponente `Baukasten` (Creator: ja, klein und gut getestet, genau zwei Modi bauen/zerlegen): kein eingebauter
   Block zeigt farbige Steine mit Rückmeldung pro Stein.
+- Kein `scope`: die App hat keine `open-task` und folgt keinem Material des Creators (structure.md).
+- Bilder-Skript `scripts/baukasten.ts` (TypeScript, läuft mit Node) liest `src/data/steine.yaml` mit dem Paket `yaml` (devDependency).
 - Längen je Lemma vor dem Schreiben in Wiktionary prüfen und im Content-Guide als Liste festhalten (Creator).
 
 ## Notes
@@ -356,14 +358,14 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
       `npx --no -- lernapps create --archetype explainer`.
 - [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Daten und Bilder: src/data/steine.yaml, src/data/verben.yaml (Längen aus Wiktionary), scripts/baukasten.mjs erzeugt Baukasten- und Zeitleisten-SVGs; zeigt: Steine mit Legende bei 640 px
+- [x] Daten und Bilder: src/data/steine.yaml, src/data/verben.yaml (Längen aus Wiktionary), scripts/baukasten.mjs erzeugt Baukasten- und Zeitleisten-SVGs; zeigt: Steine mit Legende bei 640 px
 - [ ] Komponente Baukasten (bauen, zerlegen) mit Logikmodul und Tests; zeigt: Form aus Steinen bauen bzw. zerlegen, Rückmeldung pro Stein, Tastatur, aria-live, 360 px
 - [ ] Musterseite praesens/personalendungen mit Wiederholungsseite praesens/wiederholung; zeigt: Einstieg, Baukasten-Bild, Wörter, mind. 4 Übungen leicht bis schwer
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
@@ -379,7 +381,8 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [ ] Seite vergangenheit/perfekt; zeigt: Perfektstamm mit v/u, Perfekt-Endungen, fuī/potuī
 - [ ] Seite vergangenheit/infinitiv-perfekt; zeigt: Perfektstamm + -isse
 - [ ] Seite vergangenheit/erzaehlen; zeigt: Erzählung des Großvaters, Hintergrund und Handlung, Kapitelrückblick
-<!-- tasks: pages (9 added): the other pages or screens, after the pattern -->
+- [ ] src/data/verben.yaml mit dem ersten generated-Exercise anlegen (Datensätze aus der Wortliste des Content-Guides)
+<!-- tasks: pages (10 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
