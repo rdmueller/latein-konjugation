@@ -1,0 +1,237 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Imperfekt: das Tempuszeichen -ba-"
+description: Das Imperfekt Aktiv am Tempuszeichen -ba- erkennen und bilden, dazu eram und poteram.
+competencies: [imperfekt, esse-und-posse]
+blocks:
+  - type: section
+    id: einstieg
+    title: Der Großvater erzählt
+    blocks:
+      - type: text
+        text: |
+          Am Abend setzen sich Tullia und Lucius zum Großvater. Er beginnt: „Ōlim nauta eram. Cotīdiē nāvigābam.“ –
+          „Einst war ich Seemann. Jeden Tag segelte ich.“
+
+          Nach dieser Seite kannst du Formen der Vergangenheit mit dem Zeichen -ba- erkennen und bilden. Du brauchst
+          dafür die Stämme und Endungen des Präsens.
+      - type: single-choice
+        id: wann-segeln
+        text: "„Nāvigābam“ – wann segelt der Großvater?"
+        options:
+          - text: jetzt gerade
+            correct: false
+            info: "Jetzt hieße es im Präsens: nāvigō (ich segle)."
+          - text: früher
+            correct: true
+            info: "Er erzählt von früher. Das -ba- in nāvigābam zeigt die Vergangenheit."
+          - text: morgen
+            correct: false
+            info: Von morgen erzählt der Großvater nicht. „Ōlim“ heißt einst, also früher.
+        explanation: Zwischen Stamm und Endung steht ein neuer Baustein. Er zeigt die Zeit.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – ein neuer Stein für die Zeit
+    blocks:
+      - type: text
+        text: |
+          Ein Verb zeigt auch die **Zeit (Tempus)**. Das **Imperfekt** ist eine Zeit der Vergangenheit. Sein
+          **Tempuszeichen** (oranges Sechseck) steht zwischen Stamm und Endung:
+
+          - a- und e-Konjugation: **-ba-** (clāmā-ba-t, monē-ba-t)
+          - konsonantische, i- und gemischte Konjugation: **-ēba-** (reg-ēba-t, audi-ēba-t, capi-ēba-t)
+
+          In der 1. Person Singular endet das Imperfekt auf **-m**: clāmā-ba-m. Vor -m, -t und -nt ist das a kurz,
+          sonst lang: clāmābam, aber clāmābās. Im Deutschen übersetzt du das Imperfekt meist mit dem Präteritum
+          (ich rief).
+      - type: figure
+        image: images/baukasten-imperfekt.svg
+        alt: "Drei Zeilen: clāmā, ba, m neben clāmā, bā, mus; reg, ēba, t neben reg, ēba, nt; audi, ēba, t neben capi, ēba, t."
+        caption: Das orange Tempuszeichen steht zwischen dem blauen Stamm und der lila Endung.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/zeitleiste-imperfekt.svg
+        alt: "Ein Zeitpfeil mit einem langen Band über der Vergangenheit, beschriftet Imperfekt: Hintergrund. Rechts bei jetzt steht Präsens."
+        caption: "Das Imperfekt liegt in der Vergangenheit, links von jetzt."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: "Imperfekt von esse und posse"
+        header: [esse, posse]
+        rows:
+          - ["eram – ich war", "poteram – ich konnte"]
+          - ["erās – du warst", "poterās – du konntest"]
+          - ["erat – er, sie, es war", "poterat – er, sie, es konnte"]
+          - ["erāmus – wir waren", "poterāmus – wir konnten"]
+          - ["erātis – ihr wart", "poterātis – ihr konntet"]
+          - ["erant – sie waren", "poterant – sie konnten"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: esse hat im Imperfekt keinen ba-Stein, aber dieselben Endungen mit -m vorne. posse ist wieder pot- + esse.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Sprich nauta wie „nauta“ mit au wie in „Haus“, cotīdiē wie „kotidi-e“.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: nāvigāre
+            source: segeln
+            forms: [nāvigō]
+          - target: nauta
+            source: der Seemann
+            gender: m
+          - target: ōlim
+            source: einst, früher
+          - target: cotīdiē
+            source: jeden Tag
+          - target: saepe
+            source: oft
+          - target: labōrāre
+            source: arbeiten
+            forms: [labōrō]
+          - target: habēre
+            source: haben
+            forms: [habeō]
+          - target: timēre
+            source: (sich) fürchten
+            forms: [timeō]
+          - target: petere
+            source: aufsuchen, erstreben
+            forms: [petō]
+          - target: cupere
+            source: wünschen
+            forms: [cupiō]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: praesens-imperfekt
+        text: Jetzt oder früher? Ordne zu.
+        pairs:
+          - { left: nāvigābat, right: "er, sie segelte" }
+          - { left: nāvigāmus, right: wir segeln }
+          - { left: nāvigābant, right: sie segelten }
+          - { left: nāvigat, right: "er, sie segelt" }
+          - { left: nāvigābāmus, right: wir segelten }
+        explanation: "Mit -ba- ist es Imperfekt (Vergangenheit), ohne -ba- Präsens."
+
+      - type: true-false
+        id: audiebant-praesens
+        text: audiēbant ist eine Präsensform.
+        answer: false
+        hint: Suche zwischen Stamm und Endung nach einem Tempuszeichen.
+        explanation: "In audi-ēba-nt steht das Tempuszeichen -ēba-: Imperfekt, sie hörten."
+
+      - type: vue-component
+        id: imperfekt-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          trennen: "Trennstrich nach {b}"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Tempuszeichen und Endung: labōrābātis."
+              teile: [{ art: stamm, text: labōrā }, { art: tempus, text: bā }, { art: endung, text: tis }]
+              regeln: &regeln-ba
+                - "a‑ und e‑Konjugation: Der Stamm reicht bis zum langen Vokal (labōrā‑, timē‑)."
+                - "Das Tempuszeichen des Imperfekts ist ‑ba‑ (in der a‑ und e‑Konjugation)."
+                - "Die Personalendung steht ganz am Ende."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Tempuszeichen und Endung: timēbant."
+              teile: [{ art: stamm, text: timē }, { art: tempus, text: ba }, { art: endung, text: nt }]
+              regeln: *regeln-ba
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Tempuszeichen und Endung: petēbat."
+              teile: [{ art: stamm, text: pet }, { art: tempus, text: ēba }, { art: endung, text: t }]
+              regeln: &regeln-eba
+                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (pet‑ere → pet‑)."
+                - "Hier heißt das Tempuszeichen ‑ēba‑ – das ē gehört dazu."
+                - "Die Personalendung steht ganz am Ende."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Tempuszeichen und Endung: dormiēbam."
+              teile: [{ art: stamm, text: dormi }, { art: tempus, text: ēba }, { art: endung, text: m }]
+              regeln:
+                - "i‑Konjugation: Der Stamm reicht bis zum i (dormī‑re → dormi‑)."
+                - "Hier heißt das Tempuszeichen ‑ēba‑ – das ē gehört dazu."
+                - "Die 1. Person Singular endet im Imperfekt auf ‑m."
+        examples:
+          accepted: [{ answer: [labōrā, bā, tis], seed: 1 }, { answer: [timē, ba, nt], seed: 2 }]
+          rejected: [{ answer: [labōr, ābā, tis], seed: 1 }, { answer: [tim, ēba, nt], seed: 2 }]
+
+      - type: language-task
+        id: esse-imperfekt
+        task: Ergänze das Imperfekt von esse. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: esse im Imperfekt
+          header: [Singular, Plural]
+          rows:
+            - [eram, "[erāmus]"]
+            - ["[erās]", erātis]
+            - ["[erat]", "[erant]"]
+
+      - type: language-task
+        id: imperfekt-bilden
+        task: Bilde die Form im Imperfekt. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "habēre · 3. Person Plural"
+            target: habēbant
+            mistakes:
+              - answer: habent
+                message: "Das ist Präsens. Im Imperfekt steht -ba- zwischen Stamm und Endung."
+          - cue: "cupere · 1. Person Singular"
+            target: cupiēbam
+            mistakes:
+              - answer: cupibam
+                message: "cupere ist gemischt: Stamm cupi-, Tempuszeichen -ēba-."
+              - answer: cupiēbō
+                message: "Im Imperfekt endet die 1. Person Singular auf -m."
+          - cue: "posse · 3. Person Singular"
+            target: poterat
+            mistakes:
+              - answer: possēbat
+                message: "posse bildet das Imperfekt aus pot- und erat: pot-erat."
+          - cue: "petere · 1. Person Plural"
+            target: petēbāmus
+            mistakes:
+              - answer: petbāmus
+                message: "In der konsonantischen Konjugation heißt das Tempuszeichen -ēba-."
+
+      - type: language-task
+        id: imperfekt-uebersetzen
+        task: Was erzählt der Großvater? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: (Einst|Früher) war ich (ein |)Seemann.
+            target: Ōlim nauta eram.
+            mistakes:
+              - answer: Einst bin ich Seemann.
+                message: "eram ist Imperfekt: ich war."
+            examples: { accepted: [Früher war ich ein Seemann], rejected: [Einst war er Seemann.] }
+          - source: (Wir segelten oft|Oft segelten wir).
+            target: Saepe nāvigābāmus.
+            mistakes:
+              - answer: Wir segeln oft.
+                message: "Das -bā- zeigt das Imperfekt: wir segelten."
+            examples: { accepted: [oft segelten wir], rejected: [Ihr segeltet oft.] }
+
+      - type: text
+        text: Als Nächstes erzählt der Großvater, was dann geschah – dafür braucht er eine zweite Zeit der Vergangenheit, das Perfekt.

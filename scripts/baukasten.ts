@@ -512,17 +512,19 @@ function zeitleistePraesens(): string {
 }
 
 /** The Zeitleiste of chapter 2: a band for the Imperfekt (background), points for the Perfekt (events). */
-function zeitleisteVergangenheit(): string {
+function zeitleisteVergangenheit(mitPerfekt: boolean): string {
   const y = 230;
   const t = (x: number, yy: number, text: string, anchor = "start", weight = "400") =>
     `<text x="${x}" y="${yy}" font-family="${SANS}" font-size="${TEXT}" font-weight="${weight}" text-anchor="${anchor}" fill="#1a1a1a">${esc(text)}</text>`;
-  const points = [90, 190, 290].map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`).join("");
+  const points = (mitPerfekt ? [90, 190, 290] : [])
+    .map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`)
+    .join("");
   const body =
     t(16, 42, "Erzählen in der Vergangenheit", "start", "700") +
     `<rect x="24" y="118" width="330" height="34" rx="10" fill="#c9d6ea" stroke="#1a1a1a" stroke-width="1.5"/>` +
     t(24, 100, "Imperfekt: Hintergrund (Band)") +
     points +
-    t(24, 190, "Perfekt: Handlung (Punkte)") +
+    (mitPerfekt ? t(24, 190, "Perfekt: Handlung (Punkte)") : "") +
     `<line x1="24" y1="${y}" x2="596" y2="${y}" stroke="#1a1a1a" stroke-width="4"/>` +
     `<polygon points="616,${y} 594,${y - 12} 594,${y + 12}" fill="#1a1a1a"/>` +
     t(24, y + 44, "Vergangenheit") +
@@ -533,6 +535,7 @@ function zeitleisteVergangenheit(): string {
 }
 
 writeFileSync(new URL("src/images/zeitleiste-praesens.svg", root), zeitleistePraesens());
-writeFileSync(new URL("src/images/zeitleiste-vergangenheit.svg", root), zeitleisteVergangenheit());
+writeFileSync(new URL("src/images/zeitleiste-imperfekt.svg", root), zeitleisteVergangenheit(false));
+writeFileSync(new URL("src/images/zeitleiste-vergangenheit.svg", root), zeitleisteVergangenheit(true));
 for (const b of bilder) writeFileSync(new URL(`src/images/${b.datei}`, root), bild(b));
-console.log(`${bilder.length + 2} Bilder geschrieben.`);
+console.log(`${bilder.length + 3} Bilder geschrieben.`);
