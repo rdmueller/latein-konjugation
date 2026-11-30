@@ -64,6 +64,10 @@ A content page has these sections, ids fixed, titles fitting the page:
 4. `uebung` – at least 4 exercises, easy → hard, mixed kinds (see patterns), the last applying it in the story.
 5. Last line of the page (text in `uebung`): what comes next.
 
+Chapter-end pages add a section `rueckblick` (imperativ: Zeitleiste Präsens and the Baukasten so far; erzaehlen:
+the grown Baukasten). The page `erzaehlen` has a section `geschichte` before `uebung`: the grandfather's story as a
+2-column table Latein | Deutsch, marked `# reading-text`.
+
 A recap page (`wiederholung`) is short, names its competency with the map's „Ich kann …“ sentence, and has at most
 one exercise. Chapter pages end with a look back on the last page (`imperativ`, `erzaehlen`): the Baukasten as it
 stands now.
@@ -103,7 +107,7 @@ Length: ≤ 350 words to read and ≤ 350 in tasks and feedback per page; explan
 | Tabelle füllen | build | `language-task` `mode: table`, Singular and Plural as two tasks or rows, `form: { accents: ok }` | `[monēs]` |
 | Form bauen | build | component `Baukasten` mode `bauen` (stones per slot), or `language-task` `write` with `cue` | `cue: "audīre · 3. Person Plural"` → audiunt |
 | Form zerlegen | determine | component `Baukasten` mode `zerlegen` | regēbant → reg + ēba + nt |
-| Klasse erkennen | assign | `matching` Infinitiv + 1. Sg. → Konjugation | capere, capiō → gemischte |
+| Klasse erkennen | assign | `matching` Infinitiv + 1. Sg. → Konjugation; `generated` `gruppe-erkennen` (choice) from `src/data/verben.yaml` | capere, capiō → gemischte |
 | Stimmt das? | judge | `true-false` with `hint` | „possum heißt ich muss.“ |
 | Übersetzen | understand | `language-task` `direction: to-source`, `form: { punctuation: ok, case: ok }`, variants `(a|b)` | „Lūcius dormit.“ → Lucius schläft. |
 | Zeiten ordnen | order | `ordering` | Zeitleiste |
@@ -117,6 +121,15 @@ Rules for every exercise:
 - Only unambiguous forms; where a form is ambiguous, all readings count (e.g. `-it` of a verb whose Präsens and Perfekt
   stem look alike is avoided).
 - Chapter 2 perfect: only verbs with vī/uī perfect (list below).
+- `language-task` `mode: choice`: a mistake's `answer` is the word of the gap, not the whole sentence. The runtime sorts
+  the options alphabetically.
+- Zerlegen rules name the class: a-Konj. „Der Stamm reicht bis zum a (vocā-re → vocā-)“, e-Konj. „bis zum e“, kons.
+  „Stamm auf Konsonant, dann Bindevokal i (vor -nt u)“, i-Konj. „bis zum i, vor -nt Bindevokal u“, gemischt „bis zum
+  i (cupi-s), Bindevokal nur vor -nt“. Perfekt: one way throughout: Perfektstamm with v/u as one stone + Perfekt-Endung
+  (nāvigāv|ērunt, timu|istī).
+- Each Baukasten block passes `steine: { data: steine }`, `deineForm`, `trennen`, `zuViele` and `aufgaben`; texts
+  with a hyphen before an ending use U+2011 (non-breaking hyphen) so feedback never breaks after the hyphen.
+- Tables of forms: 2 columns (Singular | Plural, or two verbs side by side).
 
 Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 
@@ -131,14 +144,20 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 
 ## Figures
 
-- `src/data/steine.yaml`: stone kinds `{ id, name, farbe, rand, form }`. Kinds now: `stamm` (blue rectangle),
+- `src/data/steine.yaml`: stone kinds `{ id, name, farbe, schrift, form }`. Kinds now: `stamm` (blue rectangle),
   `perfektstamm` (rectangle, darker blue with stripes; v/u underlined as Perfektkennzeichen), `bindevokal` (grey,
   small wedge), `tempus` (orange hexagon), `endung` (purple, with a notch on the left). #535 adds `passiv-endung`,
-  #536 a green `modus` stone: a new record, no code change. Every kind has colour **and** shape, and the figure's
+  #536 a green `modus` stone: a new record, no code change. Also `infinitiv` (magenta, arrow point: -re, -se, -isse).
+  Shapes the script and the component know: rechteck, streifen, keil, sechseck, kerbe, spitze; a new shape needs a
+  case in `scripts/baukasten.ts` (`shape`) and a class `.baukasten-form-<form>` in `Baukasten.vue`. Every kind has colour **and** shape, and the figure's
   legend names both.
 - `scripts/baukasten.mjs` writes the figures `src/images/baukasten-*.svg` and `src/images/zeitleiste-*.svg` from
   `steine.yaml` and its own list of forms. Run `node scripts/baukasten.mjs` after a change; commit the SVGs.
-- SVG rules: width 640, font size ≥ 24 (names 30), white text on stones with contrast ≥ 4.5:1, bottom right corner
+- Figures in the app: baukasten-endungen-singular/-plural (personalendungen), baukasten-esse, baukasten-a-e,
+  baukasten-kons-i, baukasten-infinitiv, baukasten-imperativ, zeitleiste-praesens (imperativ, Rückblick),
+  baukasten-imperfekt + zeitleiste-imperfekt (imperfekt), baukasten-perfekt, baukasten-infinitiv-perfekt,
+  zeitleiste-vergangenheit (erzaehlen). A row may hold two forms (kind `_` = gap).
+- SVG rules: drawn at least 440 wide (wider when a row needs it) and shown 640 px wide, font size ≥ 24 (names 30), white text on stones with contrast ≥ 4.5:1, bottom right corner
   (licence badge) left empty; `alt` says what is shown, `caption` what to look at; no figure answers an exercise of
   the same page.
 - Zeitleiste: arrow Vergangenheit → jetzt → Zukunft. `zeitleiste-praesens.svg`: Präsens point at „jetzt“.
@@ -208,7 +227,12 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 | possum | posse | können | – | potuī |
 | ferō | ferre | tragen | – | (only Imperativ fer named) |
 
-- Further words (nouns, adverbs) are checked in Wiktionary when a page first uses them and added here.
+- Further words, checked in Wiktionary (la-noun/la-adv/la-adj): avus (m), et, ubi, hodiē, nōn, laetus, quid, iam, nauta
+  (m), ōlim, cotīdiē, saepe, subitō, mare (n), tranquillus, tempestās (f), appāreō/appārēre/appāruī, statim, tandem,
+  nāvis (f, nāvem), posteā, sed, dē; servō/servāre/servāvī (retten), nāvigō/nāvigāre/nāvigāvī (segeln). Add new words
+  here when a page first uses them.
+- `src/data/verben.yaml`: records `{ inf, sg1, bedeutung, klasse, grund }` (never a field `de`: the build reads it as a
+  language).
 - No textbook texts or pictures; the creator's material (none) would stay local.
 
 ## Adding a chapter or round
@@ -226,4 +250,9 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 
 ## Rules learned from mistakes
 
-None yet.
+- A mistake of a `choice` task is the gap's word; a whole sentence never matches (learner check of the pattern page).
+- A record field named like a language (`de`) turns the record into a language map: use `bedeutung`.
+- A text with „: “ inside a YAML plain scalar breaks the file: quote it or use `>-`.
+- The selected stone is marked with „●“, not „✓“: a tick next to a wrong answer read as „right“ (learner check).
+- Lateinische Wörterbücher führen Verben unter der 1. Person Singular; say „In Wörterlisten: vocāre, vocō“ (Fachprüfung).
+- Don't offer stones that build wrong lengths (laudā + ō); keep choices to endings that fit the stem (Fachprüfung).
