@@ -40,6 +40,8 @@ const props = defineProps<{
   deineForm: string;
   /** The name of a cut button, with {b} for the letter before it. */
   trennen: string;
+  /** The message for more parts than the form has, with {n} for the number of stones (used by Baukasten.ts). */
+  zuViele: string;
   /** The task number, which the explainer gives. */
   seed: number;
   /** Whether the explainer checked the answer shown now. */
@@ -70,6 +72,18 @@ function choose(slot: number, stone: string): void {
   chosen.value[slot] = stone;
   const all = chosen.value.every((c) => c !== undefined);
   emit("answer", all ? chosen.value.map((c) => c ?? "") : undefined);
+}
+
+// the arrow keys move between the cut buttons, as between the stones of a slot
+function move(event: KeyboardEvent): void {
+  if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+  const here = event.currentTarget as HTMLElement;
+  const all = Array.from(here.parentElement?.querySelectorAll<HTMLElement>(".baukasten-schnitt") ?? []);
+  const next = all[all.indexOf(here) + (event.key === "ArrowRight" ? 1 : -1)];
+  if (next) {
+    event.preventDefault();
+    next.focus();
+  }
 }
 
 function toggle(index: number): void {
@@ -128,6 +142,7 @@ function toggle(index: number): void {
           :aria-pressed="cuts.includes(index)"
           :aria-label="trennen.replace('{b}', letter)"
           @click="toggle(index)"
+          @keydown="move"
         >
           {{ cuts.includes(index) ? "|" : "·" }}
         </button>
@@ -194,9 +209,10 @@ function toggle(index: number): void {
     0 0 0 5px var(--page-text);
 }
 
-.baukasten-gewaehlt::after {
-  content: "✓";
-  margin-left: 0.4rem;
+.baukasten-gewaehlt::before {
+  content: "●";
+  margin-right: 0.4rem;
+  font-size: 0.8em;
 }
 
 /* the shapes of the stone kinds, a mark besides the colour */
@@ -233,9 +249,11 @@ function toggle(index: number): void {
 }
 
 .baukasten-zerlegen {
+  flex-wrap: nowrap;
+  overflow-x: auto;
   gap: 0;
   font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace;
-  font-size: 1.5rem;
+  font-size: 1.3rem;
 }
 
 .baukasten-buchstabe {
@@ -243,7 +261,8 @@ function toggle(index: number): void {
 }
 
 .baukasten-schnitt {
-  min-width: 1.75rem;
+  flex: none;
+  min-width: 1.5rem;
   min-height: 2.75rem;
   padding: 0;
   border: 1px solid var(--page-border);

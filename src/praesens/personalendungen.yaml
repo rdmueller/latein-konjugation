@@ -13,20 +13,20 @@ blocks:
           Lucius und ihr Großvater sind erfundene Figuren; sie begleiten dich durch diese App.
 
           Im Deutschen sagt ein Wort **vor** dem Verb, wer handelt: *ich* rufe, *wir* rufen. Nach dieser Seite kannst du
-          an der lateinischen Verbform selbst ablesen, wer handelt.
+          das auch im Lateinischen. Ein Strich über einem Vokal (ā) heißt übrigens: lang sprechen.
       - type: single-choice
         id: wer-ruft
-        text: "Clāmō heißt „ich rufe“, clāmās heißt „du rufst“. Welcher Teil zeigt, wer ruft?"
+        text: "Clāmāmus heißt „wir rufen“, clāmātis heißt „ihr ruft“. Welcher Teil zeigt, wer ruft?"
         options:
-          - text: der Anfang clām-
+          - text: der Anfang clāmā-
             correct: false
             info: Der Anfang ist in beiden Formen gleich. Er sagt, was jemand tut, nämlich rufen.
-          - text: das Ende -ō oder -s
+          - text: das Ende -mus oder -tis
             correct: true
-            info: Nur das Ende ist verschieden. Es zeigt, ob ich rufe oder du rufst.
-          - text: das ganze Wort
+            info: Nur das Ende ist verschieden. Es zeigt, ob wir rufen oder ihr ruft.
+          - text: der Strich über dem a
             correct: false
-            info: Ein Teil des Wortes bleibt gleich. Vergleiche die beiden Formen Buchstabe für Buchstabe.
+            info: Der Strich steht in beiden Formen. Er zeigt nur, dass man das a lang spricht.
         explanation: Was in beiden Formen gleich bleibt, sagt, was getan wird. Was sich ändert, sagt, wer es tut.
 
   - type: section
@@ -35,10 +35,12 @@ blocks:
     blocks:
       - type: text
         text: |
-          Eine lateinische Verbform ist gebaut wie aus Steinen eines Baukastens, dem **Konjugationsbaukasten**. Auf
-          dieser Seite brauchst du zwei Steinarten:
+          Ein Verb durch die Personen beugen (ich rufe, du rufst …) heißt **konjugieren** (Konjugation). Eine
+          lateinische Verbform ist gebaut wie aus Steinen eines Baukastens, dem **Konjugationsbaukasten**. Unser
+          Beispiel ist clāmāre, (laut) rufen. Auf dieser Seite brauchst du zwei Steinarten:
 
-          - Der blaue, eckige Stein ist der **Stamm**. Er sagt, *was* getan wird: clāmā- heißt rufen.
+          - Der blaue, eckige Stein ist der **Stamm**. Er sagt, *was* getan wird: clāmā- heißt rufen. In der
+            1. Person Singular fällt sein a weg, vor -t und -nt wird es kurz (ohne Strich).
           - Der lila Stein mit der Kerbe ist die **Personalendung**. Sie sagt, *wer* es tut.
 
           Die Personalendung zeigt zwei Dinge: die **Person** (1. Person: ich, wir; 2. Person: du, ihr; 3. Person: er,
@@ -47,7 +49,7 @@ blocks:
       - type: figure
         image: images/baukasten-endungen-singular.svg
         alt: "Drei Formen von clāmāre aus je zwei Steinen: clām und ō (ich rufe), clāmā und s (du rufst), clāma und t (er, sie, es ruft)."
-        caption: "Singular: Der blaue Stamm sagt „rufen“, die lila Endung sagt, wer ruft."
+        caption: "Singular: Der blaue Stamm sagt „rufen“ – mal mit langem a, mal mit kurzem, mal ohne a. Die lila Endung sagt, wer ruft."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: figure
@@ -76,10 +78,7 @@ blocks:
           - type: text
             text: |
               Im Lateinischen steht meist kein Wort für ich, du oder wir: **Clāmō.** heißt schon „Ich rufe.“ Die Endung
-              sagt es. Die 1. Person Singular endet auf -ō, bei manchen Verben und Zeiten auf -m (das kommt bald).
-
-              Der Stamm sieht nicht immer gleich aus: Vor -ō fällt das a weg, vor -t und -nt wird es kurz gesprochen und ohne Strich geschrieben.
-              Warum, erfährst du bei der a-Konjugation.
+              sagt es. Statt -ō steht bei manchen Verben und Zeiten -m (das kommt auf der nächsten Seite).
 
   - type: section
     id: woerter
@@ -87,8 +86,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          So sprichst du: v wie w (vocat klingt „wokat“), c immer wie k. Ein Strich über einem Vokal (ā) heißt: lang
-          sprechen. In Wörterlisten steht ein Verb in der **Grundform (Infinitiv)** und in der 1. Person Singular: vocāre,
+          So sprichst du: v wie w (vocat klingt „wokat“), c immer wie k. In Wörterlisten steht ein Verb in der **Grundform (Infinitiv)** und in der 1. Person Singular: vocāre,
           vocō – rufen.
       - type: vocabulary
         caption: Neue Wörter
@@ -129,11 +127,11 @@ blocks:
         explanation: Schau nur auf das Ende der Form. Die Endung zeigt Person und Zahl.
 
       - type: true-false
-        id: ohne-pronomen
-        text: "Labōrō heißt „ich arbeite“, obwohl kein eigenes Wort für „ich“ dasteht."
-        answer: true
-        hint: Schau auf die Endung -ō.
-        explanation: Die Endung -ō zeigt die 1. Person Singular. Ein Wort für „ich“ braucht das Lateinische nicht.
+        id: vocant-pruefen
+        text: "Vocant kann „er ruft“ heißen."
+        answer: false
+        hint: Schau auf die Endung -nt. Ist das eine Person oder sind es mehrere?
+        explanation: "-nt zeigt die 3. Person Plural: vocant heißt „sie rufen“. „Er ruft“ heißt vocat."
 
       - type: language-task
         id: form-im-satz
@@ -145,33 +143,33 @@ blocks:
             target: Tullia [cantat].
             distractors: [[cantant, cantās]]
             mistakes:
-              - answer: Tullia cantant.
+              - answer: cantant
                 message: "-nt steht für mehrere (3. Person Plural). Tullia ist aber eine Person."
-              - answer: Tullia cantās.
+              - answer: cantās
                 message: "-s steht für die 2. Person Singular (du). Über Tullia spricht man in der 3. Person."
           - source: Wir singen.
             target: "[Cantāmus]."
             distractors: [[Cantātis, Cantant]]
             mistakes:
-              - answer: Cantātis.
+              - answer: Cantātis
                 message: "-tis steht für die 2. Person Plural (ihr). Gesucht ist die 1. Person Plural."
-              - answer: Cantant.
+              - answer: Cantant
                 message: "-nt steht für die 3. Person Plural (sie). Gesucht ist die 1. Person Plural."
           - source: Tullia und Lucius arbeiten.
             target: Tullia et Lūcius [labōrant].
             distractors: [[labōrat, labōrāmus]]
             mistakes:
-              - answer: Tullia et Lūcius labōrat.
+              - answer: labōrat
                 message: "Tullia und Lucius sind zwei, also Plural. -t steht für eine Person."
-              - answer: Tullia et Lūcius labōrāmus.
+              - answer: labōrāmus
                 message: "-mus steht für die 1. Person Plural (wir). Über Tullia und Lucius spricht man in der 3. Person."
           - source: Der Großvater ruft.
             target: Avus [vocat].
             distractors: [[vocō, vocant]]
             mistakes:
-              - answer: Avus vocō.
+              - answer: vocō
                 message: "-ō steht für die 1. Person Singular (ich). Hier ruft der Großvater: 3. Person."
-              - answer: Avus vocant.
+              - answer: vocant
                 message: "-nt steht für mehrere. Der Großvater ist eine Person."
 
       - type: vue-component
@@ -181,6 +179,7 @@ blocks:
           steine: { data: steine }
           deineForm: "Deine Form: {form}"
           trennen: "Trennstrich nach {b}"
+          zuViele: "Diese Form hat nur {n} Steine."
           aufgaben:
             - modus: bauen
               auftrag: "Baue die Form: wir singen."
@@ -225,12 +224,13 @@ blocks:
           steine: { data: steine }
           deineForm: "Deine Steine: {form}"
           trennen: "Trennstrich nach {b}"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
           aufgaben:
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: vocātis."
               teile: [{ art: stamm, text: vocā }, { art: endung, text: tis }]
               regeln: &regeln-zerlegen
-                - "Der Stamm bleibt in allen Formen fast gleich: Vor ‑ō fällt das a weg, vor ‑t und ‑nt ist es kurz."
+                - "Der Stamm reicht bis zum a: Nimm die Grundform ohne ‑re (vocā‑re, laudā‑re). Danach beginnt die Endung."
                 - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: laudant."
@@ -250,7 +250,7 @@ blocks:
 
       - type: language-task
         id: saetze-uebersetzen
-        task: Was rufen sich die drei zu? Übersetze ins Deutsche.
+        task: Was sagen Tullia und Lucius über die Familie? Übersetze ins Deutsche.
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }
@@ -261,12 +261,12 @@ blocks:
               - answer: Sie arbeiten.
                 message: "-tis zeigt die 2. Person Plural, nicht die 3."
             examples: { accepted: [ihr arbeitet], rejected: [Ihr arbeitetet.] }
-          - source: (Der |)(Großvater|Opa) singt.
+          - source: (Der |)(Großvater|Grossvater|Opa) singt.
             target: Avus cantat.
             mistakes:
               - answer: Der Großvater singen.
                 message: "-t steht für eine Person (3. Person Singular): er singt."
-            examples: { accepted: [Großvater singt.], rejected: [Der Großvater sang.] }
+            examples: { accepted: [Großvater singt., Opa singt], rejected: [Der Großvater sang.] }
           - source: Wir rufen.
             target: Vocāmus.
             mistakes:

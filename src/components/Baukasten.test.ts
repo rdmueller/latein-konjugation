@@ -95,3 +95,10 @@ test("describe states task and solution; unanswered has a text", () => {
   );
   expect(unanswered(props, "de").length).toBeGreaterThan(0);
 });
+
+test("zerlegen: more parts than stones get the message zuViele", () => {
+  const task = generate(2, props);
+  const withText = { ...props, zuViele: "Diese Form hat nur {n} Steine." };
+  expect(reason(task, ["re", "g", "u", "nt"], withText)).toBe("Diese Form hat nur 3 Steine.");
+  expect(reason(task, ["re", "g", "u", "nt"], props)).toBe("Der Stamm von regere ist reg-.");
+});

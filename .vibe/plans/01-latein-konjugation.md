@@ -367,7 +367,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] Daten und Bilder: src/data/steine.yaml, src/data/verben.yaml (Längen aus Wiktionary), scripts/baukasten.mjs erzeugt Baukasten- und Zeitleisten-SVGs; zeigt: Steine mit Legende bei 640 px
 - [x] Komponente Baukasten (bauen, zerlegen) mit Logikmodul und Tests; zeigt: Form aus Steinen bauen bzw. zerlegen, Rückmeldung pro Stein, Tastatur, aria-live, 360 px
-- [ ] Musterseite praesens/personalendungen mit Wiederholungsseite praesens/wiederholung; zeigt: Einstieg, Baukasten-Bild, Wörter, mind. 4 Übungen leicht bis schwer
+- [x] Musterseite praesens/personalendungen mit Wiederholungsseite praesens/wiederholung; zeigt: Einstieg, Baukasten-Bild, Wörter, mind. 4 Übungen leicht bis schwer
 <!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A

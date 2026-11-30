@@ -39,6 +39,8 @@ export interface Aufgabe {
 export interface Props {
   steine: Steinart[];
   aufgaben: Aufgabe[];
+  /** The message when the learner made more parts than the form has, with {n} for the number of stones. */
+  zuViele?: string;
 }
 
 export type Task = Aufgabe;
@@ -86,13 +88,15 @@ export function firstWrong(task: Task, answer: Answer): number {
 }
 
 /** The rule of the first wrong slot. */
-export function reason(task: Task, answer: Answer, _props?: Props, _lang?: string): string | undefined {
+export function reason(task: Task, answer: Answer, props?: Props, _lang?: string): string | undefined {
+  if (answer.length > task.teile.length && props?.zuViele)
+    return props.zuViele.replace("{n}", String(task.teile.length));
   const i = firstWrong(task, answer);
   return i < 0 ? undefined : task.regeln[i];
 }
 
 export function unanswered(_props: unknown, _lang: string): string {
-  return "Wähle für jeden Platz einen Stein oder setze die Trennstriche.";
+  return "Du bist noch nicht fertig: Wähle für jeden Platz einen Stein, oder setze beim Trennen einen Trennstrich.";
 }
 
 /** The letters of a form, one per grapheme (a vowel with its macron is one letter). */
