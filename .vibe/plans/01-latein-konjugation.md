@@ -426,15 +426,16 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [x] (skipped: Repo, gh-pages und Pages hat der Creator eingerichtet; work liegt auf main auf, Default-Branch main (Pages-API über den Proxy nicht lesbar)) Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [x] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
-- [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
+- [x] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
       whether it may go online. Stop and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
+      Creator: PR #1 ist gemerged (main = 3398f87, Merge-Commit; Deploy läuft gerade).
+- [x] (skipped: Merge hat der Mensch gemacht (PR #1, Merge-Commit 3398f87); Pages-Lauf auf main: app, deploy success) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: `work` into `main` as one squash commit,
       the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
-- [ ] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
+- [x] Open the address the job `deploy` printed and confirm that the app shows. Never use a derived address.
+- [x] Load skill `lernapps-listing`. Write the entry under "Entry draft" as it says, with the creator's answer to
       "Finding the app".
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it: the listing check and the review read it there.
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it: the listing check and the review read it there.
 - [ ] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
@@ -463,10 +464,11 @@ keywords:
   - Infinitiv
 creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
 source: https://github.com/rdmueller/latein-konjugation
+commit: 3398f87c6e794fba29bb3ae9b6f18f8701c1225d
 fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
 
-`commit` kommt nach dem Veröffentlichen dazu (Commit auf `main`). Kein `strand`: Einheiten-App, die Seiten kommen
+`commit` = Merge-Commit auf `main` (3398f87), veröffentlicht unter https://rdmueller.github.io/latein-konjugation/. Kein `strand`: Einheiten-App, die Seiten kommen
 aus `lernapps-pages.json`.
 
 ## Retrospective
@@ -475,12 +477,24 @@ aus `lernapps-pages.json`.
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints Recherche+Plan (gemeinsam), Musterseite und Veröffentlichen bestanden; veröffentlicht
+(Merge durch den Menschen). Listing-PR in lernapps/apps nicht selbst (Auftrag), Eintrag an den Creator übergeben.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+3: (1) Freigabe der Musterseite mit Hinweisen zu Zerlegen-Regeln je Konjugation und Perfekt-Darstellung; (2) Abnahme
+des Veröffentlichen-Checkpoints, keine Pushes bis zum Merge; (3) Merge gemeldet, Deploy prüfen, Retro, main-SHA.
+Davor (vor der Plan-Bestätigung) eine Korrektur zum Imperativ (rege/regite).
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+- Sprache nur Deutsch; Geschichte Tullia (11), Lucius (9), Großvater in Rom; Suchbegriffe – (guess), vom Creator
+  bestätigt.
+- Bindevokal als eigener grauer Stein; v/u als Tempuszeichen – der Creator änderte das zu „Perfektstamm-Stein“.
+- Kein lateinischer Grundwortschatz bei lernapps (404): Übungsverben selbst gewählt, Längen in Wiktionary geprüft.
+- Zusätzliche Steinart `infinitiv` (-re, -se, -isse) und Form `spitze`, im Auftrag nicht genannt.
+- Kein `scope` (keine open-task). Bilder-Skript als TypeScript mit devDependencies `yaml` und `@types/node`.
+- Zerlegen per Buchstaben-Knopf statt Knopf zwischen Buchstaben (360 px), nach dem Lernenden-Check.
+- Runtime-Grenzen (Tabellen-Rückmeldung zeigt Lösung, Lösung-Knopf über Rückmeldung, Dropdown-Höhe, Sortierung,
+  Recap-Link-Text, letzte Seite ohne Weiter) nicht umgangen, als „Funde an Tooling“ gemeldet.
+- Pages-API über den Proxy nicht lesbar: Pages-Einrichtung des Creators übernommen, nicht selbst geprüft.
