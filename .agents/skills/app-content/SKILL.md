@@ -252,6 +252,15 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
    1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt.
 6. `npx vp build`, `npx vp check --fix`, `npx --no -- lernapps check`; then commit with Conventional Commits.
 
+## Rules for every page (since increment 7-8)
+
+- Check subject–verb agreement (Kongruenz) in every Latin sentence.
+- No single trick that solves all exercises of a page; exercises are not solvable by comparing letters or sounds alone.
+- An ambiguous form is never „heißt nicht X, sondern Y“: name every reading (dēfendit: Präsens oder Perfekt).
+- Every page is understandable without its recap page.
+- Never „jeder/alle“ where exceptions exist („meist“).
+- Check every fact of the story before each sentence (who, where, what happened before).
+
 ## Rules learned from mistakes
 
 - A mistake of a `choice` task is the gap's word; a whole sentence never matches (learner check of the pattern page).

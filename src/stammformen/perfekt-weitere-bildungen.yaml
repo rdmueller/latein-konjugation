@@ -1,0 +1,224 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Perfekt: vier weitere Bildungen"
+description: Das s-Perfekt, das Dehnungsperfekt, das Reduplikationsperfekt und das Perfekt ohne Stammveränderung erkennen.
+competencies: [perfekt-weitere-bildungen]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wo ist das v?
+    blocks:
+      - type: text
+        text: |
+          Lucius blättert im Heft des Großvaters und stutzt:
+
+          **Lucius:** „Hier steht dūxī – ich habe geführt. Aber wo ist das v oder u vom Perfekt?“
+          **Großvater:** „Nicht jedes Perfekt hat eins. Vergleich mal mit dūcō.“
+
+          Auf den Seiten davor hast du das Perfekt mit v oder u gebildet. Nach dieser Seite erkennst du auch die vier
+          anderen Arten, einen Perfektstamm zu bilden.
+      - type: single-choice
+        id: duco-duxi
+        text: "dūcō heißt „ich führe“, dūxī „ich habe geführt“. Was hat sich im Stamm verändert?"
+        options:
+          - text: Aus dem c ist ein x geworden.
+            correct: true
+            info: "Das x ist c + s: dūc-s- wird dūx-. Das s zeigt hier das Perfekt."
+          - text: Ein v ist dazugekommen.
+            correct: false
+            info: In dūxī steht kein v. Vergleiche die Buchstaben vor der Endung.
+          - text: Nur die Endung ist anders.
+            correct: false
+            info: Auch der Stamm ist anders – schau auf den letzten Buchstaben vor der Endung.
+        explanation: Auch ohne v oder u kann sich der Stamm im Perfekt verändern.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – der Perfektstamm hat viele Gesichter
+    blocks:
+      - type: text
+        text: |
+          Der gestreifte **Perfektstamm** kann auf vier weitere Arten entstehen. Im Bild ist das Merkmal
+          unterstrichen; eine eigene Steinart braucht es nicht:
+
+          - **s-Perfekt:** Ein s kommt an den Stamm, oft versteckt: dūc-s- wird dūx-.
+          - **Dehnungsperfekt:** Der Vokal im Stamm wird lang, manchmal ändert er sich: veni- wird vēn-.
+          - **Reduplikationsperfekt:** Der Anfang des Stamms wird verdoppelt: curr- wird cucurr-.
+          - **Perfekt ohne Stammveränderung:** Der Stamm bleibt gleich: dēfend- (verteidigen).
+
+          Danach kommen die Perfekt-Endungen, die du schon kennst: -ī, -istī, -it, -imus, -istis, -ērunt.
+      - type: figure
+        image: images/baukasten-perfektbildungen.svg
+        alt: "Vier Zeilen, links Präsens, rechts Perfekt: dūc und ō neben dūx und ī (x unterstrichen); veni und ō neben vēn und ī (ē unterstrichen); curr und ō neben cucurr und ī (cu unterstrichen); dēfend und ō neben dēfend und ī."
+        caption: Links der blaue Präsensstamm, rechts der gestreifte Perfektstamm; das Unterstrichene zeigt das Perfekt.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Beim Perfekt ohne Stammveränderung kann eine Form zwei Dinge heißen: dēfendit heißt „er verteidigt“ oder
+              „er hat verteidigt“. Auch venit und vēnit sehen ohne Längenzeichen gleich aus. Dann entscheidet der
+              Zusammenhang.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Bei jedem Verb steht die 1. Person Singular Präsens und Perfekt. Den Perfektstamm erhältst du ohne das -ī.
+      - type: vocabulary
+        caption: Verben mit ihrem Perfekt
+        languages: { source: de, target: la }
+        entries:
+          - target: scrībere
+            source: schreiben
+            forms: [scrībō, scrīpsī]
+          - target: mittere
+            source: schicken
+            forms: [mittō, mīsī]
+          - target: manēre
+            source: bleiben
+            forms: [maneō, mānsī]
+          - target: rīdēre
+            source: lachen
+            forms: [rīdeō, rīsī]
+          - target: legere
+            source: lesen
+            forms: [legō, lēgī]
+          - target: vidēre
+            source: sehen
+            forms: [videō, vīdī]
+          - target: agere
+            source: tun, handeln
+            forms: [agō, ēgī]
+          - target: facere
+            source: machen
+            forms: [faciō, fēcī]
+          - target: dare
+            source: geben
+            forms: [dō, dedī]
+          - target: stāre
+            source: stehen
+            forms: [stō, stetī]
+          - target: respondēre
+            source: antworten
+            forms: [respondeō, respondī]
+          - target: ascendere
+            source: hinaufsteigen
+            forms: [ascendō, ascendī]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: bildung-zuordnen
+        text: Wie ist der Perfektstamm gebildet? Ordne zu.
+        pairs:
+          - { left: "legō – lēgī", right: Dehnungsperfekt }
+          - { left: "respondeō – respondī", right: ohne Stammveränderung }
+          - { left: "scrībō – scrīpsī", right: s-Perfekt }
+          - { left: "stō – stetī", right: Reduplikationsperfekt }
+        explanation: "Vergleiche den Präsensstamm mit dem Perfektstamm: Kommt ein s dazu, wird ein Vokal lang, wird der Anfang verdoppelt – oder bleibt alles gleich?"
+
+      - type: matching
+        id: perfekt-finden
+        text: Welches Perfekt gehört zu welchem Präsens? Ordne zu.
+        pairs:
+          - { left: maneō, right: mānsī }
+          - { left: faciō, right: fēcī }
+          - { left: dō, right: dedī }
+          - { left: videō, right: vīdī }
+          - { left: mittō, right: mīsī }
+        explanation: "maneō und mittō haben ein s-Perfekt, faciō und videō ein Dehnungsperfekt, dō ein Reduplikationsperfekt."
+
+      - type: true-false
+        id: defendit-zwei
+        text: dēfendit kann „er verteidigt“ und „er hat verteidigt“ heißen.
+        answer: true
+        hint: Vergleiche den Präsensstamm dēfend- mit dem Perfektstamm.
+        explanation: "dēfendere bildet das Perfekt ohne Stammveränderung. Nur der Zusammenhang zeigt, welche Zeit gemeint ist."
+
+      - type: vue-component
+        id: perfektstamm-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: scrīpsērunt."
+              teile: [{ art: perfektstamm, text: scrīps }, { art: endung, text: ērunt }]
+              regeln: &regeln-perfstamm
+                - "Der Perfektstamm steht in der 1. Person Singular Perfekt vor dem ‑ī (wie dūxī → dūx‑)."
+                - "Danach kommt die Perfekt-Endung: ‑ī, ‑istī, ‑it, ‑imus, ‑istis oder ‑ērunt."
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: vīdistī."
+              teile: [{ art: perfektstamm, text: vīd }, { art: endung, text: istī }]
+              regeln: *regeln-perfstamm
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: dedimus."
+              teile: [{ art: perfektstamm, text: ded }, { art: endung, text: imus }]
+              regeln: *regeln-perfstamm
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: ascendistis."
+              teile: [{ art: perfektstamm, text: ascend }, { art: endung, text: istis }]
+              regeln: *regeln-perfstamm
+        examples:
+          accepted: [{ answer: [scrīps, ērunt], seed: 1 }, { answer: [vīd, istī], seed: 2 }]
+          rejected: [{ answer: [scrīpsē, runt], seed: 1 }, { answer: [vīdi, stī], seed: 2 }]
+
+      - type: language-task
+        id: perfekt-bilden-weitere
+        task: Bilde die Perfektform. Der Perfektstamm steht dabei. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "agere (Perfektstamm ēg-) · 3. Person Plural"
+            target: ēgērunt
+            mistakes:
+              - answer: agunt
+                message: "Das ist Präsens. Nimm den Perfektstamm und die Perfekt-Endung der 3. Person Plural."
+          - cue: "facere (Perfektstamm fēc-) · 1. Person Singular"
+            target: fēcī
+            mistakes:
+              - answer: faciō
+                message: "Das ist Präsens. Das Perfekt baut auf dem Perfektstamm auf."
+          - cue: "manēre (Perfektstamm māns-) · 2. Person Plural"
+            target: mānsistis
+            mistakes:
+              - answer: mānsitis
+                message: "Die 2. Person Plural endet im Perfekt auf -istis."
+          - cue: "stāre (Perfektstamm stet-) · 3. Person Singular"
+            target: stetit
+            mistakes:
+              - answer: stat
+                message: "Das ist Präsens. Nimm den Perfektstamm mit der Verdopplung."
+
+      - type: language-task
+        id: weitere-uebersetzen
+        task: Was steht im Heft des Großvaters? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: (Der |)(Großvater|Grossvater|Opa) (kam und lachte|ist gekommen und hat gelacht).
+            target: Avus vēnit et rīsit.
+            mistakes:
+              - answer: Der Großvater kommt und lacht.
+                message: "vēn- und rīs- sind Perfektstämme: Vergangenheit."
+            examples:
+              { accepted: [Der Großvater ist gekommen und hat gelacht], rejected: [Der Großvater kommt und lacht.] }
+          - source: Tullia und Lucius (antworteten sofort|haben sofort geantwortet).
+            target: Tullia et Lūcius statim respondērunt.
+            mistakes:
+              - answer: Tullia und Lucius antworten sofort.
+                message: "-ērunt ist eine Perfekt-Endung: Vergangenheit."
+            examples: { accepted: [tullia und lucius haben sofort geantwortet], rejected: [Tullia antwortete sofort.] }
+
+      - type: text
+        text: Als Nächstes lernst du, wie man Präsens, Grundform und Perfekt eines Verbs zusammen lernt – die Stammformen.

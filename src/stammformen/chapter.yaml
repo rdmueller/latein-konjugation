@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Stammformen und Vorvergangenheit
+summary: Alle Perfektbildungen erkennen, Stammformen nennen, das Plusquamperfekt bilden und das historische Präsens deuten.
+pages: [perfekt-weitere-bildungen]
