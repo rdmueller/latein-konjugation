@@ -423,7 +423,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 
 - [x] Load skill `lernapps-explainer-self-assessment`. Add the self-assessment as it says, or write under "Key
       decisions" why the app has none. Commit.
-- [ ] Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
+- [x] (skipped: Repo, gh-pages und Pages hat der Creator eingerichtet; work liegt auf main auf, Default-Branch main (Pages-API über den Proxy nicht lesbar)) Load skill `lernapps-github`. Set up the repository and Pages as it says. Ask for the repository's name and
       every click only the creator can make, in one message.
 - [ ] Push `work`, open the preview pull request and see its checks to green, as skill `lernapps-github` says.
 - [ ] **Checkpoint:** publish. Show what the app does and the preview link from the comment "Vorschau der App". Ask
@@ -441,10 +441,33 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 
 ### Entry draft
 
-<!-- YAML valid against the entry schema the listing skill names. Only known values, never invented. -->
-
 ```yaml
+# yaml-language-server: $schema=https://lernapps.net/apps/schemas/entry.v1.schema.json
+title: "Der Konjugationsbaukasten: Verbformen im Aktiv"
+subject: latein
+grades: [6, 7, 8]
+summary: >-
+  Du baust lateinische Verbformen aus Steinen: Stamm, Bindevokal, Tempuszeichen und Personalendung. Du bildest und
+  bestimmst Formen im Präsens, Imperfekt und Perfekt, auch von esse und posse, Grundform und Befehlsform. Am Ende
+  deutest du in der Erzählung des Großvaters, warum Imperfekt und Perfekt stehen.
+url: https://rdmueller.github.io/latein-konjugation/
+keywords:
+  - Konjugation
+  - Verbformen
+  - Personalendungen
+  - Präsens
+  - Imperfekt
+  - Perfekt
+  - esse und posse
+  - Imperativ
+  - Infinitiv
+creator: { name: "Ralf D. Müller", url: "https://github.com/rdmueller" }
+source: https://github.com/rdmueller/latein-konjugation
+fitness: { account: false, install: false, storage: device, thirdParty: none, checked: false }
 ```
+
+`commit` kommt nach dem Veröffentlichen dazu (Commit auf `main`). Kein `strand`: Einheiten-App, die Seiten kommen
+aus `lernapps-pages.json`.
 
 ## Retrospective
 
