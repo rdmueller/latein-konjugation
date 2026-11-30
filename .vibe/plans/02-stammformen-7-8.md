@@ -4,7 +4,7 @@
 # Archetype, as in the app's first plan. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs of this increment, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -137,8 +137,9 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
 - [x] Write under "Notes" the didactic approach per competency and the scope (in, out, data range).
 - [x] (skipped: Keine neue Art von Inhalt: Seitenaufbau, Baukasten-Komponente und Muster der ersten Version reichen; neu ist nur das unterstrichene Merkmal im Perfektstamm-Bild) The increment needs a kind of content the guide does not cover (a new page structure, screen, component or kind
       of exercise): load skills `lernapps-explainer-design` and `lernapps-exercise-patterns`. Else skip this task.
-- [ ] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
+- [x] **Checkpoint:** research. Show in plain words: the new competencies by chapter, the didactic approach, the
       scope, every "(guess)", the sources and what is unchecked. Stop and wait. Changes: change them, then ask again.
+      Creator: Creator-Antworten #531 Inkrement 7-8 – Plan freigegeben. Stammformen: vier nennen, die 4. als „brauchst du später“ markieren, nicht üben, nicht erklären. Historisches Präsens: „meist Präteritum, Präsens möglich, wo der deutsche Text es trägt“. lernapps update noch nicht ausführen.
 
 ### Answers
 
@@ -164,25 +165,34 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
 
 ### Tasks
 
-- [ ] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
+- [x] Load skill `lernapps-content-growth`. Add the tasks of Code as slices, one per competency, in the guide's
       order, one call each: `npx --no -- lernapps plan add --at slices "<task>"`. Say in each which sub-agent may
       write it in parallel, if any.
-- [ ] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
+- [x] Write "Content method": the guide's patterns, figures and components per slice. Anything new: map it as skill
       `lernapps-explainer-design` says, and say why the guide's patterns do not fit.
-- [ ] Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
+- [x] (skipped: Keine neue Komponente oder interaktive Übung) Draw a sketch of each new component or interactive exercise, in `.vibe/sketches/`.
+- [x] Show the creator, short: goal, new competencies by chapter, slices; in plain words what learners see and do and
       what is new. At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Creator-Antworten #531 Inkrement 7-8 – Plan freigegeben.
 
 ### Content method
 
-<!-- One line each: the guide's patterns, figures and components used, and where; anything new, what it does and
-cannot. Something new goes into the guide in the slice that adds it. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
-
+- Seitenaufbau des Guides: einstieg (Szene als kurzer Dialog, Ziel, erste Aufgabe) → baukasten (Bild, 2-spaltige
+  Tabellen, Merke) → woerter (vocabulary) → uebung (≥ 4 gemischte Übungen, eine Baukasten-Aufgabe) → Ausblick;
+  Kapitelende mit `rueckblick`.
+- Bilder aus `scripts/baukasten.ts`: neue Baukasten-Bilder (Perfektbildungen, Stammformen-Weg, Plusquamperfekt,
+  ferre, īre, velle) mit dem bekannten Perfektstamm-Stein, Merkmal per `_…_` unterstrichen; Zeitleiste
+  `zeitleiste-vorvergangenheit.svg` (Punkt Plusquamperfekt vor Perfekt-Punkten, hist. Präsens als Präsens-Punkt in der
+  Vergangenheit). Lernhandlung: Merkmal im Stamm finden, Zeiten auf der Leiste ordnen.
+- Muster des Guides: Zuordnen (Präsens ↔ Perfekt, Form ↔ Person/Zeit), Tabelle (2 Spalten), Form bilden mit cue,
+  Baukasten bauen/zerlegen, Wahr/Falsch mit hint, Übersetzen, ordering (Zeitleiste), generated aus `verben.yaml`
+  (neue Felder `perfekt`, `bildung` für die Perfektbildung; neue Datensätze).
+- Mehrdeutige Formen (dēfendit, venit/vēnit ohne Längen) nur mit allen Lesarten; Aufgaben nicht per
+  Buchstabenvergleich lösbar (z. B. Perfektbildung bestimmen mit Präsensform daneben, nicht Muster abgleichen).
+- Voraussetzungen, die die App nicht übt: lautgesetze (Wiederholungsseite vor Kapitel 4 + Link in ferre).
+- Keine neue Komponente.
 ## Code
 
 <!--
@@ -194,17 +204,27 @@ page, which a link. -->
 
 ### Tasks
 
-- [ ] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
-- [ ] Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
+- [x] `git switch -c increment/<NN>-<short name>` from `main`. Commit this plan on it.
+- [x] (skipped: Auf Anweisung zurückgestellt: Tooling-Update gibt der Mensch frei) Load skill `lernapps-cli`. Update the app as its section "Update" says. Commit the update alone and fix its
       findings before any content. The update replaces the `lernapps-*` skills: read again those you use.
-- [ ] Load skill `lernapps-explainer` and the content guide.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool:
+- [x] Load skill `lernapps-explainer` and the content guide.
+- [x] Tooling-Update (lernapps update) nach Freigabe durch den Menschen, eigener Commit
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool:
       `.agents/skills/lernapps-explainer/references/blocks.md` and
       `.agents/skills/lernapps-explainer/references/exercises.md`. A foreign language: also
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: slices: one per competency, as written in Plan -->
+- [ ] Bilder: Merkmal-Unterstreichung im Perfektstamm, Baukasten-Bilder für Kapitel 3/4, Zeitleiste mit Vorvergangenheit und historischem Präsens (ich, kein Sub-Agent)
+- [ ] Seite stammformen/perfekt-weitere-bildungen (Musterseite): s-, Dehnungs-, Reduplikations- und Stammperfekt erkennen (ich)
+- [ ] Seite stammformen/stammformen: vier Stammformen nennen, Grundform aus einer Form erschließen (ich)
+- [ ] Seite stammformen/plusquamperfekt: Perfektstamm + -era- + Endung, Vorvergangenheit (ich)
+- [ ] Seite stammformen/historisches-praesens: Erzählung mit historischem Präsens, Rückblick Kapitel 3 (ich)
+- [ ] Seite eigener-kopf/wiederholung: recap latein/lautgesetze (ich)
+- [ ] Seite eigener-kopf/ferre: Formen, Stammformen, Komposita (ich)
+- [ ] Seite eigener-kopf/ire: Formen und Komposita (ich)
+- [ ] Seite eigener-kopf/velle-nolle-malle: Präsens, Imperfekt, mit Infinitiv; Rückblick Kapitel 4 (ich)
+<!-- tasks: slices (9 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
       the creator and go on. A new pattern: load skill `lernapps-learner-check`, do its learner check, fix what it
       finds, then ask the creator whether the others may follow it, and wait.
