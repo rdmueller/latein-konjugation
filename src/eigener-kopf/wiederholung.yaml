@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: Lautgesetze wie die Assimilation."
+recap: [latein/lautgesetze]
+blocks:
+  - type: section
+    id: lautgesetze
+    title: Lautgesetze
+    blocks:
+      - type: text
+        text: |
+          Kannst du das schon? **Ich kann Lautveränderungen wie die Assimilation (ad-ferre wird zu afferre), den
+          Rhotazismus und die Vokalschwächung erkennen.**
+
+          In diesem Kapitel brauchst du davon vor allem die **Assimilation**: Ein Laut passt sich dem nächsten an. So
+          wird aus ad + ferre das Wort afferre. Du musst die Regeln nicht anwenden können – es reicht, wenn du die
+          Teile eines Wortes wiedererkennst.
+
+          Wenn du unsicher bist, übe zuerst mit der App [„Der Wortbaum“, Seite Lautgesetze](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/lautgesetze/).
+      - type: single-choice
+        id: ad-ferre
+        text: "In afferre (herbeibringen) steckt ad + ferre. Was ist mit dem d passiert?"
+        options:
+          - text: Es ist zu f geworden.
+            correct: true
+            info: "Das d hat sich dem folgenden f angepasst: ad-f → aff."
+          - text: Es ist einfach weggefallen.
+            correct: false
+            info: An seiner Stelle steht ein zweites f. Das d ist also nicht spurlos verschwunden.
+        explanation: Bei der Assimilation passt sich ein Laut dem folgenden an.

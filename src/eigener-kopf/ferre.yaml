@@ -1,0 +1,235 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "ferre: tragen und bringen"
+description: Die Formen von ferre und seinen Zusammensetzungen wie auferre erkennen.
+competencies: [ferre]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer trägt was?
+    blocks:
+      - type: text
+        text: |
+          Tullia und Lucius wollen dem Großvater auf dem Forum helfen. Tullia fragt:
+
+          **Tullia:** „Quid fers?“ – „Was trägst du?“
+
+          **Lucius:** „Aquam ferō.“ – „Ich trage Wasser.“
+
+          Die Endungen und die konsonantische Konjugation kennst du. Nach dieser Seite erkennst du die Formen von ferre,
+          einem Verb, das an einigen Stellen eigene Wege geht.
+      - type: single-choice
+        id: fers-regis
+        text: "Vergleiche fers (du trägst) mit regis (du lenkst). Was fehlt in fers?"
+        options:
+          - text: der Bindevokal i
+            correct: true
+            info: "In reg-i-s steht ein Bindevokal, in fer-s nicht: Die Endung hängt direkt am Stamm."
+          - text: die Personalendung
+            correct: false
+            info: "Das -s ist da: Es zeigt die 2. Person Singular."
+          - text: der Stamm
+            correct: false
+            info: "fer- ist der Stamm; er steckt auch in ferre."
+        explanation: ferre lässt an einigen Stellen den Bindevokal weg.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – ferre ohne Bindevokal
+    blocks:
+      - type: text
+        text: |
+          ferre geht wie die konsonantische Konjugation (ferō, ferimus, ferunt, ferēbam), aber an einigen Stellen fehlt
+          der Bindevokal: **fers, fert, fertis**, die Grundform **ferre** und die Befehlsformen **fer! ferte!**
+
+          Das Perfekt hat einen ganz anderen Stamm: **tul-**. Die Stammformen heißen **ferō, ferre, tulī, lātum** (die
+          vierte brauchst du später).
+
+          Mit Vorsilben entstehen neue Verben, zum Beispiel **afferre** (herbeibringen, aus ad + ferre) und
+          **auferre** (wegtragen, aus ab + ferre, Perfekt abstulī). Dabei verändern sich manche Vorsilben – das sind
+          Lautgesetze, die du nur wiedererkennen musst.
+      - type: figure
+        image: images/baukasten-ferre.svg
+        alt: "Drei Zeilen: fer und s neben fer und t; fer, i und mus neben fer, u und nt; fer und re neben dem gestreiften Perfektstamm tul und ī."
+        caption: In fer-s, fer-t und fer-re fehlt der graue Bindevokal; das Perfekt baut auf tul- auf.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Präsens von ferre
+        header: [Singular, Plural]
+        rows:
+          - ["ferō – ich trage", "ferimus – wir tragen"]
+          - ["fers – du trägst", "fertis – ihr tragt"]
+          - ["fert – er, sie, es trägt", "ferunt – sie tragen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Erkennst du tul-, denk an ferre. In Zusammensetzungen steht davor eine Vorsilbe: at-tulit,
+              abs-tulit, in-tulit.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Bei den Zusammensetzungen steht die Bedeutung der Vorsilbe in Klammern.
+      - type: vocabulary
+        caption: ferre und seine Zusammensetzungen
+        languages: { source: de, target: la }
+        entries:
+          - target: ferō
+            source: tragen, bringen
+            forms: [ferre, tulī, lātum]
+          - target: afferō
+            source: herbeibringen (ad = heran)
+            forms: [afferre, attulī, allātum]
+          - target: auferō
+            source: wegtragen, rauben (ab = weg)
+            forms: [auferre, abstulī, ablātum]
+          - target: īnferō
+            source: hineintragen (in = hinein)
+            forms: [īnferre, intulī, illātum]
+          - target: aqua
+            source: das Wasser
+            gender: f
+            forms: [aquam (das Wasser als Objekt)]
+          - target: cibus
+            source: das Essen
+            gender: m
+            forms: [cibum (das Essen als Objekt)]
+          - target: quis
+            source: wer
+          - target: quid
+            source: was
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: ferre-zuordnen
+        text: Was heißt die Form? Ordne zu.
+        pairs:
+          - { left: ferunt, right: sie tragen }
+          - { left: tulit, right: er hat getragen }
+          - { left: fert, right: "er, sie, es trägt" }
+          - { left: ferte, right: Tragt! }
+          - { left: ferēbat, right: er trug }
+        explanation: "fer- steht im Präsens und Imperfekt, tul- im Perfekt. fert und ferte haben keinen Bindevokal."
+
+      - type: multiple-choice
+        id: ferre-erkennen
+        text: Welche Formen gehören zu ferre oder seinen Zusammensetzungen? Wähle alle passenden.
+        options:
+          - text: attulit
+            correct: true
+            info: "at-tul-it: Vorsilbe ad-, Perfektstamm tul- von ferre (afferre)."
+          - text: fēcit
+            correct: false
+            info: "fēc- ist der Perfektstamm von facere: er hat gemacht."
+          - text: abstulērunt
+            correct: true
+            info: "abs-tul-ērunt: Perfekt von auferre, sie haben weggetragen."
+          - text: fugit
+            correct: false
+            info: "fug-i-t gehört zu fugere: er flieht."
+          - text: īnfert
+            correct: true
+            info: "īn-fer-t: Präsens von īnferre, er trägt hinein – ohne Bindevokal."
+        explanation: An fer- oder tul- (mit oder ohne Vorsilbe) erkennst du ferre.
+
+      - type: language-task
+        id: ferre-tabelle
+        task: Ergänze das Präsens von ferre. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: ferre im Präsens
+          header: [Singular, Plural]
+          rows:
+            - [ferō, "[ferimus]"]
+            - ["[fers]", fertis]
+            - ["[fert]", "[ferunt]"]
+
+      - type: vue-component
+        id: ferre-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue die Form: du trägst."
+              teile: [{ art: stamm, text: fer }, { art: endung, text: s }]
+              wahl: [[tul, fer], [s, istī]]
+              regeln: &regeln-ferre
+                - "Im Präsens steht der Stamm fer‑, im Perfekt tul‑."
+                - "Präsens: ‑s, ‑t, ‑tis direkt an fer‑; Perfekt: ‑ī, ‑istī, ‑it, ‑imus, ‑istis, ‑ērunt."
+            - modus: bauen
+              auftrag: "Baue die Form: er hat getragen."
+              teile: [{ art: perfektstamm, text: tul }, { art: endung, text: it }]
+              wahl: [[fer, tul], [t, it]]
+              regeln: *regeln-ferre
+            - modus: bauen
+              auftrag: "Baue die Form: ihr tragt."
+              teile: [{ art: stamm, text: fer }, { art: endung, text: tis }]
+              wahl: [[fer, tul], [istis, tis]]
+              regeln: *regeln-ferre
+            - modus: bauen
+              auftrag: "Baue die Form: wir haben getragen."
+              teile: [{ art: perfektstamm, text: tul }, { art: endung, text: imus }]
+              wahl: [[tul, fer], [imus, mus]]
+              regeln: *regeln-ferre
+        examples:
+          accepted: [{ answer: [fer, s], seed: 1 }, { answer: [tul, it], seed: 2 }]
+          rejected: [{ answer: [tul, s], seed: 1 }, { answer: [fer, it], seed: 2 }]
+
+      - type: language-task
+        id: komposita-bilden
+        task: Bilde die Form. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok, punctuation: ok }
+        items:
+          - cue: "auferre · 3. Person Plural · Perfekt (Stammformen: auferō, auferre, abstulī)"
+            target: abstulērunt
+            mistakes:
+              - answer: auferērunt
+                message: "Das Perfekt baut auf dem Perfektstamm auf: Schau in die 3. Stammform."
+          - cue: "afferre · 3. Person Singular · Präsens"
+            target: affert
+            mistakes:
+              - answer: afferit
+                message: "Bei ferre fehlt vor -t der Bindevokal."
+          - cue: "īnferre · 2. Person Plural · Präsens"
+            target: īnfertis
+            mistakes:
+              - answer: īnferitis
+                message: "Bei ferre fehlt vor -tis der Bindevokal."
+
+      - type: language-task
+        id: ferre-uebersetzen
+        task: Was passiert auf dem Forum? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Lucius (trägt|bringt) (das |)Wasser.
+            target: Lūcius aquam fert.
+            mistakes:
+              - answer: Lucius trug Wasser.
+                message: "fert hat den Präsensstamm fer-: Präsens."
+            examples: { accepted: [lucius bringt das Wasser], rejected: [Lucius trägt kein Wasser.] }
+          - source: Wer hat das Essen (gebracht|herbeigebracht)?
+            target: Quis cibum attulit?
+            accepted: [Wer brachte das Essen?, Wer brachte das Essen herbei?]
+            mistakes:
+              - answer: Wer bringt das Essen?
+                message: "at-tul-it hat den Perfektstamm tul-: Vergangenheit."
+            examples: { accepted: [wer hat das Essen gebracht], rejected: [Wer hat das Wasser gebracht?] }
+
+      - type: text
+        text: Als Nächstes lernst du ein Verb kennen, das noch kürzer ist als ferre – īre, gehen.

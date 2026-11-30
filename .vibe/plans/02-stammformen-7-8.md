@@ -220,7 +220,7 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
 - [x] Seite stammformen/stammformen: vier Stammformen nennen, Grundform aus einer Form erschließen (ich)
 - [x] Seite stammformen/plusquamperfekt: Perfektstamm + -era- + Endung, Vorvergangenheit (ich)
 - [x] Seite stammformen/historisches-praesens: Erzählung mit historischem Präsens, Rückblick Kapitel 3 (ich)
-- [ ] Seite eigener-kopf/wiederholung: recap latein/lautgesetze (ich)
+- [x] Seite eigener-kopf/wiederholung: recap latein/lautgesetze (ich)
 - [ ] Seite eigener-kopf/ferre: Formen, Stammformen, Komposita (ich)
 - [ ] Seite eigener-kopf/ire: Formen und Komposita (ich)
 - [ ] Seite eigener-kopf/velle-nolle-malle: Präsens, Imperfekt, mit Infinitiv; Rückblick Kapitel 4 (ich)
