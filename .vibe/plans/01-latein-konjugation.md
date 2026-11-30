@@ -381,8 +381,8 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [x] Seite vergangenheit/imperfekt; zeigt: Tempuszeichen -ba-, eram/poteram, Zeitleiste mit Band
 - [x] Seite vergangenheit/perfekt; zeigt: Perfektstamm mit v/u, Perfekt-Endungen, fuī/potuī
 - [x] Seite vergangenheit/infinitiv-perfekt; zeigt: Perfektstamm + -isse
-- [ ] Seite vergangenheit/erzaehlen; zeigt: Erzählung des Großvaters, Hintergrund und Handlung, Kapitelrückblick
-- [ ] src/data/verben.yaml mit dem ersten generated-Exercise anlegen (Datensätze aus der Wortliste des Content-Guides)
+- [x] Seite vergangenheit/erzaehlen; zeigt: Erzählung des Großvaters, Hintergrund und Handlung, Kapitelrückblick
+- [x] src/data/verben.yaml mit dem ersten generated-Exercise anlegen (Datensätze aus der Wortliste des Content-Guides)
 <!-- tasks: pages (10 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

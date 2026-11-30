@@ -1,0 +1,226 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Erzählen: Imperfekt und Perfekt"
+description: In einer Erzählung erklären, warum Imperfekt (Hintergrund) und Perfekt (Handlung im Vordergrund) stehen.
+competencies: [imperfekt-und-perfekt-gebrauch]
+blocks:
+  - type: section
+    id: einstieg
+    title: Die Geschichte vom Sturm
+    blocks:
+      - type: text
+        text: |
+          Jetzt erzählt der Großvater die ganze Geschichte. Tullia fällt auf: Mal sagt er nāvigābat, mal servāvērunt.
+          Warum wechselt er die Zeit?
+
+          Nach dieser Seite kannst du erklären, warum in einer Erzählung Imperfekt und Perfekt stehen. Du brauchst
+          dafür beide Zeiten von den Seiten davor.
+      - type: single-choice
+        id: was-passiert
+        text: "„Ōlim avus nauta erat. Subitō tempestās appāruit.“ (Einst war der Großvater Seemann. Plötzlich kam ein Sturm auf.) Welcher Satz bringt die Geschichte voran?"
+        options:
+          - text: Ōlim avus nauta erat.
+            correct: false
+            info: Dieser Satz beschreibt, wie es damals war. Er stellt die Lage vor; noch passiert nichts.
+          - text: Subitō tempestās appāruit.
+            correct: true
+            info: Plötzlich passiert etwas. Damit beginnt die eigentliche Geschichte.
+        explanation: "Der erste Satz steht im Imperfekt (erat), der zweite im Perfekt (appāruit)."
+
+  - type: section
+    id: baukasten
+    title: Bühnenbild und Handlung
+    blocks:
+      - type: text
+        text: |
+          Stell dir eine Erzählung wie ein Theaterstück vor. Das **Imperfekt** malt das **Bühnenbild**: wie es war
+          (Zustand), was immer wieder geschah (Wiederholung), was gerade lief, als etwas passierte (Hintergrund). Das
+          **Perfekt** zeigt die **Handlung**: was einmal geschah und die Geschichte voranbringt.
+
+          Auf der Zeitleiste ist das Imperfekt ein langes Band, das Perfekt sind Punkte darauf. Der Vergleich mit dem
+          Theater hinkt nur an einer Stelle: Das Bühnenbild steht still, ein Imperfekt kann aber auch eine Handlung
+          sein, die andauert oder sich wiederholt (cotīdiē nāvigābat).
+      - type: figure
+        image: images/zeitleiste-vergangenheit.svg
+        alt: "Ein Zeitpfeil. Über der Vergangenheit liegt ein langes Band, beschriftet Imperfekt: Hintergrund. Auf dem Band liegen drei Punkte, beschriftet Perfekt: Handlung. Rechts bei jetzt steht Präsens."
+        caption: Das Band (Imperfekt) dauert, die Punkte (Perfekt) passieren einmal.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Im Deutschen erzählt man beides meist im Präteritum: „Er segelte jeden Tag. Plötzlich kam ein Sturm auf.“
+              Die lateinische Zeit sagt dir also nicht, welche deutsche Zeit du nimmst, sondern welche Rolle die
+              Handlung in der Geschichte spielt.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Sprich tempestās wie „tempestas“ mit langem a am Ende, appāruit wie „appa-ruit“.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: mare
+            source: das Meer
+            gender: n
+          - target: tranquillus
+            source: ruhig
+          - target: tempestās
+            source: der Sturm
+            gender: f
+          - target: appārēre
+            source: erscheinen, auftauchen
+            forms: [appāreō, appāruī]
+          - target: statim
+            source: sofort
+          - target: tandem
+            source: endlich
+          - target: nāvis
+            source: das Schiff
+            gender: f
+            forms: [nāvem (das Schiff als Objekt)]
+          - target: posteā
+            source: später
+          - target: sed
+            source: aber
+          - target: dē
+            source: über, von
+
+  - type: section
+    id: geschichte
+    title: Die Erzählung des Großvaters
+    blocks:
+      # reading-text
+      - type: table
+        caption: Der Sturm (die Übersetzung steht daneben)
+        header: [Latein, Deutsch]
+        rows:
+          - ["1 Ōlim avus nauta erat.", "Einst war der Großvater Seemann."]
+          - ["2 Cotīdiē nāvigābat et labōrābat.", "Jeden Tag segelte und arbeitete er."]
+          - ["3 Mare tranquillum erat.", "Das Meer war ruhig."]
+          - ["4 Subitō tempestās appāruit.", "Plötzlich kam ein Sturm auf."]
+          - ["5 Nautae timuērunt et clāmāvērunt.", "Die Seeleute bekamen Angst und schrien."]
+          - ["6 Sed avus nōn tacuit: „Labōrāte!“", "Aber der Großvater schwieg nicht: „Arbeitet!“"]
+          - ["7 Nautae statim labōrāvērunt.", "Die Seeleute arbeiteten sofort."]
+          - ["8 Tandem nāvem servāvērunt.", "Endlich retteten sie das Schiff."]
+          - ["9 Posteā avus saepe dē tempestāte narrābat.", "Später erzählte der Großvater oft von dem Sturm."]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: handlung-finden
+        text: Welche Verben der Erzählung bringen die Handlung voran? Wähle alle passenden.
+        options:
+          - text: erat (Satz 1)
+            correct: false
+            info: "erat beschreibt, wie es war: Zustand, Imperfekt."
+          - text: appāruit (Satz 4)
+            correct: true
+            info: "Der Sturm kommt plötzlich: einmalige Handlung, Perfekt."
+          - text: nāvigābat (Satz 2)
+            correct: false
+            info: "Das Segeln geschah jeden Tag: Wiederholung, Imperfekt."
+          - text: servāvērunt (Satz 8)
+            correct: true
+            info: "Die Rettung ist das Ende der Geschichte: einmalige Handlung, Perfekt."
+        explanation: Die Verben im Perfekt erzählen, was passiert. Die Verben im Imperfekt malen das Bühnenbild.
+
+      - type: single-choice
+        id: warum-narrabat
+        text: Warum steht narrābat (Satz 9) im Imperfekt?
+        options:
+          - text: Weil der Großvater es nur einmal erzählte.
+            correct: false
+            info: Eine einmalige Handlung stünde im Perfekt. Satz 9 sagt aber „saepe“, oft.
+          - text: Weil man im Deutschen „erzählte“ sagt.
+            correct: false
+            info: Im Deutschen steht auch beim Perfekt oft das Präteritum („retteten“). Die deutsche Zeit entscheidet nicht.
+          - text: Weil er es immer wieder erzählte.
+            correct: true
+            info: "saepe (oft) zeigt eine Wiederholung. Dafür steht das Imperfekt."
+        explanation: Das Imperfekt steht für Zustand, Hintergrund und Wiederholung.
+
+      - type: ordering
+        id: handlung-ordnen
+        text: Bring die Handlungen in die Reihenfolge der Geschichte.
+        items:
+          - tempestās appāruit
+          - nautae clāmāvērunt
+          - avus nōn tacuit
+          - nautae labōrāvērunt
+          - nāvem servāvērunt
+        explanation: Die Perfektformen erzählen die Handlung Schritt für Schritt – wie die Punkte auf der Zeitleiste.
+
+      - type: vue-component
+        id: zeit-erkennen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          trennen: "Trennstrich nach {b}"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Zerlege die Form aus Satz 9 in ihre Steine: narrābat."
+              teile: [{ art: stamm, text: narrā }, { art: tempus, text: ba }, { art: endung, text: t }]
+              regeln:
+                - "Der Stamm reicht bis zum a (narrā‑re → narrā‑)."
+                - "Das Tempuszeichen ‑ba‑ zeigt das Imperfekt."
+                - "Die Personalendung steht ganz am Ende."
+            - modus: zerlegen
+              auftrag: "Zerlege die Form aus Satz 4 in ihre Steine: appāruit."
+              teile: [{ art: perfektstamm, text: appāru }, { art: endung, text: it }]
+              regeln:
+                - "Der Perfektstamm endet mit dem Perfektkennzeichen u (appāruī → appāru‑)."
+                - "Danach kommt die Perfekt-Endung: hier ‑it."
+            - modus: zerlegen
+              auftrag: "Zerlege die Form aus Satz 7 in ihre Steine: labōrāvērunt."
+              teile: [{ art: perfektstamm, text: labōrāv }, { art: endung, text: ērunt }]
+              regeln:
+                - "Der Perfektstamm endet mit dem Perfektkennzeichen v (labōrāvī → labōrāv‑)."
+                - "Danach kommt die Perfekt-Endung: hier ‑ērunt."
+        examples:
+          accepted: [{ answer: [narrā, ba, t], seed: 1 }, { answer: [appāru, it], seed: 2 }]
+          rejected: [{ answer: [narrāba, t], seed: 1 }, { answer: [appār, uit], seed: 2 }]
+
+      - type: true-false
+        id: perfekt-immer-perfekt
+        text: Das lateinische Perfekt übersetzt man immer mit dem deutschen Perfekt.
+        answer: false
+        hint: Schau, wie Satz 8 übersetzt ist.
+        explanation: "servāvērunt ist Perfekt, im Deutschen steht aber „retteten“. In einer Erzählung nimmt man meist das Präteritum."
+
+      - type: language-task
+        id: tullia-erzaehlt
+        task: Jetzt erzählt Tullia von gestern. Wähle die passende Zeit.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Lucius schlief. Plötzlich rief der Großvater.
+            target: Lūcius dormiēbat. Subitō avus [clāmāvit].
+            distractors: [[clāmābat]]
+            mistakes:
+              - answer: clāmābat
+                message: "Das Rufen geschieht einmal und plötzlich (subitō): Das ist Handlung, also Perfekt."
+          - source: Ich sang oft.
+            target: Saepe [cantābam].
+            distractors: [[cantāvī]]
+            mistakes:
+              - answer: cantāvī
+                message: "saepe zeigt eine Wiederholung: Dafür steht das Imperfekt."
+
+  - type: section
+    id: rueckblick
+    title: "Rückblick: dein Baukasten"
+    blocks:
+      - type: text
+        text: |
+          Dein Baukasten ist gewachsen: Zum Stamm, zum Bindevokal und zu den Endungen kamen das Tempuszeichen
+          -ba- und der Perfektstamm mit v oder u. Auf der Zeitleiste hast du Präsens, Imperfekt und Perfekt. Später
+          kommen weitere Perfektbildungen, die Vorvergangenheit und die Zukunft dazu.
