@@ -228,6 +228,8 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 | possum | posse | können | – | potuī |
 | ferō | ferre | tragen | – | (only Imperativ fer named) |
 
+- Zerlegen: each letter but the last is a button; pressed, a cut stands after it (bar on its right). Props `hinweis`
+  (how to cut) and `trennen` ({b} letter, {n} position).
 - Further words, checked in Wiktionary (la-noun/la-adv/la-adj): avus (m), et, ubi, hodiē, nōn, laetus, quid, iam, nauta
   (m), ōlim, cotīdiē, saepe, subitō, mare (n), tranquillus, tempestās (f), appāreō/appārēre/appāruī, statim, tandem,
   nāvis (f, nāvem), posteā, sed, dē; servō/servāre/servāvī (retten), nāvigō/nāvigāre/nāvigāvī (segeln). Add new words

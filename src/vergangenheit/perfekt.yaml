@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Großvater erzählt weiter: „Subitō nautae clāmāvērunt.“ – „Plötzlich riefen die Seeleute.“ Jetzt
+          Der Großvater erzählt weiter: „Subitō clāmāvimus.“ – „Plötzlich riefen wir.“ Jetzt
           passiert etwas, und dafür nimmt er eine andere Zeit.
 
           Nach dieser Seite kannst du das Perfekt mit v oder u erkennen und bilden. Du brauchst dafür die Stämme und
@@ -41,9 +41,9 @@ blocks:
           - a-Konjugation: meist **-āv-** (clāmāv-)
           - e-Konjugation: meist **-u-**, das ē fällt weg (monu-)
           - i-Konjugation: meist **-īv-** (audīv-)
-          - konsonantische und gemischte Konjugation: Den Perfektstamm lernst du mit: petō, petīvī; rapiō, rapuī.
+          - konsonantische und gemischte Konjugation: Den Perfektstamm lernst du mit: petō, petīvī (aufsuchen); rapiō, rapuī (rauben).
 
-          Danach kommen **eigene Perfekt-Endungen**. Ins Deutsche übersetzt du das Perfekt mit dem Perfekt (er hat
+          Danach kommen eigene Personalendungen des Perfekts, die **Perfekt-Endungen** (lila Steine). Ins Deutsche übersetzt du das Perfekt mit dem Perfekt (er hat
           gerufen) oder dem Präteritum (er rief); das hängt vom Zusammenhang ab.
       - type: figure
         image: images/baukasten-perfekt.svg
@@ -138,7 +138,8 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Steine: {form}"
-          trennen: "Trennstrich nach {b}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
           aufgaben:
             - modus: zerlegen

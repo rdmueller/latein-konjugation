@@ -104,7 +104,7 @@ blocks:
           - ["2 Cotīdiē nāvigābat et labōrābat.", "Jeden Tag segelte und arbeitete er."]
           - ["3 Mare tranquillum erat.", "Das Meer war ruhig."]
           - ["4 Subitō tempestās appāruit.", "Plötzlich kam ein Sturm auf."]
-          - ["5 Nautae timuērunt et clāmāvērunt.", "Die Seeleute bekamen Angst und schrien."]
+          - ["5 Nautae timuērunt et clāmāvērunt.", "Die Seeleute bekamen Angst und riefen laut."]
           - ["6 Sed avus nōn tacuit: „Labōrāte!“", "Aber der Großvater schwieg nicht: „Arbeitet!“"]
           - ["7 Nautae statim labōrāvērunt.", "Die Seeleute arbeiteten sofort."]
           - ["8 Tandem nāvem servāvērunt.", "Endlich retteten sie das Schiff."]
@@ -118,18 +118,18 @@ blocks:
         id: handlung-finden
         text: Welche Verben der Erzählung bringen die Handlung voran? Wähle alle passenden.
         options:
-          - text: erat (Satz 1)
+          - text: erat (Satz 3)
             correct: false
-            info: "erat beschreibt, wie es war: Zustand, Imperfekt."
-          - text: appāruit (Satz 4)
+            info: "Das Meer war ruhig: ein Zustand, Imperfekt."
+          - text: timuērunt (Satz 5)
             correct: true
-            info: "Der Sturm kommt plötzlich: einmalige Handlung, Perfekt."
-          - text: nāvigābat (Satz 2)
+            info: "Die Seeleute bekommen Angst, als der Sturm kommt: Handlung, Perfekt."
+          - text: labōrābat (Satz 2)
             correct: false
-            info: "Das Segeln geschah jeden Tag: Wiederholung, Imperfekt."
-          - text: servāvērunt (Satz 8)
+            info: "Das Arbeiten geschah jeden Tag: Wiederholung, Imperfekt."
+          - text: labōrāvērunt (Satz 7)
             correct: true
-            info: "Die Rettung ist das Ende der Geschichte: einmalige Handlung, Perfekt."
+            info: "Die Seeleute machen sich sofort an die Arbeit: Handlung, Perfekt."
         explanation: Die Verben im Perfekt erzählen, was passiert. Die Verben im Imperfekt malen das Bühnenbild.
 
       - type: single-choice
@@ -164,7 +164,8 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Steine: {form}"
-          trennen: "Trennstrich nach {b}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
           aufgaben:
             - modus: zerlegen

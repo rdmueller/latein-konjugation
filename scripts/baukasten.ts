@@ -520,9 +520,9 @@ function zeitleisteVergangenheit(mitPerfekt: boolean): string {
     .map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`)
     .join("");
   const body =
-    t(16, 42, "Erzählen in der Vergangenheit", "start", "700") +
+    t(16, 42, mitPerfekt ? "Erzählen in der Vergangenheit" : "Die Zeitleiste", "start", "700") +
     `<rect x="24" y="118" width="330" height="34" rx="10" fill="#c9d6ea" stroke="#1a1a1a" stroke-width="1.5"/>` +
-    t(24, 100, "Imperfekt: Hintergrund (Band)") +
+    t(24, 100, mitPerfekt ? "Imperfekt: Hintergrund (Band)" : "Imperfekt (Vergangenheit)") +
     points +
     (mitPerfekt ? t(24, 190, "Perfekt: Handlung (Punkte)") : "") +
     `<line x1="24" y1="${y}" x2="596" y2="${y}" stroke="#1a1a1a" stroke-width="4"/>` +

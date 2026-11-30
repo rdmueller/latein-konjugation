@@ -26,7 +26,7 @@ blocks:
           - text: regit
             correct: true
             info: Zwischen Stamm und Endung steht ein i. Es verbindet die beiden.
-        explanation: "Ein Verbindungsvokal hilft beim Sprechen: reg-i-t."
+        explanation: "Ein Vokal zwischen Stamm und Endung hilft beim Sprechen: reg-i-t."
 
   - type: section
     id: baukasten
@@ -39,8 +39,8 @@ blocks:
 
           - **Konsonantische Konjugation**: Stamm auf Konsonant, Grundform auf kurzes -ere (regere).
           - **i-Konjugation**: Stamm auf ī (audī-re). Vor -nt kommt der Bindevokal u: audi-u-nt.
-          - **Gemischte Konjugation**: eine eigene Gruppe. Die Grundform sieht aus wie regere (capere, kurzes e),
-            aber capiō und capiunt gehen wie audīre.
+          - **Gemischte Konjugation**: eine eigene Gruppe. Ihr Stamm endet auf ein kurzes i (capi-), das vor e
+            wegfällt: Die Grundform cap-e-re sieht aus wie regere, aber capiō und capiunt gehen wie audīre.
       - type: figure
         image: images/baukasten-kons-i.svg
         alt: "Drei Zeilen: reg, i, t neben reg, u, nt; audi, t neben audi, u, nt; capi, t neben capi, u, nt."
@@ -146,7 +146,8 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Steine: {form}"
-          trennen: "Trennstrich nach {b}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
           aufgaben:
             - modus: zerlegen

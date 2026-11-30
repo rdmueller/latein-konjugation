@@ -34,7 +34,7 @@ blocks:
         text: |
           Die **Grundform (Infinitiv)** hat statt der Personalendung eine **Infinitivendung** (pinker Stein mit
           Spitze): **-re**. Bei Stämmen auf Konsonant und in der gemischten Konjugation steht der Bindevokal **e**
-          (kurz) dazwischen: reg-e-re, cap-e-re. esse und posse enden auf **-se**.
+          (kurz) dazwischen: reg-e-re, cap-e-re (das i von capi- fällt vor e weg). esse und posse enden auf **-se**.
 
           Der Infinitiv zeigt keine Person. Darum steht er oft neben einem konjugierten Verb: **Avus audīre nōn
           potest.** – Der Großvater kann nicht hören. Im Deutschen steht der Infinitiv dann am Satzende.
@@ -114,7 +114,7 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Form: {form}"
-          trennen: "Trennstrich nach {b}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine."
           aufgaben:
             - modus: bauen
@@ -126,20 +126,20 @@ blocks:
                 - "Nach einem Konsonanten steht in der Grundform der Bindevokal e (kurz)."
                 - "Die Infinitivendung ist ‑re; nur esse und posse haben ‑se."
             - modus: bauen
-              auftrag: "Baue die Grundform von possum (ich kann)."
-              teile: [{ art: stamm, text: pos }, { art: infinitiv, text: se }]
-              wahl: [[pot, pos], [re, se]]
+              auftrag: "Baue die Grundform von dēbeō (ich muss)."
+              teile: [{ art: stamm, text: dēbē }, { art: infinitiv, text: re }]
+              wahl: [[dēbē, dēb], [se, re]]
               regeln:
-                - "Vor einem s steht pos-, vor einem e pot-."
-                - "esse und posse haben die Infinitivendung ‑se."
+                - "dēbeō gehört zur e‑Konjugation: Der Stamm endet auf langes ē."
+                - "Die Infinitivendung ist ‑re; nur esse und posse haben ‑se."
             - modus: bauen
               auftrag: "Baue die Grundform von legō (ich lese)."
               teile: [{ art: stamm, text: leg }, { art: bindevokal, text: e }, { art: infinitiv, text: re }]
               wahl: [[legi, leg], [e, u, i], [re, se]]
               regeln: *regeln-inf
         examples:
-          accepted: [{ answer: [scrīb, e, re], seed: 1 }, { answer: [pos, se], seed: 2 }]
-          rejected: [{ answer: [scrīb, i, re], seed: 1 }, { answer: [pot, se], seed: 2 }]
+          accepted: [{ answer: [scrīb, e, re], seed: 1 }, { answer: [dēbē, re], seed: 2 }]
+          rejected: [{ answer: [scrīb, i, re], seed: 1 }, { answer: [dēb, re], seed: 2 }]
 
       - type: language-task
         id: grundform-bilden

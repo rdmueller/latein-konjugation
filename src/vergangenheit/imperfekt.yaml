@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Am Abend setzen sich Tullia und Lucius zum Großvater. Er beginnt: „Ōlim nauta eram. Cotīdiē nāvigābam.“ –
-          „Einst war ich Seemann. Jeden Tag segelte ich.“
+          Am Abend setzen sich Tullia und Lucius zum Großvater. Er beginnt: „Ōlim nauta eram.“ – „Einst war ich
+          Seemann.“ Dann sagt er: „Cotīdiē nāvigābam.“
 
           Nach dieser Seite kannst du Formen der Vergangenheit mit dem Zeichen -ba- erkennen und bilden. Du brauchst
           dafür die Stämme und Endungen des Präsens.
@@ -43,7 +43,7 @@ blocks:
 
           In der 1. Person Singular endet das Imperfekt auf **-m**: clāmā-ba-m. Vor -m, -t und -nt ist das a kurz,
           sonst lang: clāmābam, aber clāmābās. Im Deutschen übersetzt du das Imperfekt meist mit dem Präteritum
-          (ich rief).
+          (die deutsche Erzählzeit: ich rief).
       - type: figure
         image: images/baukasten-imperfekt.svg
         alt: "Drei Zeilen: clāmā, ba, m neben clāmā, bā, mus; reg, ēba, t neben reg, ēba, nt; audi, ēba, t neben capi, ēba, t."
@@ -52,7 +52,7 @@ blocks:
         licence: CC-BY-4.0
       - type: figure
         image: images/zeitleiste-imperfekt.svg
-        alt: "Ein Zeitpfeil mit einem langen Band über der Vergangenheit, beschriftet Imperfekt: Hintergrund. Rechts bei jetzt steht Präsens."
+        alt: "Ein Zeitpfeil mit einem langen Band über der Vergangenheit, beschriftet Imperfekt. Rechts bei jetzt steht Präsens."
         caption: "Das Imperfekt liegt in der Vergangenheit, links von jetzt."
         source: eigene Zeichnung
         licence: CC-BY-4.0
@@ -79,7 +79,7 @@ blocks:
       - type: text
         text: Sprich nauta wie „nauta“ mit au wie in „Haus“, cotīdiē wie „kotidi-e“.
       - type: vocabulary
-        caption: Neue Wörter
+        caption: Neue und bekannte Wörter
         languages: { source: de, target: la }
         entries:
           - target: nāvigāre
@@ -138,7 +138,8 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Steine: {form}"
-          trennen: "Trennstrich nach {b}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
           aufgaben:
             - modus: zerlegen
@@ -220,12 +221,12 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: (Einst|Früher) war ich (ein |)(Seemann|Matrose).
-            target: Ōlim nauta eram.
+          - source: Jeden Tag (arbeitetet ihr|habt ihr gearbeitet).
+            target: Cotīdiē labōrābātis.
             mistakes:
-              - answer: Einst bin ich Seemann.
-                message: "eram ist Imperfekt, also Vergangenheit."
-            examples: { accepted: [Früher war ich ein Seemann], rejected: [Einst war er Seemann.] }
+              - answer: Jeden Tag arbeitet ihr.
+                message: "Das -bā- zeigt das Imperfekt, also Vergangenheit."
+            examples: { accepted: [jeden Tag arbeitetet ihr], rejected: [Jeden Tag arbeiteten wir.] }
           - source: (Wir segelten oft|Oft segelten wir|Wir sind oft gesegelt|Oft sind wir gesegelt).
             target: Saepe nāvigābāmus.
             mistakes:

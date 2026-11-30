@@ -10,13 +10,13 @@ blocks:
       - type: text
         text: |
           Am Morgen gibt es im Haus viel zu tun. Der Großvater schreibt eine Liste mit Verben in der Grundform: amāre
-          (lieben), monēre (mahnen). Wie kommst du von dort zu „ich liebe“ oder „er mahnt“?
+          (lieben), monēre (mahnen, ermahnen). Wie kommst du von dort zu „ich liebe“ oder „er mahnt“?
 
           Nach dieser Seite kannst du den Stamm an der Grundform ablesen und alle Präsensformen der a- und
           e-Konjugation bilden. Du brauchst dafür die Personalendungen.
       - type: single-choice
         id: grundform-ende
-        text: "Vergleiche amāre und monēre. Welcher Teil steht bei beiden am Ende?"
+        text: "Vergleiche amāre und monēre. Welche Silbe steht bei beiden am Ende?"
         options:
           - text: -āre
             correct: false
@@ -24,9 +24,9 @@ blocks:
           - text: -re
             correct: true
             info: Beide enden auf -re. Davor steht der Stamm.
-          - text: -e
+          - text: -ēre
             correct: false
-            info: Das e allein ist zu kurz. Schau auf die letzten zwei Buchstaben.
+            info: Auf -ēre endet nur monēre. amāre hat davor ein ā.
         explanation: "Die Grundform (Infinitiv) ist Stamm + -re: amā-re, monē-re."
 
   - type: section
@@ -146,7 +146,8 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Steine: {form}"
-          trennen: "Trennstrich nach {b}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
           aufgaben:
             - modus: zerlegen

@@ -39,8 +39,8 @@ blocks:
           lateinische Verbform ist gebaut wie aus Steinen eines Baukastens, dem **Konjugationsbaukasten**. Unser
           Beispiel ist clāmāre, (laut) rufen. Auf dieser Seite brauchst du zwei Steinarten:
 
-          - Der blaue, eckige Stein ist der **Stamm**. Er sagt, *was* getan wird: clāmā- heißt rufen. In der
-            1. Person Singular fällt sein a weg, vor -t und -nt wird es kurz (ohne Strich).
+          - Der blaue, eckige Stein ist der **Stamm**. Er sagt, *was* getan wird: clāmā- heißt rufen. In der Form
+            für „ich“ fällt sein a weg, vor -t und -nt wird es kurz (ohne Strich).
           - Der lila Stein mit der Kerbe ist die **Personalendung**. Sie sagt, *wer* es tut.
 
           Die Personalendung zeigt zwei Dinge: die **Person** (1. Person: ich, wir; 2. Person: du, ihr; 3. Person: er,
@@ -178,7 +178,7 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Form: {form}"
-          trennen: "Trennstrich nach {b}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine."
           aufgaben:
             - modus: bauen
@@ -223,14 +223,15 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Steine: {form}"
-          trennen: "Trennstrich nach {b}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
           aufgaben:
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: vocātis."
               teile: [{ art: stamm, text: vocā }, { art: endung, text: tis }]
               regeln: &regeln-zerlegen
-                - "Der Stamm reicht bis zum a: Nimm die Grundform ohne ‑re (wie clāmā‑re → clāmā‑). Danach beginnt die Endung."
+                - "Der Stamm reicht bis zum a (wie clāmā‑s, clāma‑t). Danach beginnt die Endung."
                 - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: laudant."

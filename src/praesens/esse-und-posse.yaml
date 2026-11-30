@@ -129,7 +129,7 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Form: {form}"
-          trennen: "Trennstrich nach {b}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine."
           aufgaben:
             - modus: bauen

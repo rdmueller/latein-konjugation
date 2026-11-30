@@ -9,8 +9,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Lucius schreibt in sein Heft, was der Großvater auf dem Meer alles erlebt hat: „nāvigāvisse – gesegelt haben,
-          timuisse – sich gefürchtet haben …“
+          Lucius schreibt in sein Heft, was der Großvater auf dem Meer alles erlebt hat. Neben nāvigāre (segeln)
+          schreibt er ein neues Wort: nāvigāvisse.
 
           Nach dieser Seite kannst du den Infinitiv Perfekt bilden und erkennen. Du brauchst dafür den Infinitiv
           Präsens und den Perfektstamm.
@@ -138,7 +138,7 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Form: {form}"
-          trennen: "Trennstrich nach {b}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine."
           aufgaben:
             - modus: bauen

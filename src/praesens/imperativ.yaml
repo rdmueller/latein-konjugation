@@ -36,7 +36,7 @@ blocks:
         text: |
           Die **Befehlsform (Imperativ)** an **eine** Person ist der reine Stamm: amā! (Liebe!), monē! (Mahne!),
           audī! (Höre!). Bei Stämmen auf Konsonant und in der gemischten Konjugation kommt der Bindevokal **e** dazu: reg-e!
-          (Lenke!), cap-e! (Fang!).
+          (Lenke!), cap-e! (Fang!; das i von capi- fällt vor e weg).
 
           An **mehrere** Personen hängst du **-te** an: amā-te, monē-te, audī-te. Nach einem Konsonanten steht der
           Bindevokal **i**: reg-i-te, cap-i-te.
@@ -62,7 +62,8 @@ blocks:
           - type: text
             text: |
               -te ist der Befehl, -tis die Aussage: vocāte! (Ruft!), aber vocātis (ihr ruft). Vier Verben haben im
-              Singular kein -e: dīc! (Sag!), dūc! (Führe!), fac! (Mach!), fer! (Trag!).
+              Singular kein -e: dīc! (Sag!, von dīcere), dūc! (Führe!, von dūcere), fac! (Mach!, von facere), fer!
+              (Trag!, von ferre). Bei esse heißt der Befehl es! (Sei!) – genau wie „du bist“.
 
   - type: section
     id: woerter
@@ -138,7 +139,7 @@ blocks:
         props:
           steine: { data: steine }
           deineForm: "Deine Form: {form}"
-          trennen: "Trennstrich nach {b}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
           zuViele: "Diese Form hat nur {n} Steine."
           aufgaben:
             - modus: bauen

@@ -38,8 +38,10 @@ const props = defineProps<{
   aufgaben: Aufgabe[];
   /** The live line under the stones, with {form} for what the learner made so far. */
   deineForm: string;
-  /** The name of a cut button, with {b} for the letter before it. */
+  /** The name of a cut button, with {b} for its letter and {n} for its position. */
   trennen: string;
+  /** "zerlegen" only: how to set a cut, shown above the letters. */
+  hinweis?: string;
   /** The message for more parts than the form has, with {n} for the number of stones (used by Baukasten.ts). */
   zuViele: string;
   /** The task number, which the explainer gives. */
@@ -132,20 +134,21 @@ function toggle(index: number): void {
       </div>
     </template>
 
-    <div v-else class="baukasten-reihe baukasten-zerlegen" lang="la">
+    <p v-if="task.modus === 'zerlegen' && hinweis" class="baukasten-hinweis">{{ hinweis }}</p>
+    <div v-if="task.modus === 'zerlegen'" class="baukasten-reihe baukasten-zerlegen" lang="la">
       <template v-for="(letter, index) in letters" :key="index">
-        <span class="baukasten-buchstabe">{{ letter }}</span>
         <button
           v-if="index < letters.length - 1"
           type="button"
           class="baukasten-schnitt"
           :aria-pressed="cuts.includes(index)"
-          :aria-label="trennen.replace('{b}', letter)"
+          :aria-label="trennen.replace('{b}', letter).replace('{n}', String(index + 1))"
           @click="toggle(index)"
           @keydown="move"
         >
-          {{ cuts.includes(index) ? "|" : "·" }}
+          {{ letter }}
         </button>
+        <span v-else class="baukasten-buchstabe">{{ letter }}</span>
       </template>
     </div>
 
@@ -253,35 +256,41 @@ function toggle(index: number): void {
   border: 1px dashed var(--page-border);
 }
 
+/* each letter but the last is a button: pressed, a cut stands after it (a thick bar on its right) */
 .baukasten-zerlegen {
-  flex-wrap: nowrap;
-  overflow-x: auto;
-  gap: 0;
+  gap: 1px;
   font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace;
-  font-size: 1.3rem;
+  font-size: 1.2rem;
 }
 
-.baukasten-buchstabe {
-  padding: 0 0.1rem;
+.baukasten-buchstabe,
+.baukasten-schnitt {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.375rem;
+  min-height: 2.75rem;
+  padding: 0;
 }
 
 .baukasten-schnitt {
-  flex: none;
-  min-width: 1.5rem;
-  min-height: 2.75rem;
-  padding: 0;
   border: 1px solid var(--page-border);
+  border-right: 4px solid transparent;
   border-radius: 0.3rem;
   background: var(--page-surface);
-  color: var(--page-muted);
-  font-size: 1.25rem;
+  color: var(--page-text);
+  font: inherit;
   cursor: pointer;
 }
 
 .baukasten-schnitt[aria-pressed="true"] {
-  background: var(--page-accent);
-  color: var(--page-on-accent);
+  border-right-color: var(--page-accent);
   font-weight: 700;
+}
+
+.baukasten-hinweis {
+  margin: 0 0 0.5rem;
+  color: var(--page-muted);
 }
 
 .baukasten-live {

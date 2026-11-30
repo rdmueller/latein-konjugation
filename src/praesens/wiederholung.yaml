@@ -18,7 +18,7 @@ blocks:
           Wenn du unsicher bist, übe zuerst mit der App [„Der Wortbaum“, Seite Wortarten](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/wortarten/).
       - type: single-choice
         id: verb-finden
-        text: "Lucius sagt: „Tullia singt oft.“ Welches Wort ist das Verb?"
+        text: "„Tullia singt oft.“ Welches Wort ist das Verb?"
         options:
           - text: Tullia
             correct: false
