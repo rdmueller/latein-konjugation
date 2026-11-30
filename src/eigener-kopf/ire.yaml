@@ -1,0 +1,219 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "īre: gehen"
+description: Die Formen von īre und seinen Zusammensetzungen wie redīre bilden und erkennen.
+competencies: [ire]
+blocks:
+  - type: section
+    id: einstieg
+    title: Auf zum Forum
+    blocks:
+      - type: text
+        text: |
+          Das Wasser ist getragen. Jetzt soll es losgehen.
+
+          **Tullia:** „Ad forum eō.“ – „Ich gehe zum Forum.“
+
+          **Lucius:** „Et ego!“ – „Ich auch!“
+
+          Du kennst die Personalendungen und das v-Perfekt. Nach dieser Seite kannst du die Formen von īre und seinen
+          Zusammensetzungen bilden und erkennen – eines der kürzesten Verben überhaupt.
+      - type: single-choice
+        id: eo-teile
+        text: "eō heißt „ich gehe“. Was ist an eō die Personalendung?"
+        options:
+          - text: das e
+            correct: false
+            info: Das e ist hier der ganze Stamm.
+          - text: das ō
+            correct: true
+            info: "-ō zeigt die 1. Person Singular, wie bei vocō."
+        explanation: "Bei īre ist der Stamm nur ein Buchstabe: e- oder i-."
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – ein Stamm aus einem Buchstaben
+    blocks:
+      - type: text
+        text: |
+          Der Stamm von īre ist nur ein Vokal. Vor einem Vokal heißt er **e-**, vor einem Konsonanten **i-** (meist
+          lang): **e-ō**, **e-u-nt**, aber **ī-s**, **i-t**, **ī-mus**, **ī-tis**.
+
+          Das Imperfekt bildet īre mit **-ba-** wie die a-Konjugation: **ī-ba-m** (ich ging). Das Perfekt heißt **iī**
+          (seltener īvī), er ist gegangen heißt **iit**, sie sind gegangen **iērunt**. Grundform: **īre**, Befehle:
+          **ī! īte!** Die Stammformen: eō, īre, iī, itum.
+
+          Mit Vorsilben entstehen Zusammensetzungen, die genauso gebildet werden: **redīre** (zurückgehen), **exīre**
+          (hinausgehen), **abīre** (weggehen), **adīre** (herangehen), **inīre** (hineingehen): red-eunt, ex-ībat, ab-īte.
+      - type: figure
+        image: images/baukasten-ire.svg
+        alt: "Drei Zeilen: e und ō neben ī und s; e, u und nt neben ī, ba und m; der gestreifte Perfektstamm i und ī neben ī und re."
+        caption: Der blaue Stamm ist nur e- oder ī-; die anderen Steine kennst du.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Präsens von īre
+        header: [Singular, Plural]
+        rows:
+          - ["eō – ich gehe", "īmus – wir gehen"]
+          - ["īs – du gehst", "ītis – ihr geht"]
+          - ["it – er, sie, es geht", "eunt – sie gehen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: e- steht vor Vokalen (eō, eunt), i- vor Konsonanten (īs, it, ībam). Das Imperfekt hat -ba-, nicht -ēba-.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Bei den Zusammensetzungen steht die Bedeutung der Vorsilbe in Klammern.
+      - type: vocabulary
+        caption: īre und seine Zusammensetzungen
+        languages: { source: de, target: la }
+        entries:
+          - target: eō
+            source: gehen
+            forms: [īre, iī, itum]
+          - target: redeō
+            source: zurückgehen, zurückkehren (red = zurück)
+            forms: [redīre, rediī, reditum]
+          - target: exeō
+            source: hinausgehen (ex = hinaus)
+            forms: [exīre, exiī, exitum]
+          - target: abeō
+            source: weggehen (ab = weg)
+            forms: [abīre, abiī, abitum]
+          - target: adeō
+            source: herangehen, aufsuchen (ad = heran)
+            forms: [adīre, adiī, aditum]
+          - target: forum
+            source: das Forum (Marktplatz in Rom)
+            gender: n
+            forms: [ad forum (zum Forum)]
+          - target: domum
+            source: nach Hause
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: ire-zuordnen
+        text: Was heißt die Form? Ordne zu.
+        pairs:
+          - { left: eunt, right: sie gehen }
+          - { left: ībat, right: er ging }
+          - { left: īte, right: Geht! }
+          - { left: it, right: "er, sie, es geht" }
+          - { left: iit, right: er ist gegangen }
+        explanation: "e- vor Vokal, i- vor Konsonant; -ba- zeigt das Imperfekt, iit ist Perfekt, īte der Befehl an mehrere."
+
+      - type: single-choice
+        id: eunt-itis
+        text: Warum heißt es eunt, aber ītis?
+        options:
+          - text: Weil eunt Perfekt ist und ītis Präsens.
+            correct: false
+            info: Beide Formen sind Präsens.
+          - text: Weil vor einem Vokal e- steht und vor einem Konsonanten i-.
+            correct: true
+            info: "In e-u-nt folgt der Bindevokal u, in ī-tis der Konsonant t."
+          - text: Weil eunt zu einem anderen Verb gehört.
+            correct: false
+            info: Beide gehören zu īre.
+        explanation: Der Stamm von īre wechselt zwischen e- und i-, je nachdem, was folgt.
+
+      - type: language-task
+        id: ire-tabelle
+        task: Ergänze das Präsens von īre. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: īre im Präsens
+          header: [Singular, Plural]
+          rows:
+            - ["[eō]", īmus]
+            - [īs, "[ītis]"]
+            - ["[it]", "[eunt]"]
+
+      - type: vue-component
+        id: ire-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Bindevokal und Endung: eunt."
+              teile: [{ art: stamm, text: e }, { art: bindevokal, text: u }, { art: endung, text: nt }]
+              regeln: &regeln-ire
+                - "Der Stamm von īre ist nur ein Buchstabe: e‑ vor Vokal, i‑ vor Konsonant."
+                - "Danach folgt, was du kennst: Bindevokal, Tempuszeichen oder gleich die Endung."
+                - "Die Personalendung steht ganz am Ende."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Tempuszeichen und Endung: ībāmus."
+              teile: [{ art: stamm, text: ī }, { art: tempus, text: bā }, { art: endung, text: mus }]
+              regeln: *regeln-ire
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Endung: ītis."
+              teile: [{ art: stamm, text: ī }, { art: endung, text: tis }]
+              regeln: *regeln-ire
+        examples:
+          accepted: [{ answer: [e, u, nt], seed: 1 }, { answer: [ī, bā, mus], seed: 2 }]
+          rejected: [{ answer: [eu, nt], seed: 1 }, { answer: [ībā, mus], seed: 2 }]
+
+      - type: language-task
+        id: ire-komposita
+        task: Bilde die Form. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok, punctuation: ok }
+        items:
+          - cue: "redīre · 3. Person Plural · Präsens"
+            target: redeunt
+            mistakes:
+              - answer: redīunt
+                message: "Vor einem Vokal heißt der Stamm von īre e-."
+          - cue: "exīre · 3. Person Singular · Imperfekt"
+            target: exībat
+            mistakes:
+              - answer: exiēbat
+                message: "īre bildet das Imperfekt mit -ba-, nicht mit -ēba-."
+          - cue: "abīre · Befehl an mehrere"
+            target: abīte
+            mistakes:
+              - answer: abītis
+                message: "-tis ist die Aussage „ihr geht weg“. Der Befehl endet auf -te."
+          - cue: "adīre · 1. Person Singular · Präsens"
+            target: adeō
+            mistakes:
+              - answer: adīō
+                message: "Vor einem Vokal heißt der Stamm von īre e-."
+
+      - type: language-task
+        id: ire-uebersetzen
+        task: Wer geht wohin? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Tullia und Lucius gehen zum Forum.
+            target: Tullia et Lūcius ad forum eunt.
+            mistakes:
+              - answer: Tullia und Lucius gingen zum Forum.
+                message: "eunt ist Präsens."
+            examples: { accepted: [tullia und lucius gehen zum forum], rejected: [Tullia geht zum Forum.] }
+          - source: (Der Großvater|Opa) (ist nach Hause zurückgekehrt|kehrte nach Hause zurück|ging nach Hause zurück|ist nach Hause zurückgegangen).
+            target: Avus domum rediit.
+            mistakes:
+              - answer: Der Großvater kehrt nach Hause zurück.
+                message: "red-iit ist Perfekt: Vergangenheit."
+            examples: { accepted: [Der Großvater ist nach Hause zurückgekehrt], rejected: [Der Großvater geht weg.] }
+
+      - type: text
+        text: Als Nächstes geht es darum, wer was will – und wer lieber etwas anderes möchte.

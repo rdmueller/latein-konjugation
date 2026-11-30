@@ -222,7 +222,7 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
 - [x] Seite stammformen/historisches-praesens: Erzählung mit historischem Präsens, Rückblick Kapitel 3 (ich)
 - [x] Seite eigener-kopf/wiederholung: recap latein/lautgesetze (ich)
 - [x] Seite eigener-kopf/ferre: Formen, Stammformen, Komposita (ich)
-- [ ] Seite eigener-kopf/ire: Formen und Komposita (ich)
+- [x] Seite eigener-kopf/ire: Formen und Komposita (ich)
 - [ ] Seite eigener-kopf/velle-nolle-malle: Präsens, Imperfekt, mit Infinitiv; Rückblick Kapitel 4 (ich)
 <!-- tasks: slices (9 added): one per competency, as written in Plan -->
 - [ ] **Checkpoint:** the pattern page, after the first slice. A slice in a pattern the app already has: show it to
