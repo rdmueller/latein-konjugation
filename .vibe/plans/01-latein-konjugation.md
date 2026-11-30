@@ -4,7 +4,7 @@
 # Archetype, null until chosen in Explore. Allowed values: explainer, interactive, quiz.
 archetype: explainer
 # Current phase. Allowed values: explore, plan, code, commit.
-phase: explore
+phase: code
 # prePushFailures: failed pre-push runs, written by the hook.
 prePushFailures: 0
 # failedChecks: failed rules and runs, written by lernapps check and the hooks.
@@ -39,17 +39,20 @@ Perfekt zu bilden, zu bestimmen und in einer Erzählung zu deuten (erste Version
 - Keine Audio-Aufgaben: für Latein gibt es keine Stimmen; Aussprache als Lesehinweis im Text.
 - Steinarten als Daten (`kind` mit Farbe und Form), damit #535 (Passiv-Endung) und #536 (grüner Modus-Stein)
   anbauen können (guess, aus Auftrag abgeleitet).
-- Kleiner grauer Bindevokal-Stein (-i-/-u-/-e-) zusätzlich zu den drei Hauptsteinen: ohne ihn lässt sich reg-i-t,
-  audi-u-nt nicht ehrlich zerlegen (guess).
-- Perfekt: v bzw. u ist das Tempuszeichen des Perfekts (vocā|v|ī, mon|u|ī): so bleibt es bei drei Steinarten (guess).
-- esse/posse: Präsens auf der Seite `esse-und-posse` (Kap. 1); eram/poteram auf der Imperfekt-Seite, fuī/potuī auf
-  der Perfekt-Seite, beide Seiten nennen `esse-und-posse` nicht als eigenen Baustein (guess; iCan verlangt alle drei
-  Zeiten, Kap. 1 kennt aber noch kein Imperfekt).
-- Geschichte: zwei erfundene Kinder in Rom, Tullia (11) und ihr Bruder Lucius (9), dazu ihr Großvater (avus), der in
+- Bindevokal-Stein (Creator: ja): grau und klein, „Bindevokal“ (reg-i-t, reg-u-nt, audi-u-nt, capi-u-nt); wird nicht
+  als vierte Hauptsteinart abgefragt.
+- Perfekt (Creator): Perfektstamm als eigener Stamm-Stein (gleiche Form wie der Stamm, andere Schattierung:
+  vocāv-, monu-, audīv-), darin v/u als Perfektkennzeichen markiert; dazu die Perfekt-Personalendungen als eigener
+  Endungssatz. Infinitiv Perfekt = Perfektstamm + -isse. Grund: Kapitel 3 bringt Perfekte ohne Kennzeichen (vēnī).
+  Imperfekt bleibt Stamm + Tempuszeichen -ba- + Endung.
+- Imperativ (Creator): vocā/vocāte, monē/monēte, rege/regite, audī/audīte, cape/capite.
+- esse/posse (Creator): Präsens auf der Seite `esse-und-posse` (Kap. 1); eram/poteram auf der Imperfekt-Seite,
+  fuī/potuī auf der Perfekt-Seite; diese beiden Seiten nennen `esse-und-posse` zusätzlich in `competencies`.
+- Geschichte (Creator: ok, Figuren als erfunden kennzeichnen): zwei erfundene Kinder in Rom, Tullia (11) und ihr Bruder Lucius (9), dazu ihr Großvater (avus), der in
   Kapitel 2 eine Seefahrt erzählt (guess).
-- Interaktiver Baustein `Baukasten` (Vue-Komponente): Steine wählen und eine Form zusammensetzen bzw. eine Form in
-  Steine zerlegen; kein eingebauter Block zeigt farbige Steine mit Rückmeldung pro Stein (guess, Begründung siehe
-  Content method).
+- Komponente `Baukasten` (Creator: ja, klein und gut getestet, genau zwei Modi bauen/zerlegen): kein eingebauter
+  Block zeigt farbige Steine mit Rückmeldung pro Stein.
+- Längen je Lemma vor dem Schreiben in Wiktionary prüfen und im Content-Guide als Liste festhalten (Creator).
 
 ## Notes
 
@@ -143,7 +146,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
   abgefragt. Fehler: regē, regte; Imperativ mit 2. Pl. Präsens verwechselt (vocātis vs. vocāte).
 - imperfekt: Das Tempuszeichen -ba- (in der kons./i-/gemischten Konjugation -ēba-) kommt zwischen Stamm und Endung;
   1. Sg. auf -m. Dazu eram, poteram. Fehler: vocabō (Futur, später) – nur als „nicht -bō“; regbam, audibam.
-- perfekt-v-und-u: v oder u ist das Tempuszeichen des Perfekts, danach eigene Perfekt-Endungen (-ī, -istī, -it,
+- perfekt-v-und-u: der Perfektstamm (vocāv-, monu-) mit v oder u als Perfektkennzeichen, danach eigene Perfekt-Endungen (-ī, -istī, -it,
   -imus, -istis, -ērunt). Dazu fuī, potuī. Fehler: Präsens-Endungen am Perfektstamm (vocāvō), vocāvērunt kurz,
   -it als Präsens gelesen (hier eindeutig: vocāvit hat das v).
 - infinitiv-perfekt: Perfektstamm + -isse (vocāvisse, monuisse); Bedeutung „gerufen haben“. Fehler: vocāre und
@@ -211,9 +214,10 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
       off), and which misconception the feedback catches.
 - [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
-- [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
+- [x] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
       wait. Changes: change them, then ask again.
+      Creator: Creator-Antworten #531 – Plan freigegeben mit einer Änderung am Modell: Komponente Baukasten ja (klein, gut getestet, zwei Modi); Bindevokal-Stein ja; statt v/u als Tempuszeichen: Perfektstamm als eigener Stamm-Stein mit v/u als Perfektkennzeichen und Perfekt-Personalendungen als eigener Endungssatz; esse-und-posse auch der Imperfekt- und Perfekt-Seite zuordnen; Längen je Lemma vorher in Wiktionary prüfen; Geschichte ok, Figuren als erfunden kennzeichnen.
 
 ### Answers
 
@@ -248,20 +252,21 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 
 ### Tasks
 
-- [ ] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
+- [x] Map the content as "Map the content" of skill `lernapps-explainer-design` says, and write the result under
       "Content method".
-- [ ] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
-- [ ] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
+- [x] Choose a pattern per competency as skill `lernapps-exercise-patterns` says, and add it to "Content method".
+- [x] Add to "Content method" one line per page, as "Engagement" of skill `lernapps-explainer-design` says: the
       opening task, the change of activity, the reward, the story.
-- [ ] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
+- [x] Add the tasks of Code, each one a piece of work that ends in a commit. First the pattern: one complete page or
       screen, `npx --no -- lernapps plan add --at pattern "<task>"`. Then the others, one call each:
       `npx --no -- lernapps plan add --at pages "<task>"`. Each task says what it builds and what it shows.
-- [ ] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
+- [x] Draw a sketch of each screen, component or interactive exercise: a static SVG or image, or the steps with what
       learners see after each. Keep the files in `.vibe/sketches/`.
-- [ ] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
+- [x] Show the creator, short: goal, competencies by chapter, the Code tasks, the sketches, and the content method in
       plain words (what learners see and do, what the app cannot do). At most 2 questions.
-- [ ] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
+- [x] **Checkpoint:** confirm the plan and the content method. Stop and wait for an explicit yes. Changes: change
       them, then ask again.
+      Creator: Creator-Antworten #531 – Plan freigegeben mit einer Änderung am Modell (Perfektstamm als eigener Stamm-Stein mit v/u als Perfektkennzeichen, Perfekt-Endungen als eigener Satz). Nächster Halt: Musterseite personalendungen + Baukasten (b).
 
 ### Content method
 
@@ -269,8 +274,9 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 
 - **Baukasten-Bild** (statische SVGs, erzeugt von `scripts/baukasten.mjs` aus `src/data/steine.yaml` und einer
   Liste von Formen): eine Verbform als Reihe von Steinen. Steinarten in `steine.yaml` als Datensätze `{ id, name,
-  farbe, form }`: `stamm` (blau, Rechteck), `bindevokal` (grau, schmaler Keil), `tempus` (orange, Sechseck), `endung`
-  (lila, Stein mit Kerbe). #535 ergänzt `passiv-endung`, #536 `modus` (grün), ohne das Skript zu ändern. Lernhandlung:
+  farbe, form }`: `stamm` (blau, Rechteck), `perfektstamm` (Rechteck, dunkleres Blau mit Streifen, v/u darin
+  unterstrichen als Perfektkennzeichen), `bindevokal` (grau, schmaler Keil), `tempus` (orange, Sechseck), `endung`
+  (lila, Stein mit Kerbe; Präsens- und Perfekt-Endungen als zwei Sätze). #535 ergänzt `passiv-endung`, #536 `modus` (grün), ohne das Skript zu ändern. Lernhandlung:
   Lernende sehen, welcher Teil die Person, welcher die Zeit trägt, und legen ihn danach selbst. Unter jedem Bild sagt
   die Legende jede Farbe und Form; Schrift ≥ 24 bei 640 px, Ecke unten rechts frei.
 - **Zeitleiste** (statische SVG pro Kapitelstand): Pfeil Vergangenheit → Gegenwart → Zukunft. Kap. 1: ein Punkt
@@ -357,11 +363,23 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
       `references/language-tasks.md` in the same folder. A component in the plan: also `references/components.md`.
 - [ ] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-<!-- tasks: pattern: the one page or screen that is the pattern for the others -->
+- [ ] Daten und Bilder: src/data/steine.yaml, src/data/verben.yaml (Längen aus Wiktionary), scripts/baukasten.mjs erzeugt Baukasten- und Zeitleisten-SVGs; zeigt: Steine mit Legende bei 640 px
+- [ ] Komponente Baukasten (bauen, zerlegen) mit Logikmodul und Tests; zeigt: Form aus Steinen bauen bzw. zerlegen, Rückmeldung pro Stein, Tastatur, aria-live, 360 px
+- [ ] Musterseite praesens/personalendungen mit Wiederholungsseite praesens/wiederholung; zeigt: Einstieg, Baukasten-Bild, Wörter, mind. 4 Übungen leicht bis schwer
+<!-- tasks: pattern (3 added): the one page or screen that is the pattern for the others -->
 - [ ] **Checkpoint:** the pattern page. Load skill `lernapps-learner-check` and do its learner check on the page. Fix
       what it finds. Then show the creator the page and ask whether the others may follow it. Stop and wait. A
       change: change the pattern first.
-<!-- tasks: pages: the other pages or screens, after the pattern -->
+- [ ] Seite praesens/esse-und-posse; zeigt: sum/possum mit denselben Endungen
+- [ ] Seite praesens/a-und-e-konjugation; zeigt: Stamm am Infinitiv, vocō/moneō
+- [ ] Seite praesens/konsonantische-und-i-konjugation; zeigt: Bindevokal, i-Konjugation, gemischte als eigene Gruppe
+- [ ] Seite praesens/infinitiv; zeigt: Grundform und Infinitiv mit posse/dēbēre
+- [ ] Seite praesens/imperativ; zeigt: Befehlsform Singular und Plural, Kapitelrückblick
+- [ ] Seite vergangenheit/imperfekt; zeigt: Tempuszeichen -ba-, eram/poteram, Zeitleiste mit Band
+- [ ] Seite vergangenheit/perfekt; zeigt: Perfektstamm mit v/u, Perfekt-Endungen, fuī/potuī
+- [ ] Seite vergangenheit/infinitiv-perfekt; zeigt: Perfektstamm + -isse
+- [ ] Seite vergangenheit/erzaehlen; zeigt: Erzählung des Großvaters, Hintergrund und Handlung, Kapitelrückblick
+<!-- tasks: pages (9 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.
 - [ ] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
