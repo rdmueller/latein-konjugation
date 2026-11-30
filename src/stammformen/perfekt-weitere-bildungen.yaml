@@ -41,18 +41,19 @@ blocks:
           Der gestreifte **Perfektstamm** kann auf vier weitere Arten entstehen. Im Bild ist das Merkmal
           unterstrichen; eine eigene Steinart braucht es nicht:
 
-          - **s-Perfekt:** Ein s kommt an den Stamm, oft versteckt: dūc-s- wird dūx-.
-          - **Dehnungsperfekt:** Der Vokal im Stamm wird lang: veniō → vēnī. Manchmal ändert er sich dabei: agō →
-            ēgī.
-          - **Reduplikationsperfekt:** Der erste Konsonant wird mit einem Vokal (oft e) vorne verdoppelt: curr- wird
-            cucurr-.
+          - **s-Perfekt:** Ein s kommt an den Stamm, oft versteckt: dūc-s- wird dūx- (x = c + s). Dabei ändert sich
+            der Stamm oft: b wird vor s zu p (scrīpsī), d oder t fallen weg (rīsī, mīsī).
+          - **Dehnungsperfekt:** Der Vokal im Stamm wird lang: veniō → vēnī (das i vor der Endung fällt weg).
+            Manchmal ändert sich der Vokal dabei: agō → ēgī.
+          - **Reduplikationsperfekt:** Vorne kommt eine Silbe dazu, die den Anfang des Stamms wiederholt, oft mit e:
+            currō → cucurrī, dō → dedī, stō → stetī.
           - **Perfekt ohne Stammveränderung:** Der Stamm bleibt gleich: dēfend- (verteidigen).
 
           Danach kommen die Perfekt-Endungen, die du schon kennst: -ī, -istī, -it, -imus, -istis, -ērunt.
       - type: figure
         image: images/baukasten-perfektbildungen.svg
         alt: "Vier Zeilen, links Präsens, rechts Perfekt: dūc und ō neben dūx und ī (x unterstrichen); veni und ō neben vēn und ī (ē unterstrichen); curr und ō neben cucurr und ī (cu unterstrichen); dēfend und ō neben dēfend und ī."
-        caption: Links der blaue Präsensstamm, rechts der gestreifte Perfektstamm; das Unterstrichene zeigt das Perfekt.
+        caption: "Links der blaue Stamm des Präsens, rechts der gestreifte Perfektstamm; das Unterstrichene zeigt das Perfekt (in der letzten Zeile ändert sich nichts)."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: note
@@ -61,8 +62,8 @@ blocks:
           - type: text
             text: |
               Beim Perfekt ohne Stammveränderung kann eine Form zwei Dinge heißen: dēfendit heißt „er verteidigt“ oder
-              „er hat verteidigt“. Auch venit und vēnit sehen ohne Längenzeichen gleich aus. Dann entscheidet der
-              Zusammenhang.
+              „er hat verteidigt“. Auch venit (er kommt) und vēnit (er ist gekommen) sehen ohne Längenzeichen gleich aus.
+              Dann entscheidet der Zusammenhang.
 
   - type: section
     id: woerter
@@ -125,24 +126,33 @@ blocks:
           - { left: "stō – stetī", right: Reduplikationsperfekt }
         explanation: "Vergleiche den Präsensstamm mit dem Perfektstamm: Kommt ein s dazu, wird ein Vokal lang, wird der Anfang verdoppelt – oder bleibt alles gleich?"
 
-      - type: matching
-        id: perfekt-finden
-        text: Welches Perfekt gehört zu welchem Präsens? Ordne zu.
-        pairs:
-          - { left: rīdeō, right: rīsī }
-          - { left: stō, right: stetī }
-          - { left: mittō, right: mīsī }
-          - { left: respondeō, right: respondī }
-          - { left: scrībō, right: scrīpsī }
-          - { left: maneō, right: mānsī }
-        explanation: "rīdeō, mittō, scrībō und maneō haben ein s-Perfekt, stō ein Reduplikationsperfekt, respondeō ein Perfekt ohne Stammveränderung."
+      - type: multiple-choice
+        id: perfekt-erkennen
+        text: Welche Formen sind Perfekt? Wähle alle passenden.
+        options:
+          - text: lēgit
+            correct: true
+            info: "lēg- mit langem ē ist der Perfektstamm von legere (Dehnungsperfekt): er hat gelesen."
+          - text: manet
+            correct: false
+            info: "man- ist der Präsensstamm von manēre: er bleibt. Das Perfekt hieße mānsit."
+          - text: stetit
+            correct: true
+            info: "stet- ist der Perfektstamm von stāre (Reduplikation): er hat gestanden."
+          - text: mittit
+            correct: false
+            info: "mitt- ist der Präsensstamm von mittere: er schickt. Das Perfekt hieße mīsit."
+          - text: scrīpsit
+            correct: true
+            info: "scrīps- ist der Perfektstamm von scrībere (s-Perfekt): er hat geschrieben."
+        explanation: Alle fünf Formen enden auf -it. Nur der Stamm zeigt, ob es Präsens oder Perfekt ist.
 
       - type: true-false
-        id: defendit-zwei
-        text: dēfendit kann „er verteidigt“ und „er hat verteidigt“ heißen.
+        id: respondit-zwei
+        text: respondit kann Präsens oder Perfekt sein.
         answer: true
-        hint: Vergleiche den Präsensstamm dēfend- mit dem Perfektstamm.
-        explanation: "dēfendere bildet das Perfekt ohne Stammveränderung. Nur der Zusammenhang zeigt, welche Zeit gemeint ist."
+        hint: Vergleiche respondeō mit respondī. Ändert sich der Stamm?
+        explanation: "respondēre bildet das Perfekt ohne Stammveränderung: respondit heißt „er antwortet“ oder „er hat geantwortet“."
 
       - type: vue-component
         id: perfektstamm-zerlegen
@@ -180,23 +190,29 @@ blocks:
         id: perfekt-bilden-weitere
         task: Bilde die Perfektform. Der Perfektstamm steht dabei. Längenzeichen musst du nicht schreiben.
         languages: { source: de, target: la }
-        form: { accents: ok }
+        form: { accents: ok, punctuation: ok }
         items:
           - cue: "agere (Perfektstamm ēg-) · 3. Person Plural"
             target: ēgērunt
             mistakes:
               - answer: agunt
                 message: "Das ist Präsens. Nimm den Perfektstamm und die Perfekt-Endung der 3. Person Plural."
+              - answer: agērunt
+                message: "ag- ist der Präsensstamm. Das Perfekt baut auf dem Perfektstamm auf."
           - cue: "facere (Perfektstamm fēc-) · 1. Person Singular"
             target: fēcī
             mistakes:
               - answer: faciō
                 message: "Das ist Präsens. Das Perfekt baut auf dem Perfektstamm auf."
+              - answer: fēcit
+                message: "-it ist die 3. Person Singular. Gesucht ist die 1. Person Singular."
           - cue: "manēre (Perfektstamm māns-) · 2. Person Plural"
             target: mānsistis
             mistakes:
               - answer: mānsitis
                 message: "Die 2. Person Plural endet im Perfekt auf -istis."
+              - answer: manētis
+                message: "Das ist Präsens. Nimm den Perfektstamm."
           - cue: "stāre (Perfektstamm stet-) · 3. Person Singular"
             target: stetit
             mistakes:
@@ -208,9 +224,9 @@ blocks:
         task: Was steht im Heft des Großvaters? Übersetze ins Deutsche.
         languages: { source: de, target: la }
         direction: to-source
-        form: { punctuation: ok, case: ok }
+        form: { punctuation: ok, case: ok, accents: ok }
         items:
-          - source: (Der |)(Großvater|Grossvater|Opa) (kam|ist gekommen) und (lachte|hat gelacht).
+          - source: (Der Großvater|Opa) (kam|ist gekommen) und (lachte|hat gelacht).
             target: Avus vēnit et rīsit.
             mistakes:
               - answer: Der Großvater kommt und lacht.

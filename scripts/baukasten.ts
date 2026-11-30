@@ -145,7 +145,7 @@ function bild(b: Bild): string {
     y += 44;
   }
   // the bottom right corner stays free for the licence badge
-  const height = y + 40;
+  const height = y + 64;
   return svg(height, body, breite);
 }
 
@@ -496,7 +496,7 @@ const bilder: Bild[] = [
   },
   {
     datei: "baukasten-perfektbildungen.svg",
-    titel: "Präsensstamm und Perfektstamm",
+    titel: "Stamm des Präsens und Perfektstamm",
     zeilen: [
       {
         teile: [
@@ -516,7 +516,7 @@ const bilder: Bild[] = [
           ["perfektstamm", "v_ē_n"],
           ["endung", "ī"],
         ],
-        text: "Dehnung: ich komme – ich bin gekommen",
+        text: "Dehnungsperfekt: ich komme – ich bin gekommen",
       },
       {
         teile: [
@@ -526,7 +526,7 @@ const bilder: Bild[] = [
           ["perfektstamm", "_cu_curr"],
           ["endung", "ī"],
         ],
-        text: "Reduplikation: ich laufe – ich bin gelaufen",
+        text: "Reduplikationsperfekt: ich laufe – ich bin gelaufen",
       },
       {
         teile: [
@@ -536,7 +536,7 @@ const bilder: Bild[] = [
           ["perfektstamm", "dēfend"],
           ["endung", "ī"],
         ],
-        text: "ohne Veränderung: ich verteidige – ich habe verteidigt",
+        text: "ohne Stammveränderung: ich verteidige – ich habe verteidigt",
       },
     ],
   },
