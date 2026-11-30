@@ -12,10 +12,11 @@ blocks:
           Lucius blättert im Heft des Großvaters und stutzt:
 
           **Lucius:** „Hier steht dūxī – ich habe geführt. Aber wo ist das v oder u vom Perfekt?“
+
           **Großvater:** „Nicht jedes Perfekt hat eins. Vergleich mal mit dūcō.“
 
-          Auf den Seiten davor hast du das Perfekt mit v oder u gebildet. Nach dieser Seite erkennst du auch die vier
-          anderen Arten, einen Perfektstamm zu bilden.
+          Auf den Seiten davor hast du das Perfekt mit v oder u gebildet. Nach dieser Seite erkennst du vier weitere Arten,
+          einen Perfektstamm zu bilden.
       - type: single-choice
         id: duco-duxi
         text: "dūcō heißt „ich führe“, dūxī „ich habe geführt“. Was hat sich im Stamm verändert?"
@@ -41,8 +42,10 @@ blocks:
           unterstrichen; eine eigene Steinart braucht es nicht:
 
           - **s-Perfekt:** Ein s kommt an den Stamm, oft versteckt: dūc-s- wird dūx-.
-          - **Dehnungsperfekt:** Der Vokal im Stamm wird lang, manchmal ändert er sich: veni- wird vēn-.
-          - **Reduplikationsperfekt:** Der Anfang des Stamms wird verdoppelt: curr- wird cucurr-.
+          - **Dehnungsperfekt:** Der Vokal im Stamm wird lang: veniō → vēnī. Manchmal ändert er sich dabei: agō →
+            ēgī.
+          - **Reduplikationsperfekt:** Der erste Konsonant wird mit einem Vokal (oft e) vorne verdoppelt: curr- wird
+            cucurr-.
           - **Perfekt ohne Stammveränderung:** Der Stamm bleibt gleich: dēfend- (verteidigen).
 
           Danach kommen die Perfekt-Endungen, die du schon kennst: -ī, -istī, -it, -imus, -istis, -ērunt.
@@ -126,12 +129,13 @@ blocks:
         id: perfekt-finden
         text: Welches Perfekt gehört zu welchem Präsens? Ordne zu.
         pairs:
-          - { left: maneō, right: mānsī }
-          - { left: faciō, right: fēcī }
-          - { left: dō, right: dedī }
-          - { left: videō, right: vīdī }
+          - { left: rīdeō, right: rīsī }
+          - { left: stō, right: stetī }
           - { left: mittō, right: mīsī }
-        explanation: "maneō und mittō haben ein s-Perfekt, faciō und videō ein Dehnungsperfekt, dō ein Reduplikationsperfekt."
+          - { left: respondeō, right: respondī }
+          - { left: scrībō, right: scrīpsī }
+          - { left: maneō, right: mānsī }
+        explanation: "rīdeō, mittō, scrībō und maneō haben ein s-Perfekt, stō ein Reduplikationsperfekt, respondeō ein Perfekt ohne Stammveränderung."
 
       - type: true-false
         id: defendit-zwei
@@ -206,15 +210,16 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: (Der |)(Großvater|Grossvater|Opa) (kam und lachte|ist gekommen und hat gelacht).
+          - source: (Der |)(Großvater|Grossvater|Opa) (kam|ist gekommen) und (lachte|hat gelacht).
             target: Avus vēnit et rīsit.
             mistakes:
               - answer: Der Großvater kommt und lacht.
                 message: "vēn- und rīs- sind Perfektstämme: Vergangenheit."
             examples:
               { accepted: [Der Großvater ist gekommen und hat gelacht], rejected: [Der Großvater kommt und lacht.] }
-          - source: Tullia und Lucius (antworteten sofort|haben sofort geantwortet).
+          - source: Tullia und Lucius antworteten (sofort|gleich).
             target: Tullia et Lūcius statim respondērunt.
+            accepted: [Tullia und Lucius haben sofort geantwortet., Tullia und Lucius haben gleich geantwortet.]
             mistakes:
               - answer: Tullia und Lucius antworten sofort.
                 message: "-ērunt ist eine Perfekt-Endung: Vergangenheit."
