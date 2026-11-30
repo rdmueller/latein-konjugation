@@ -21,6 +21,8 @@ export interface Teil {
   /** @verbatim */
   art: string;
   text: string;
+  /** "bauen" only: a neutral name for the slot; its stones then show no kind (colour, shape). */
+  platz?: string;
 }
 
 export interface Aufgabe {
@@ -131,7 +133,7 @@ export function describe(task: Task, props: Props, _lang: string): { task: strin
     };
   }
   const slots = task.teile
-    .map((t, i) => `${kind(props, t.art)}: ${(task.wahl?.[i] ?? [t.text]).join(", ")}`)
+    .map((t, i) => `${t.platz ?? kind(props, t.art)}: ${(task.wahl?.[i] ?? [t.text]).join(", ")}`)
     .join("; ");
   return { task: `${task.auftrag} Wähle je einen Stein. ${slots}.`, solution: right };
 }

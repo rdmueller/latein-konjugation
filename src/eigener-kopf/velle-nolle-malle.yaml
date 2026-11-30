@@ -13,7 +13,7 @@ blocks:
 
           **Lucius:** „Ad forum īre volō!“ – „Ich will zum Forum gehen!“
 
-          **Tullia:** „Ego nōlō. Domī manēre mālō.“ – „Ich will nicht. Ich bleibe lieber zu Hause.“
+          **Tullia:** „Ego nōlō. Domī manēre mālō.“
 
           Du kennst den Infinitiv und die Verben mit Infinitiv-Ergänzung wie posse. Nach dieser Seite erkennst und
           übersetzt du die Formen von velle (wollen), nōlle (nicht wollen) und mālle (lieber wollen).
@@ -26,7 +26,7 @@ blocks:
             info: "nōlō ist aus nē (nicht) und volō zusammengewachsen."
           - text: ich will lieber
             correct: false
-            info: „Ich will lieber“ heißt mālō – so sagt es Tullia im zweiten Satz.
+            info: „Ich will lieber“ heißt mālō – das sagt Tullia im zweiten Satz.
           - text: ich kann nicht
             correct: false
             info: „Ich kann nicht“ hieße nōn possum.
@@ -38,8 +38,9 @@ blocks:
     blocks:
       - type: text
         text: |
-          Der Stamm von **velle** wechselt den Vokal: **vol-**, **vul-** oder **vel-**. Die Endungen sind die bekannten,
-          nur **vīs** (du willst) ist eine eigene Form. Das Imperfekt geht regelmäßig: **vol-ēba-m** (ich wollte). Die
+          Der Stamm von **velle** wechselt den Vokal: **vol-** vor Vokalen und vor l (volō, volumus, volunt, volēbam),
+          **vul-** vor t (vult, vultis, ohne Bindevokal) und **vel-** in der Grundform velle. **vīs** (du willst) ist eine
+          eigene Form. Das Imperfekt geht regelmäßig: **vol-ēba-m** (ich wollte). Die
           Grundform vel-le hat -le statt -re – auch das ist ein Lautgesetz, das du nur wiedererkennen musst.
 
           **nōlle** (nicht wollen) ist aus nē + velle entstanden, **mālle** (lieber wollen) aus magis (mehr) + velle.
@@ -152,17 +153,17 @@ blocks:
 
       - type: language-task
         id: velle-tabelle
-        task: Ergänze das Präsens von velle. Längenzeichen musst du nicht schreiben.
+        task: Ergänze das Imperfekt von nōlle. Längenzeichen musst du nicht schreiben.
         languages: { source: de, target: la }
         mode: table
         form: { accents: ok }
         table:
-          caption: velle im Präsens
+          caption: nōlle im Imperfekt
           header: [Singular, Plural]
           rows:
-            - [volō, "[volumus]"]
-            - ["[vīs]", "[vultis]"]
-            - ["[vult]", volunt]
+            - [nōlēbam, "[nōlēbāmus]"]
+            - ["[nōlēbās]", nōlēbātis]
+            - ["[nōlēbat]", "[nōlēbant]"]
 
       - type: vue-component
         id: velle-bauen
@@ -213,9 +214,13 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Tullia will lieber zu Hause bleiben.
+          - source: Tullia will lieber (zu Hause|daheim) bleiben.
             target: Tullia domī manēre māvult.
-            accepted: [Tullia bleibt lieber zu Hause., Tullia möchte lieber zu Hause bleiben.]
+            accepted:
+              - Tullia bleibt lieber zu Hause.
+              - Tullia möchte lieber zu Hause bleiben.
+              - Tullia möchte lieber daheim bleiben.
+              - Tullia bleibt lieber daheim.
             mistakes:
               - answer: Tullia will nicht zu Hause bleiben.
                 message: "māvult gehört zu mālle: lieber wollen."

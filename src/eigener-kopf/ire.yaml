@@ -9,13 +9,13 @@ blocks:
     blocks:
       - type: text
         text: |
-          Das Wasser ist getragen. Jetzt soll es losgehen.
+          Alles ist gepackt. Jetzt soll es losgehen.
 
           **Lucius:** „Ad forum eō.“ – „Ich gehe zum Forum.“
 
           **Großvater:** „Et ego!“ – „Ich auch!“
 
-          Du kennst die Personalendungen und das v-Perfekt. Nach dieser Seite kannst du die Formen von īre und seinen
+          Du kennst die Personalendungen, Imperfekt und Perfekt. Nach dieser Seite kannst du die Formen von īre und seinen
           Zusammensetzungen bilden und erkennen – eines der kürzesten Verben überhaupt.
       - type: single-choice
         id: eo-teile
@@ -130,17 +130,17 @@ blocks:
 
       - type: language-task
         id: ire-tabelle
-        task: Ergänze das Präsens von īre. Längenzeichen musst du nicht schreiben.
+        task: Ergänze das Imperfekt von īre. Längenzeichen musst du nicht schreiben.
         languages: { source: de, target: la }
         mode: table
         form: { accents: ok }
         table:
-          caption: īre im Präsens
+          caption: īre im Imperfekt
           header: [Singular, Plural]
           rows:
-            - ["[eō]", īmus]
-            - [īs, "[ītis]"]
-            - ["[it]", "[eunt]"]
+            - [ībam, "[ībāmus]"]
+            - ["[ībās]", ībātis]
+            - ["[ībat]", "[ībant]"]
 
       - type: vue-component
         id: ire-zerlegen
@@ -180,22 +180,22 @@ blocks:
           - cue: "redīre · 3. Person Plural · Präsens"
             target: redeunt
             mistakes:
-              - answer: redīunt
+              - answer: rediunt
                 message: "Vor einem Vokal heißt der Stamm von īre e-."
           - cue: "exīre · 3. Person Singular · Imperfekt"
             target: exībat
             mistakes:
-              - answer: exiēbat
+              - answer: exiebat
                 message: "īre bildet das Imperfekt mit -ba-, nicht mit -ēba-."
           - cue: "abīre · Befehl an mehrere"
             target: abīte
             mistakes:
-              - answer: abītis
+              - answer: abitis
                 message: "-tis ist die Aussage „ihr geht weg“. Der Befehl endet auf -te."
           - cue: "adīre · 1. Person Singular · Präsens"
             target: adeō
             mistakes:
-              - answer: adīō
+              - answer: adio
                 message: "Vor einem Vokal heißt der Stamm von īre e-."
 
       - type: language-task
@@ -205,7 +205,7 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Lucius und der Großvater gehen zum Forum.
+          - source: Lucius und (der Großvater|Opa|der Opa) gehen zum Forum.
             target: Lūcius et avus ad forum eunt.
             mistakes:
               - answer: Lucius und der Großvater gingen zum Forum.

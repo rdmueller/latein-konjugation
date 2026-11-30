@@ -155,17 +155,17 @@ blocks:
           - cue: "taceō (ich schweige)"
             target: tacēre
             mistakes:
-              - answer: tacāre
+              - answer: tacare
                 message: "taceō hat ein e vor dem -ō: e-Konjugation, Grundform auf -ēre."
           - cue: "fugiō (ich fliehe)"
             target: fugere
             mistakes:
-              - answer: fugīre
+              - answer: fugire
                 message: "fugere gehört zur gemischten Konjugation: Die Grundform geht wie bei der konsonantischen, mit kurzem e."
           - cue: "currō (ich laufe)"
             target: currere
             mistakes:
-              - answer: currāre
+              - answer: currare
                 message: "currō ist konsonantisch: Stamm curr-, Bindevokal e, -re."
 
       - type: language-task

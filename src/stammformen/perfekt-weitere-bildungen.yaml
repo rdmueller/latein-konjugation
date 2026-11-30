@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Lucius blättert im Heft des Großvaters und stutzt:
+          Lucius blättert in seinem Heft, in das er die Geschichten des Großvaters schreibt, und stutzt:
 
           **Lucius:** „Hier steht dūxī – ich habe geführt. Aber wo ist das v oder u vom Perfekt?“
 
@@ -135,13 +135,13 @@ blocks:
             info: "lēg- mit langem ē ist der Perfektstamm von legere (Dehnungsperfekt): er hat gelesen."
           - text: manet
             correct: false
-            info: "man- ist der Präsensstamm von manēre: er bleibt. Das Perfekt hieße mānsit."
+            info: "man- ist der Stamm des Präsens von manēre: er bleibt. Das Perfekt hieße mānsit."
           - text: stetit
             correct: true
             info: "stet- ist der Perfektstamm von stāre (Reduplikation): er hat gestanden."
           - text: mittit
             correct: false
-            info: "mitt- ist der Präsensstamm von mittere: er schickt. Das Perfekt hieße mīsit."
+            info: "mitt- ist der Stamm des Präsens von mittere: er schickt. Das Perfekt hieße mīsit."
           - text: scrīpsit
             correct: true
             info: "scrīps- ist der Perfektstamm von scrībere (s-Perfekt): er hat geschrieben."
@@ -197,21 +197,21 @@ blocks:
             mistakes:
               - answer: agunt
                 message: "Das ist Präsens. Nimm den Perfektstamm und die Perfekt-Endung der 3. Person Plural."
-              - answer: agērunt
+              - answer: agerunt
                 message: "ag- ist der Präsensstamm. Das Perfekt baut auf dem Perfektstamm auf."
           - cue: "facere (Perfektstamm fēc-) · 1. Person Singular"
             target: fēcī
             mistakes:
-              - answer: faciō
+              - answer: facio
                 message: "Das ist Präsens. Das Perfekt baut auf dem Perfektstamm auf."
-              - answer: fēcit
+              - answer: fecit
                 message: "-it ist die 3. Person Singular. Gesucht ist die 1. Person Singular."
           - cue: "manēre (Perfektstamm māns-) · 2. Person Plural"
             target: mānsistis
             mistakes:
-              - answer: mānsitis
+              - answer: mansitis
                 message: "Die 2. Person Plural endet im Perfekt auf -istis."
-              - answer: manētis
+              - answer: manetis
                 message: "Das ist Präsens. Nimm den Perfektstamm."
           - cue: "stāre (Perfektstamm stet-) · 3. Person Singular"
             target: stetit
@@ -221,12 +221,12 @@ blocks:
 
       - type: language-task
         id: weitere-uebersetzen
-        task: Was steht im Heft des Großvaters? Übersetze ins Deutsche.
+        task: Was steht in Lucius' Heft? Übersetze ins Deutsche.
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: (Der Großvater|Opa) (kam|ist gekommen) und (lachte|hat gelacht).
+          - source: (Der Großvater|Großvater|Der Opa|Opa) (kam|ist gekommen) und (lachte|hat gelacht).
             target: Avus vēnit et rīsit.
             mistakes:
               - answer: Der Großvater kommt und lacht.

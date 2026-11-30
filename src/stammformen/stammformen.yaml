@@ -9,18 +9,18 @@ blocks:
     blocks:
       - type: text
         text: |
-          Tullia liest im Heft des Großvaters „mīsērunt“ und sucht das Wort in der Wörterliste.
+          Tullia liest in Lucius' Heft „mīsērunt“ und sucht das Wort im Wörterbuch.
 
           **Tullia:** „Unter mīs… steht nichts!“
 
-          **Großvater:** „Natürlich nicht. Gesucht wird unter der 1. Person Singular Präsens. Dafür lernt man die
+          **Großvater:** „Im Wörterbuch steht ein Verb unter der 1. Person Singular Präsens, dahinter die anderen
           Stammformen.“
 
           Auf der Seite davor hast du gesehen, wie verschieden Perfektstämme aussehen. Nach dieser Seite kannst du die
           Stammformen eines Verbs nennen und von einer Form zur Grundform zurückfinden.
       - type: single-choice
         id: unter-welchem-wort
-        text: "mīsērunt heißt „sie haben geschickt“. Unter welchem Wort steht es in der Wörterliste?"
+        text: "mīsērunt heißt „sie haben geschickt“. Unter welchem Wort steht es im Wörterbuch?"
         options:
           - text: mīsō
             correct: false
@@ -30,8 +30,8 @@ blocks:
             info: "mittō (ich schicke) ist die 1. Person Singular Präsens; dahinter stehen mittere, mīsī, missum."
           - text: mīsērunt
             correct: false
-            info: Eine Wörterliste nennt nicht jede Personalform wie mīsērunt, sondern die Stammformen.
-        explanation: In Wörterlisten steht ein Verb unter der 1. Person Singular Präsens, gefolgt von den anderen Stammformen.
+            info: Ein Wörterbuch nennt nicht jede Personalform wie mīsērunt, sondern die Stammformen.
+        explanation: Im Wörterbuch steht ein Verb unter der 1. Person Singular Präsens, gefolgt von den anderen Stammformen.
 
   - type: section
     id: baukasten
@@ -42,7 +42,7 @@ blocks:
           Die **Stammformen** sind die Formen, die du von einem Verb auswendig lernst. Aus ihnen baust du alle anderen:
 
           1. **1. Person Singular Präsens** (dūcō): Sie zeigt den Präsensstamm.
-          2. **Infinitiv** (dūcere): Er zeigt die Konjugationsgruppe.
+          2. **Infinitiv** (dūcere): Er zeigt, zu welcher Konjugation das Verb gehört.
           3. **1. Person Singular Perfekt** (dūxī): Sie zeigt den Perfektstamm.
           4. Die vierte Form (ductum) brauchst du später.
 
@@ -75,7 +75,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: Ab jetzt stehen die Verben wie in Wörterlisten mit ihren Stammformen, meist vier.
+        text: Bisher stand in den Wörterlisten dieser App die Grundform (Infinitiv) vorn. Ab jetzt steht, wie im Wörterbuch, die 1. Person Singular vorn, dahinter die anderen Stammformen (meist vier).
       - type: vocabulary
         caption: Verben mit Stammformen
         languages: { source: de, target: la }
@@ -154,24 +154,24 @@ blocks:
           aufgaben:
             - modus: bauen
               auftrag: "Baue die Perfektform „sie haben gelesen“ (legō, legere, lēgī, lēctum)."
-              teile: [{ art: perfektstamm, text: lēg }, { art: endung, text: ērunt }]
+              teile: [{ art: perfektstamm, platz: Stamm, text: lēg }, { art: endung, text: ērunt }]
               wahl: [[leg, lēg], [ērunt, istis]]
               regeln: &regeln-sf
                 - "Das Perfekt baut auf dem Perfektstamm auf: Er steht in der 3. Stammform vor dem ‑ī."
                 - "Die Perfekt-Endungen: ‑ī, ‑istī, ‑it, ‑imus, ‑istis, ‑ērunt."
             - modus: bauen
               auftrag: "Baue die Perfektform „wir haben gesehen“ (videō, vidēre, vīdī, vīsum)."
-              teile: [{ art: perfektstamm, text: vīd }, { art: endung, text: imus }]
+              teile: [{ art: perfektstamm, platz: Stamm, text: vīd }, { art: endung, text: imus }]
               wahl: [[vīd, vid], [istis, imus]]
               regeln: *regeln-sf
             - modus: bauen
               auftrag: "Baue die Perfektform „du hast geschickt“ (mittō, mittere, mīsī, missum)."
-              teile: [{ art: perfektstamm, text: mīs }, { art: endung, text: istī }]
+              teile: [{ art: perfektstamm, platz: Stamm, text: mīs }, { art: endung, text: istī }]
               wahl: [[mitt, mīs], [istī, it]]
               regeln: *regeln-sf
             - modus: bauen
               auftrag: "Baue die Perfektform „er hat genommen“ (capiō, capere, cēpī, captum)."
-              teile: [{ art: perfektstamm, text: cēp }, { art: endung, text: it }]
+              teile: [{ art: perfektstamm, platz: Stamm, text: cēp }, { art: endung, text: it }]
               wahl: [[cēp, cap], [imus, it]]
               regeln: *regeln-sf
         examples:
@@ -187,22 +187,22 @@ blocks:
           - cue: "agō, agere, …"
             target: ēgī
             mistakes:
-              - answer: agī
+              - answer: agi
                 message: "agere hat ein Dehnungsperfekt mit anderem Vokal: Schau in die Stammformen."
           - cue: "maneō, manēre, …"
             target: mānsī
             mistakes:
-              - answer: manuī
+              - answer: manui
                 message: "manēre gehört zur e-Konjugation, hat aber kein u-Perfekt, sondern ein s-Perfekt."
           - cue: "dō, dare, …"
             target: dedī
             mistakes:
-              - answer: dāvī
+              - answer: davi
                 message: "dare hat kein v-Perfekt, sondern ein Reduplikationsperfekt."
           - cue: "scrībō, scrībere, …"
             target: scrīpsī
             mistakes:
-              - answer: scrībsī
+              - answer: scribsi
                 message: "Vor s wird das b zu p."
 
       - type: language-task
@@ -219,12 +219,12 @@ blocks:
           - cue: ēgimus
             target: agere
             mistakes:
-              - answer: ēgere
+              - answer: egere
                 message: "ēg- ist der Perfektstamm. Die Grundform steht in den Stammformen: agō, …"
           - cue: cēpistis
             target: capere
             mistakes:
-              - answer: cēpere
+              - answer: cepere
                 message: "cēp- ist der Perfektstamm. Die Grundform steht in den Stammformen: capiō, …"
 
       - type: text

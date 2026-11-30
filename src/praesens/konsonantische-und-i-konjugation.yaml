@@ -202,7 +202,7 @@ blocks:
           - cue: "fugere · 1. Person Singular"
             target: fugiō
             mistakes:
-              - answer: fugō
+              - answer: fugo
                 message: "fugere gehört zur gemischten Konjugation: Die 1. Person Singular geht wie audiō."
           - cue: "quaerere · 1. Person Plural"
             target: quaerimus

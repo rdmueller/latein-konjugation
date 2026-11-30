@@ -13,9 +13,9 @@ blocks:
 
           **Tullia:** „Moment – eben hast du noch spectābat gesagt, jetzt sagst du currit. Ist das jetzt?“
 
-          **Großvater:** „Nein, das war vor sechzig Jahren. Aber es war so spannend, als wäre es jetzt.“
+          **Großvater:** „Hör einfach weiter zu.“
 
-          Auf den Seiten davor hast du Imperfekt und Perfekt in einer Erzählung gedeutet. Nach dieser Seite erkennst du
+          Im zweiten Kapitel hast du Imperfekt und Perfekt in einer Erzählung gedeutet, eben das Plusquamperfekt. Nach dieser Seite erkennst du
           das Präsens mitten in einer Erzählung über früher und entscheidest, wie du es übersetzt.
       - type: single-choice
         id: wann-laeuft
@@ -112,6 +112,8 @@ blocks:
           - target: fugiō
             source: fliehen
             forms: [fugere, fūgī]
+          - target: cotīdiē
+            source: jeden Tag
           - target: posteā
             source: später
           - target: saepe
@@ -223,7 +225,7 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Die Piraten (flohen|fliehen).
+          - source: Die (Piraten|Seeräuber) (flohen|fliehen).
             target: Pīrātae fugiunt.
             mistakes:
               - answer: Der Pirat floh.

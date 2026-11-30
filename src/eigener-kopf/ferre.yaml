@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Tullia und Lucius sollen dem Großvater Wasser und Essen zum Forum bringen. Vor dem Aufbruch fragt Tullia:
+          Tullia und Lucius helfen dem Großvater: Wasser und Essen sollen mit zum Forum. Beim Packen fragt Tullia:
 
           **Tullia:** „Quid fers?“ – „Was trägst du?“
 
@@ -141,17 +141,17 @@ blocks:
 
       - type: language-task
         id: ferre-tabelle
-        task: Ergänze das Präsens von ferre. Längenzeichen musst du nicht schreiben.
+        task: Ergänze das Imperfekt von ferre. Es geht wie bei regere. Längenzeichen musst du nicht schreiben.
         languages: { source: de, target: la }
         mode: table
         form: { accents: ok }
         table:
-          caption: ferre im Präsens
+          caption: ferre im Imperfekt
           header: [Singular, Plural]
           rows:
-            - [ferō, "[ferimus]"]
-            - ["[fers]", fertis]
-            - ["[fert]", "[ferunt]"]
+            - [ferēbam, "[ferēbāmus]"]
+            - ["[ferēbās]", ferēbātis]
+            - ["[ferēbat]", "[ferēbant]"]
 
       - type: vue-component
         id: ferre-bauen
@@ -164,24 +164,24 @@ blocks:
           aufgaben:
             - modus: bauen
               auftrag: "Baue die Form: du trägst."
-              teile: [{ art: stamm, text: fer }, { art: endung, text: s }]
+              teile: [{ art: stamm, platz: Stamm, text: fer }, { art: endung, text: s }]
               wahl: [[tul, fer], [s, istī]]
               regeln: &regeln-ferre
                 - "Im Präsens steht der Stamm fer‑, im Perfekt tul‑."
                 - "Präsens: ‑s, ‑t, ‑tis direkt an fer‑; Perfekt: ‑ī, ‑istī, ‑it, ‑imus, ‑istis, ‑ērunt."
             - modus: bauen
               auftrag: "Baue die Form: er hat getragen."
-              teile: [{ art: perfektstamm, text: tul }, { art: endung, text: it }]
+              teile: [{ art: perfektstamm, platz: Stamm, text: tul }, { art: endung, text: it }]
               wahl: [[fer, tul], [t, it]]
               regeln: *regeln-ferre
             - modus: bauen
               auftrag: "Baue die Form: ihr tragt."
-              teile: [{ art: stamm, text: fer }, { art: endung, text: tis }]
+              teile: [{ art: stamm, platz: Stamm, text: fer }, { art: endung, text: tis }]
               wahl: [[fer, tul], [istis, tis]]
               regeln: *regeln-ferre
             - modus: bauen
               auftrag: "Baue die Form: wir haben getragen."
-              teile: [{ art: perfektstamm, text: tul }, { art: endung, text: imus }]
+              teile: [{ art: perfektstamm, platz: Stamm, text: tul }, { art: endung, text: imus }]
               wahl: [[tul, fer], [imus, mus]]
               regeln: *regeln-ferre
         examples:
@@ -197,7 +197,7 @@ blocks:
           - cue: "auferre · 3. Person Plural · Perfekt (Stammformen: auferō, auferre, abstulī)"
             target: abstulērunt
             mistakes:
-              - answer: auferērunt
+              - answer: aufererunt
                 message: "Das Perfekt baut auf dem Perfektstamm auf: Schau in die 3. Stammform."
           - cue: "afferre · 3. Person Singular · Präsens"
             target: affert
@@ -207,12 +207,12 @@ blocks:
           - cue: "īnferre · 2. Person Plural · Präsens"
             target: īnfertis
             mistakes:
-              - answer: īnferitis
+              - answer: inferitis
                 message: "Bei ferre fehlt vor -tis der Bindevokal."
 
       - type: language-task
         id: ferre-uebersetzen
-        task: Was passiert vor dem Aufbruch? Übersetze ins Deutsche.
+        task: Was passiert beim Packen? Übersetze ins Deutsche.
         languages: { source: de, target: la }
         direction: to-source
         form: { punctuation: ok, case: ok }

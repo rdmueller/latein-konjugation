@@ -175,12 +175,12 @@ blocks:
           - cue: "venīre · an eine Person"
             target: venī
             mistakes:
-              - answer: venīte
+              - answer: venite
                 message: "-te richtet sich an mehrere. An eine Person reicht der Stamm."
           - cue: "tacēre · an mehrere"
             target: tacēte
             mistakes:
-              - answer: tacētis
+              - answer: tacetis
                 message: "-tis ist die Aussage „ihr schweigt“. Der Befehl endet auf -te."
           - cue: "currere · an eine Person"
             target: curre

@@ -21,6 +21,8 @@ type Teil = {
   /** @verbatim */
   art: string;
   text: string;
+  /** "bauen" only: a neutral name for the slot; its stones then show no kind (colour, shape). */
+  platz?: string;
 };
 type Aufgabe = {
   /** @verbatim */
@@ -101,14 +103,17 @@ function toggle(index: number): void {
 
     <template v-if="task.modus === 'bauen'">
       <fieldset v-for="(teil, slot) in task.teile" :key="slot" class="baukasten-platz">
-        <legend>{{ slot + 1 }}. {{ art(teil.art).name }}</legend>
+        <legend>{{ slot + 1 }}. {{ teil.platz ?? art(teil.art).name }}</legend>
         <div class="baukasten-reihe">
           <label
             v-for="stone in task.wahl?.[slot] ?? [teil.text]"
             :key="stone"
             class="baukasten-stein"
-            :class="[`baukasten-form-${art(teil.art).form}`, { 'baukasten-gewaehlt': chosen[slot] === stone }]"
-            :style="look(teil.art)"
+            :class="[
+              teil.platz ? 'baukasten-neutral' : `baukasten-form-${art(teil.art).form}`,
+              { 'baukasten-gewaehlt': chosen[slot] === stone },
+            ]"
+            :style="teil.platz ? {} : look(teil.art)"
           >
             <input
               type="radio"
@@ -126,8 +131,8 @@ function toggle(index: number): void {
           v-for="(teil, slot) in task.teile"
           :key="slot"
           class="baukasten-stein baukasten-klein"
-          :class="`baukasten-form-${art(teil.art).form}`"
-          :style="chosen[slot] === undefined ? {} : look(teil.art)"
+          :class="teil.platz ? '' : `baukasten-form-${art(teil.art).form}`"
+          :style="chosen[slot] === undefined || teil.platz ? {} : look(teil.art)"
           lang="la"
           >{{ chosen[slot] ?? "…" }}</span
         >
@@ -242,6 +247,12 @@ function toggle(index: number): void {
 
 .baukasten-form-streifen {
   background-image: repeating-linear-gradient(45deg, rgb(255 255 255 / 18%) 0 4px, transparent 4px 10px);
+}
+
+.baukasten-neutral {
+  background: var(--page-surface);
+  color: var(--page-text);
+  border-color: var(--page-border);
 }
 
 .baukasten-ergebnis {

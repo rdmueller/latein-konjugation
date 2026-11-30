@@ -14,8 +14,6 @@ blocks:
           **Großvater:** „Tempestās appāruit. Nautae iam labōrāverant.“ – „Der Sturm kam auf. Die Seeleute hatten schon
           gearbeitet.“
 
-          **Lucius:** „Also waren sie schon müde, als der Sturm kam?“
-
           Imperfekt und Perfekt kennst du schon. Nach dieser Seite kannst du eine dritte Zeit der Vergangenheit bilden
           und erkennen: das Plusquamperfekt.
       - type: single-choice
@@ -190,12 +188,12 @@ blocks:
           - cue: "nāvigāre · 3. Person Plural"
             target: nāvigāverant
             mistakes:
-              - answer: nāvigābant
+              - answer: navigabant
                 message: "Das ist Imperfekt. Das Plusquamperfekt baut auf dem Perfektstamm auf."
           - cue: "dēfendere · 1. Person Singular"
             target: dēfenderam
             mistakes:
-              - answer: dēfendēbam
+              - answer: defendebam
                 message: "Das ist Imperfekt. Nimm den Perfektstamm und -era-."
           - cue: "esse · 3. Person Singular"
             target: fuerat
@@ -205,7 +203,7 @@ blocks:
           - cue: "legere · 2. Person Plural"
             target: lēgerātis
             mistakes:
-              - answer: lēgistis
+              - answer: legistis
                 message: "Das ist Perfekt. Im Plusquamperfekt steht -erā- vor der Endung."
 
       - type: ordering
@@ -224,13 +222,13 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Lucius hatte schon geschlafen.
+          - source: Lucius hatte (schon|bereits) geschlafen.
             target: Lūcius iam dormīverat.
             mistakes:
               - answer: Lucius schlief schon.
                 message: "dormīv-era-t ist Plusquamperfekt: Es war schon vorher geschehen."
             examples: { accepted: [lucius hatte schon geschlafen], rejected: [Lucius hat schon geschlafen.] }
-          - source: (Die |)(Seeleute|Matrosen) hatten schon gearbeitet.
+          - source: (Die |)(Seeleute|Seemänner|Matrosen) hatten (schon|bereits) gearbeitet.
             target: Nautae iam labōrāverant.
             mistakes:
               - answer: Die Seeleute arbeiteten schon.

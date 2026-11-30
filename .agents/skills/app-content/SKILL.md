@@ -257,6 +257,8 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 | possum | posse | können | – | potuī |
 | ferō | ferre | tragen | – | (only Imperativ fer named) |
 
+- `platz` on a stone of a "bauen" task: neutral slot name, its stones show no kind (used where the kind would give the answer: Stamm vs. Perfektstamm).
+- Mistakes of tasks with `accents: ok` are written without macrons (the runtime matches them literally; learners type without).
 - Zerlegen: each letter but the last is a button; pressed, a cut stands after it (bar on its right). Props `hinweis`
   (how to cut) and `trennen` ({b} letter, {n} position).
 - Increment 2, checked in Wiktionary (`la-verb`) or by the creator: scrībō scrīpsī scrīptum, mittō mīsī missum, maneō

@@ -738,7 +738,7 @@ function zeitleistePraesens(): string {
     `<text x="540" y="${y + 44}" font-family="${SANS}" font-size="${TEXT}" text-anchor="middle" fill="#1a1a1a">Zukunft</text>` +
     `<circle cx="380" cy="${y}" r="14" fill="#1a1a1a"/>` +
     `<text x="380" y="${y - 30}" font-family="${SANS}" font-size="${TEXT}" text-anchor="middle" fill="#1a1a1a">Präsens</text>`;
-  return svg(250, body, 640);
+  return svg(310, body, 640);
 }
 
 /** The Zeitleiste of chapter 2: a band for the Imperfekt (background), points for the Perfekt (events). */
@@ -761,7 +761,7 @@ function zeitleisteVergangenheit(mitPerfekt: boolean): string {
     `<circle cx="470" cy="${y}" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>` +
     t(470, y - 28, "Präsens", "middle") +
     t(470, y + 44, "jetzt", "middle");
-  return svg(330, body, 640);
+  return svg(390, body, 640);
 }
 
 /** The Zeitleiste of chapter 3: Plusquamperfekt before the Perfekt, or the historic present inside the past. */
@@ -773,8 +773,8 @@ function zeitleisteKapitel3(variante: "vorvergangenheit" | "historisch"): string
     `<line x1="24" y1="${y}" x2="596" y2="${y}" stroke="#1a1a1a" stroke-width="4"/>` +
     `<polygon points="616,${y} 594,${y - 12} 594,${y + 12}" fill="#1a1a1a"/>` +
     t(24, y + 44, "Vergangenheit") +
-    `<circle cx="520" cy="${y}" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>` +
-    t(520, y + 44, "jetzt", "middle");
+    `<circle cx="470" cy="${y}" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>` +
+    t(470, y + 44, "jetzt", "middle");
   if (variante === "vorvergangenheit") {
     const body =
       t(16, 42, "Vorvergangenheit", "start", "700") +
@@ -784,19 +784,19 @@ function zeitleisteKapitel3(variante: "vorvergangenheit" | "historisch"): string
       `<rect x="72" y="123" width="24" height="24" fill="${art("tempus").farbe}" stroke="#1a1a1a" stroke-width="1.5"/>` +
       t(24, 190, "Plusquamperfekt: noch früher (Quadrat)") +
       arrow;
-    return svg(330, body, 640);
+    return svg(390, body, 640);
   }
   const body =
     t(16, 42, "Historisches Präsens", "start", "700") +
     `<rect x="60" y="118" width="380" height="34" rx="10" fill="#c9d6ea" stroke="#1a1a1a" stroke-width="1.5"/>` +
     t(60, 100, "Erzählung in der Vergangenheit") +
-    [120, 200].map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`).join("") +
+    [110, 170].map((x) => `<circle cx="${x}" cy="135" r="13" fill="#1a1a1a"/>`).join("") +
     [290, 360]
       .map((x) => `<circle cx="${x}" cy="135" r="13" fill="#ffffff" stroke="#1a1a1a" stroke-width="4"/>`)
       .join("") +
     t(24, 190, "Präsens mitten in der Vergangenheit (Ringe)") +
     arrow;
-  return svg(330, body, 640);
+  return svg(390, body, 640);
 }
 
 writeFileSync(new URL("src/images/zeitleiste-vorvergangenheit.svg", root), zeitleisteKapitel3("vorvergangenheit"));
