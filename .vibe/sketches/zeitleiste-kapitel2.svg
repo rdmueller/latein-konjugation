@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif">
+<line x1="20" y1="200" x2="610" y2="200" stroke="#333" stroke-width="4"/><polygon points="620,200 600,190 600,210" fill="#333"/>
+<text x="40" y="250" font-size="24">Vergangenheit</text><text x="400" y="250" font-size="24">jetzt</text>
+<circle cx="420" cy="200" r="12" fill="#2f6fb5"/><text x="380" y="180" font-size="24">Präsens</text>
+<rect x="40" y="110" width="300" height="30" rx="8" fill="#d9822b" opacity="0.6"/><text x="50" y="100" font-size="24">Imperfekt: Hintergrund</text>
+<circle cx="120" cy="125" r="11" fill="#7b4fa8"/><circle cx="220" cy="125" r="11" fill="#7b4fa8"/><circle cx="300" cy="125" r="11" fill="#7b4fa8"/>
+<text x="90" y="170" font-size="24">Perfekt: Handlung</text></svg>

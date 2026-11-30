@@ -25,15 +25,152 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ## Goal
 
-<!-- 1–2 sentences: what learners do, what they learn. -->
+Lernende bauen lateinische Verbformen im Aktiv mit einem Konjugationsbaukasten aus drei Steinarten (Stamm,
+Tempuszeichen, Personalendung) und ordnen sie auf einer Zeitleiste ein. Sie lernen, Formen im Präsens, Imperfekt und
+Perfekt zu bilden, zu bestimmen und in einer Erzählung zu deuten (erste Version: Kapitel 1 und 2, Stufe 5-6).
 
 ## Key decisions
 
-<!-- One line each: decision and reason. Archetype first. Your own choice without the creator: mark "(guess)". -->
+- Archetyp `explainer`: vom Creator vorgegeben; Lernende brauchen Erklärung und wachsendes Bild vor dem Üben.
+- Einheiten-App (`subject: latein`, kein `strand`): Karte hat `explainerFocus: competency`, Bausteine aus `formenlehre`
+  und `satzlehre` (Auftrag #531).
+- Erste Version = Kapitel 1 und 2 (Stufe 5-6); Kapitel 3-5 später als `increment/<stufe>` nach Go des Creators.
+- Sprache: nur Deutsch, lateinische Beispiele mit Makrons (guess: Auftrag nennt keine zweite Sprache).
+- Keine Audio-Aufgaben: für Latein gibt es keine Stimmen; Aussprache als Lesehinweis im Text.
+- Steinarten als Daten (`kind` mit Farbe und Form), damit #535 (Passiv-Endung) und #536 (grüner Modus-Stein)
+  anbauen können (guess, aus Auftrag abgeleitet).
+- Kleiner grauer Bindevokal-Stein (-i-/-u-/-e-) zusätzlich zu den drei Hauptsteinen: ohne ihn lässt sich reg-i-t,
+  audi-u-nt nicht ehrlich zerlegen (guess).
+- Perfekt: v bzw. u ist das Tempuszeichen des Perfekts (vocā|v|ī, mon|u|ī): so bleibt es bei drei Steinarten (guess).
+- esse/posse: Präsens auf der Seite `esse-und-posse` (Kap. 1); eram/poteram auf der Imperfekt-Seite, fuī/potuī auf
+  der Perfekt-Seite, beide Seiten nennen `esse-und-posse` nicht als eigenen Baustein (guess; iCan verlangt alle drei
+  Zeiten, Kap. 1 kennt aber noch kein Imperfekt).
+- Geschichte: zwei erfundene Kinder in Rom, Tullia (11) und ihr Bruder Lucius (9), dazu ihr Großvater (avus), der in
+  Kapitel 2 eine Seefahrt erzählt (guess).
+- Interaktiver Baustein `Baukasten` (Vue-Komponente): Steine wählen und eine Form zusammensetzen bzw. eine Form in
+  Steine zerlegen; kein eingebauter Block zeigt farbige Steine mit Rückmeldung pro Stein (guess, Begründung siehe
+  Content method).
 
 ## Notes
 
-<!-- Strand or subject, competencies by chapter (ids), didactic approach, scope, sources and licences, open questions. -->
+### Fach und Bausteine
+
+- Fach `latein` (Karte `map/latein.yaml`, Stand des Klons 2026-11-30, `explainerFocus: competency`). Kein Strang:
+  Einheiten-App über `formenlehre` und `satzlehre`.
+- Stufe 5-6 = 1. und 2. Lernjahr (Latein als 2. Fremdsprache; Teil 1 des Lehrgangs).
+- **Kapitel 1 „Wer tut was? Das Präsens“** (formenlehre):
+  0. Wiederholung „Das brauchst du hier“: `recap: [latein/wortarten]` (Voraussetzung von `personalendungen`; geübt in
+     der App latein-wortbaum, https://rdmueller.github.io/latein-wortbaum/).
+  1. `personalendungen` – „Ich kann an der Personalendung eines Verbs erkennen, wer handelt, und Person und Numerus
+     bestimmen.“ (requires wortarten)
+  2. `esse-und-posse` – „Ich kann die Formen von esse und posse im Präsens, Imperfekt und Perfekt bilden und
+     übersetzen.“ (requires personalendungen) – hier Präsens.
+  3. `praesens-a-e-konjugation` – „Ich kann Verben der a- und e-Konjugation im Präsens bilden und bestimmen.“
+  4. `praesens-konsonantische-und-i-konjugation` – „… auch die gemischte wie capere.“ (requires 3)
+  5. `infinitiv-praesens` – „… zusammen mit Verben wie posse oder debere übersetzen.“ (requires 4, 2)
+  6. `imperativ` – „Ich kann den Imperativ im Singular und Plural bilden und erkennen, zum Beispiel voca und vocate.“
+     (requires 4)
+- **Kapitel 2 „Erzählen in der Vergangenheit“**:
+  1. `imperfekt` (formenlehre) – „… an seinem Kennzeichen -ba- erkennen und bilden.“ (requires 4) + eram, poteram.
+  2. `perfekt-v-und-u` (formenlehre) – „… und kenne die Personalendungen des Perfekts.“ (requires 4) + fuī, potuī.
+  3. `infinitiv-perfekt` (formenlehre) – „… wie vocavisse bilden und erkennen.“ (requires 5, Kap. 2 S. 2)
+  4. `imperfekt-und-perfekt-gebrauch` (satzlehre) – „… warum in einer Erzählung Imperfekt (Hintergrund) und Perfekt
+     (Handlung im Vordergrund) stehen.“ (requires Kap. 2 S. 1 und 2)
+- Reihenfolge geprüft: jede `requires`-Kante zeigt auf eine frühere Seite oder auf die Wiederholung. Kein `ahead`.
+
+### Didaktik
+
+- Konjugationsbaukasten: Stamm (blau, Rechteck), Tempuszeichen (orange, Sechseck), Personalendung (lila, Stein mit
+  Kerbe links), Bindevokal (grau, schmal). Jede Steinart hat Farbe **und** Form (nicht nur Farbe). Kapitel 1: Stamm +
+  Endung (+ Bindevokal); Kapitel 2: Tempuszeichen kommt dazu (ba, v/u), Perfekt-Endungen als eigene Reihe.
+- Zeitleiste: Vergangenheit – Gegenwart – Zukunft. Kap. 1 nur Präsens; Kap. 2 Imperfekt als Band (Hintergrund,
+  dauert an) und Perfekt als Punkte (einmalige Handlung) über der Vergangenheit. Später Plusquamperfekt, Futur.
+- Konjugationsklassen am Infinitiv und an der 1. Sg.: vocāre/vocō, monēre/moneō, regere/regō, audīre/audiō,
+  capere/capiō (gemischt als eigene Gruppe: Infinitiv wie regere, 1. Sg. und 3. Pl. wie audīre).
+- Wortschatz: Es gibt keinen lateinischen Grundwortschatz bei lernapps (`/apps/map/latein/grundwortschatz/` = 404).
+  Ich wähle häufige Verben des Anfangsunterrichts, jedes mit Bedeutung im `vocabulary`-Block, Längen geprüft in
+  Wiktionary. Kapitel 2 Perfekt nur Verben mit vī/uī-Perfekt (z. B. vocāre, amāre, laudāre, clāmāre, labōrāre,
+  monēre, habēre, tacēre, timēre, terrēre, audīre, dormīre, pūnīre, petere/petīvī, colere/coluī, cupere/cupīvī,
+  rapere/rapuī).
+
+### Wie Lernende üben
+
+- Erkennen/bestimmen: Zuordnen (Form ↔ Person/Zahl/Zeit), Auswahl einer Form (`language-task` mode `choice`).
+- Bilden: `language-task` mode `table` (Konjugationstabelle, Singular/Plural getrennt) und `write` mit `cue`
+  („vocāre · 2. Pl. · Imperfekt“), `accents: ok`, `mistakes` für typische Fehler.
+- Bauen/Zerlegen: Komponente `Baukasten` (Stein pro Platz wählen; Rückmeldung nennt den falschen Stein und die Regel).
+- Übersetzen: kurze Sätze Latein → Deutsch (`direction: to-source`), Deutsch → Latein nur bei einzelnen Formen.
+- Deuten (Tempusgebrauch): kurze Erzählung, Verben markieren als Hintergrund/Vordergrund (`matching` bzw. Auswahl),
+  „Warum?“ als Auswahl der richtigen Erklärung.
+- Ordnen: Zeiten auf der Zeitleiste ordnen (`ordering`).
+
+### Seiten und Voraussetzungen
+
+| Kapitel/Seite | Baustein | Voraussetzungen, die die App nicht übt |
+|---|---|---|
+| `praesens/wiederholung` | recap `latein/wortarten` | – (ist selbst die Wiederholung, Link auf latein-wortbaum) |
+| `praesens/personalendungen` | personalendungen | Wortarten (Wiederholungsseite); deutsche Personalpronomen (Deutschunterricht) |
+| `praesens/esse-und-posse` | esse-und-posse | – |
+| `praesens/a-und-e-konjugation` | praesens-a-e-konjugation | – |
+| `praesens/konsonantische-und-i-konjugation` | praesens-konsonantische-und-i-konjugation | – |
+| `praesens/infinitiv` | infinitiv-praesens | deutscher Infinitiv (Deutschunterricht) |
+| `praesens/imperativ` | imperativ | – |
+| `vergangenheit/imperfekt` | imperfekt | deutsches Präteritum (Deutschunterricht) |
+| `vergangenheit/perfekt` | perfekt-v-und-u | – |
+| `vergangenheit/infinitiv-perfekt` | infinitiv-perfekt | – |
+| `vergangenheit/erzaehlen` | imperfekt-und-perfekt-gebrauch | – |
+
+Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
+
+### Wie Lernende hinkommen und welche Fehlvorstellung die Rückmeldung fängt
+
+- personalendungen: Sie vergleichen sechs Formen eines Verbs, finden selbst, was gleich bleibt (Stamm) und was wechselt
+  (Endung), und legen die Endungssteine. Fehler: -t und -nt bzw. -mus und -tis verwechselt; „Endung = Person, also
+  braucht man ein Pronomen“ (Rückmeldung: Latein braucht kein ego/tū, die Endung sagt es).
+- esse-und-posse: Sie sehen sum/es/est neben den Endungen und entdecken, dass die Endungen dieselben sind, nur der
+  Stamm springt (s-/es-); possum = pot + sum, pot- wird vor s zu pos- (nur genannt, Lautgesetz-Verweis). Fehler:
+  potsum, possunt/potestis vertauscht, „posse heißt müssen“.
+- praesens-a-e-konjugation: Sie lesen den Stamm am Infinitiv ab (vocā-re, monē-re), hängen Endungen an und sehen,
+  wo der Stammvokal bleibt (moneō) und wo er verschwindet (vocō). Fehler: vocaō, monō; e-Konjugation mit
+  konsonantischer verwechselt (monēre vs. regere am Längenzeichen).
+- praesens-konsonantische-und-i-konjugation: Sie merken, dass reg- + t nicht sprechbar ist: der Bindevokal (i, in der
+  3. Pl. u) kommt dazu; audī- hat ein langes ī, audiunt ein u; capere sieht im Infinitiv aus wie regere, in capiō und
+  capiunt wie audīre. Fehler: regt/regnt, regunt richtig aber audint, capunt.
+- infinitiv-praesens: Sie finden den Infinitiv als „Grundform“ im Wörterbuch und als Ergänzung zu possum/dēbeō
+  (Possum vocāre). Fehler: Infinitiv konjugiert (possum vocō), regēre statt regere.
+- imperativ: Sie sehen, dass der Befehl der nackte Stamm ist (vocā!) und im Plural -te dazukommt; bei der
+  konsonantischen Konjugation tritt -e/-ite an (rege, regite). Sonderformen dīc, dūc, fac, fer genannt, nicht
+  abgefragt. Fehler: regē, regte; Imperativ mit 2. Pl. Präsens verwechselt (vocātis vs. vocāte).
+- imperfekt: Das Tempuszeichen -ba- (in der kons./i-/gemischten Konjugation -ēba-) kommt zwischen Stamm und Endung;
+  1. Sg. auf -m. Dazu eram, poteram. Fehler: vocabō (Futur, später) – nur als „nicht -bō“; regbam, audibam.
+- perfekt-v-und-u: v oder u ist das Tempuszeichen des Perfekts, danach eigene Perfekt-Endungen (-ī, -istī, -it,
+  -imus, -istis, -ērunt). Dazu fuī, potuī. Fehler: Präsens-Endungen am Perfektstamm (vocāvō), vocāvērunt kurz,
+  -it als Präsens gelesen (hier eindeutig: vocāvit hat das v).
+- infinitiv-perfekt: Perfektstamm + -isse (vocāvisse, monuisse); Bedeutung „gerufen haben“. Fehler: vocāre und
+  vocāvisse gleich übersetzt.
+- imperfekt-und-perfekt-gebrauch: In der Erzählung des Großvaters markieren sie, was als Zustand, Hintergrund oder
+  Wiederholung andauert (Imperfekt) und was als einzelne Handlung die Geschichte voranbringt (Perfekt). Fehler:
+  „Imperfekt = deutsches Präteritum, Perfekt = deutsches Perfekt“ (Rückmeldung: im Deutschen erzählt man beides
+  meist im Präteritum; die Zeit sagt im Lateinischen, welche Rolle die Handlung spielt).
+
+### Umfang
+
+- Drin (erste Version): Personalendungen, esse und posse (Präsens, Imperfekt, Perfekt), Präsens aller
+  Konjugationsklassen samt gemischter, Infinitiv Präsens, Imperativ I, Imperfekt, v- und u-Perfekt, Infinitiv Perfekt,
+  Imperfekt und Perfekt in der Erzählung. Nur Aktiv, nur Indikativ (plus Imperativ, Infinitiv).
+- Später (Kapitel 3-5): weitere Perfektbildungen, Stammformen, Plusquamperfekt, historisches Präsens, ferre, ire,
+  velle/nōlle/mālle, Futur I und II, defektive Verben.
+- Nicht drin: Passiv und Deponentien (#535), Konjunktiv (#536), Partizipien und nd-Formen (#534); Lautgesetze werden
+  nicht erklärt (#528).
+- Datenumfang: fünf Konjugationsgruppen (a, e, konsonantisch, i, gemischt) mit je zwei bis vier Übungsverben, dazu esse
+  und posse; im Perfekt nur Verben mit vī- oder uī-Perfekt. Kein vollständiger Wortschatz eines Lernjahrs.
+- Sprache: deutsche Erklärungen, lateinische Beispiele mit Makrons; keine Audioaufgaben (keine Stimmen für Latein).
+
+### Quellen
+
+- Lernlandkarte Latein (lernapps/apps, `map/latein.yaml`), gelesen 2026-11-30.
+- Wiktionary (de/en) für jedes Lemma: Längen, Stammformen. Noch nicht geprüft: wird pro Wort beim Schreiben geprüft.
+- Kein Lehrwerk, keine Lehrwerksabbildungen; Bilder selbst als SVG.
 
 ## Explore
 
@@ -44,35 +181,35 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Tasks
 
-- [ ] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
+- [x] Check the start: the folder `.agents/skills/lernapps-app` exists (else stop and tell the creator that the folder
       was not started with `init`), and `git branch --show-current` prints `work` (else `git switch -c work`).
-- [ ] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
+- [x] Load skill `lernapps-app`. Tell the creator in two sentences what a lernapps app is and where it will live: at
       their own address, free and public, and once listed as a copy on lernapps.net. Say that the technical part
       (GitHub) comes at the end and that you do it.
-- [ ] Interview: ask the topics "Goal" and "Learners" of "Answers".
-- [ ] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
+- [x] Interview: ask the topics "Goal" and "Learners" of "Answers".
+- [x] Load skill `lernapps-map-assignment` and read the learning map of the subject as it says. The creator brings
       the content themselves (material, a word list, the pages): note under "Notes" which competencies of the map it
       covers. Else write the skill's assignment, with its story; the creator's yes answers the topics Content and
       Amount. A subject without a map: skip this task and say so.
-- [ ] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
+- [x] Load skill `lernapps-exercise-patterns` and read its reference for the subject. Note under "Notes" how learners
       will practise what the goal names.
-- [ ] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
+- [x] Choose the archetype as skill `lernapps-app` says: read the README of each archetype in question, then tell the
       creator in plain words what the chosen one can and cannot do. Write the archetype and its reason under "Key
       decisions".
-- [ ] Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
+- [x] (skipped: Skills des Archetyps explainer sind schon installiert und seine Aufgaben stehen im Plan (init mit explainer)) Run `npx --no -- lernapps skills --archetype <name>` with the chosen archetype. It installs the archetype's
       skills and adds the archetype's tasks to this plan.
-- [ ] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
+- [x] Load skill `lernapps-explainer-design`. An explainer has the look of the runtime: write "fixed by the
       archetype" under the topic "Look and feel" of "Answers".
-- [ ] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
+- [x] Interview: ask every other topic of "Answers", in order. Leave out only a topic that an answer of the creator
       already covers, and note which answer. A topic nobody answered is asked once before you write an assumption
       with "(guess)".
-- [ ] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
+- [x] Load skill `lernapps-content-research` and research as it says. Write under "Notes": the strand or subject, the
       competencies by chapter with their ids, the sources you opened.
-- [ ] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
+- [x] Write under "Notes" which competency goes on which page and which pages form a chapter, as "Map the content" of
       skill `lernapps-explainer-design` says. Per page, name the prerequisites the app does not practise.
-- [ ] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
+- [x] Write under "Notes", one line per competency: how learners get there (they derive it, they do not only read it
       off), and which misconception the feedback catches.
-- [ ] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
+- [x] Write under "Notes" the scope: what is in, what is out and why, the data range (for example "all main-group
       elements", never a silent "1–20"), the languages.
 - [ ] **Checkpoint:** research. Show in plain words: the strand or why none, the competencies by chapter, the didactic
       approach, the scope, every "(guess)", the sources and what is unchecked, the archetype and its reason. Stop and
@@ -80,19 +217,27 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Answers
 
-<!-- The interview: per topic the creator's answer, in their words. Keep the topics. -->
+<!-- Quelle: Bauauftrag des Creators (Orchestrator-Session) zu lernapps/apps#531. -->
 
-- Goal: what learners do in the app, what they learn.
-- Learners: subject, school year, prior knowledge.
-- Model and focus: an app of the catalog (https://lernapps.net/apps/llms.txt) as model; what matters most (exercises,
-  visualisations, game feel).
-- Hurdles: misconceptions and mistakes of the learners; the creator's examples and experiments.
-- Content: who writes it (creator, you, from sources); own material (worksheets, tests).
-- Amount: how much content in the first version; what comes later.
-- Languages: German only, or German and English. Never English only.
-- Look and feel: calm like a worksheet, or like a game (colours, praise, effects); dark mode.
-- Terms: the creator's words for the main things in the app, used everywhere.
-- Finding the app: what teachers and parents would search for.
+- Goal: „Ich weiß, dass eine lateinische Verbform aus Stamm, Tempuszeichen und Personalendung gebaut ist, und kann
+  Formen im Aktiv in allen Zeiten des Indikativs bilden, bestimmen und in einer Erzählung deuten.“
+- Learners: „Latein ist die 2. Fremdsprache am Gymnasium; eine Stufe ist ein Drittel des Lehrgangs (5-6 = 1. und 2.
+  Lernjahr). Reflexionssprache, keine Kommunikationssituationen.“ Stufen 5-6, 7-8, 9-10.
+- Model and focus: „Ein Konjugationsbaukasten mit drei Steinarten: Stamm, Tempuszeichen, Personalendung (je eigene
+  Farbe und Form). Eine Zeitleiste … Baukasten und Zeitleiste wachsen von Kapitel zu Kapitel.“
+- Hurdles: „Imperfekt vs. Perfekt: Funktion an einer kurzen Erzählung zeigen …, Übersetzung ins deutsche Präteritum
+  bzw. Perfekt nicht als Regel verkaufen.“ „gemischte Konjugation ehrlich als eigene Gruppe“. Weitere typische Fehler
+  (guess): -t/-nt verwechselt, Bindevokal vergessen (regt), Imperfekt -ba- mit Futur verwechselt (kommt später),
+  Länge vocās/vocăs, rege statt regē beim Imperativ.
+- Content: „Was du aus Issue, Karte und diesen Regeln ableiten kannst, entscheidest du selbst“ – ich schreibe den
+  Inhalt aus Karte und Wiktionary.
+- Amount: „Erste Version = Kapitel 1 und 2 (beide 5-6).“ Kapitel 3-5 als spätere Inkremente.
+- Languages: Deutsch (guess; Auftrag nennt keine zweite Sprache). Lateinische Wörter mit Makrons.
+- Look and feel: fixed by the archetype.
+- Terms: „Konjugationsbaukasten“, „Stamm“, „Tempuszeichen“, „Personalendung“, „Zeitleiste“; Fachwörter deutsch mit
+  lateinischem Namen: Person, Zahl (Numerus), Zeit (Tempus), Befehlsform (Imperativ), Grundform (Infinitiv).
+- Finding the app: Latein Konjugation, Verbformen, Präsens, Imperfekt, Perfekt, Personalendungen, esse posse
+  (guess).
 
 ## Plan
 
@@ -120,11 +265,74 @@ For you, the assistant. The process is in AGENTS.md; this plan holds the method.
 
 ### Content method
 
-<!-- One line each: the patterns and where; the figures and how they are made; the data files; each component, what it
-checks and what it cannot; how a later agent adds a chapter. It becomes the content guide in Code. -->
-<!-- An explainer: per figure, model and component its learning action in two to four sentences
-(`explainer-representation-explained`); per page its prerequisites the app does not practise, and which get a recap
-page, which a link. -->
+#### Bilder und Modelle
+
+- **Baukasten-Bild** (statische SVGs, erzeugt von `scripts/baukasten.mjs` aus `src/data/steine.yaml` und einer
+  Liste von Formen): eine Verbform als Reihe von Steinen. Steinarten in `steine.yaml` als Datensätze `{ id, name,
+  farbe, form }`: `stamm` (blau, Rechteck), `bindevokal` (grau, schmaler Keil), `tempus` (orange, Sechseck), `endung`
+  (lila, Stein mit Kerbe). #535 ergänzt `passiv-endung`, #536 `modus` (grün), ohne das Skript zu ändern. Lernhandlung:
+  Lernende sehen, welcher Teil die Person, welcher die Zeit trägt, und legen ihn danach selbst. Unter jedem Bild sagt
+  die Legende jede Farbe und Form; Schrift ≥ 24 bei 640 px, Ecke unten rechts frei.
+- **Zeitleiste** (statische SVG pro Kapitelstand): Pfeil Vergangenheit → Gegenwart → Zukunft. Kap. 1: ein Punkt
+  „Präsens – jetzt“. Kap. 2: über der Vergangenheit ein langes Band „Imperfekt: dauert an, Hintergrund“ und darauf
+  Punkte „Perfekt: passiert einmal, Handlung“. Lernhandlung: Lernende ordnen Zeiten ein und erkennen in der Erzählung
+  Band (Hintergrund) und Punkt (Handlung).
+- **Szenen** (SVG, Vorlage `story-characters.svg`): Tullia (11, dunkle Locken, gelbe Tunika), Lucius (9, kurze braune
+  Haare, grüne Tunika), der Großvater (graue Haare, Bart). Eine Szene pro Kapitelanfang, sonst sparsam; kein Bild löst
+  eine Übung.
+
+#### Komponente `Baukasten` (Übung)
+
+- Lernende sehen einen Auftrag („Baue: vocāre · 1. Pl. · Imperfekt“) und Plätze für Steine; pro Platz wählen sie aus
+  einer Reihe farbiger Steine (Radio-Gruppe, Pfeiltasten, 44 px). Die fertige Form steht als Text darunter
+  (`aria-live`: „Deine Form: vocābāmus“), ohne zu sagen, ob sie stimmt.
+- Zweiter Modus „Zerlegen“: eine Form ist gegeben, Lernende setzen Trennstriche zwischen Buchstaben (Buttons) und
+  bestimmen dann die Endung (Person/Zahl).
+- `check`: richtig, wenn jeder Platz den richtigen Stein hat bzw. die Trennstellen stimmen. `reason` nennt den ersten
+  falschen Stein und die Regel aus den Props („-nt steht für die 3. Person Plural“). Kann nicht: freie Formen prüfen,
+  die die Aufgaben nicht vorsehen.
+- Warum kein Block: `language-task` prüft nur den ganzen Text; es zeigt keine farbigen Teile und kann nicht sagen,
+  welcher Teil falsch ist (`prefer-built-in-block`).
+- Steinarten kommen aus `steine.yaml` (`{ data: steine }`): neue Arten brauchen keine Codeänderung.
+
+#### Muster (pro Baustein)
+
+| Muster | Art | Form | Beispiel | Daten |
+|---|---|---|---|---|
+| Endung bestimmen | erkennen | `matching` Form → Person/Zahl (rechts ≤ 35 Z.) | vocant → 3. Person Plural | inline |
+| Form wählen | erkennen | `language-task` `choice` in einem Satz | „Tullia et Lūcius [clāmant].“ | inline |
+| Tabelle füllen | bilden | `language-task` `table`, Singular und Plural getrennt, `form: { accents: ok }` | monēre: [monēs] | inline |
+| Form bauen | bilden | `Baukasten` Modus bauen, oder `write` mit `cue` | „audīre · 3. Pl. · Präsens“ → audiunt | `steine` |
+| Form zerlegen | bestimmen | `Baukasten` Modus zerlegen | regēbant → reg-ēba-nt | `steine` |
+| Konjugationsklasse | zuordnen | `matching` Infinitiv/1. Sg. → Klasse; `generated` mit `choice` aus `verben.yaml` | capere, capiō → gemischt | `verben` |
+| Wahr/falsch | beurteilen | `true-false` mit `hint` | „posse heißt müssen.“ | inline |
+| Übersetzen | verstehen | `language-task` `to-source`, Satz → Deutsch, `punctuation: ok` | „Lūcius dormit.“ | inline |
+| Zeiten ordnen | ordnen | `ordering` auf der Zeitleiste | Perfekt/Präsens | inline |
+| Rolle in der Erzählung | deuten | `matching` Verb → Hintergrund/Handlung; `single-choice` „Warum Imperfekt?“ | erat → Hintergrund | inline |
+
+- Schreibaufgaben verlangen keine Makrons (`form: { accents: ok }`), der Aufgabentext sagt das.
+- Jede falsche Antwort nennt die Regel (`info`, `mistakes`, `hint`). Richtige Option an wechselnden Stellen.
+- `verben.yaml`: ein Datensatz pro Übungsverb (`inf`, `de`, `klasse`, `praesensstamm`, `perfektstamm` nur bei
+  vī/uī-Perfekt, Formen). Jedes Lemma mit Längen aus Wiktionary.
+
+#### Seiten: Einstieg, Wechsel, Belohnung, Geschichte
+
+| Seite | Einstieg | Wechsel | Belohnung | Geschichte |
+|---|---|---|---|---|
+| wiederholung | Wortarten in einem Satz zuordnen (1 Übung) | lesen – zuordnen | weiß, was ein Verb ist | Tullia und Lucius stellen sich vor |
+| personalendungen | sechs Formen von clāmāre: was bleibt, was wechselt? | Bild – zuordnen – Baukasten – Tabelle | erste Steine im Baukasten: sechs Endungen | Lucius ruft durchs Haus, wer was tut |
+| esse-und-posse | „Ich bin“ = sum? Was ist gleich wie bei den Endungen? | Tabelle – wählen – wahr/falsch – übersetzen | esse und posse vollständig | Tullia kann etwas, Lucius noch nicht |
+| a-und-e-konjugation | Stamm am Infinitiv finden (vocā-re) | Bild – Baukasten – Tabelle – Satz | zwei Konjugationsklassen im Baukasten | Hausarbeit am Morgen |
+| konsonantische-und-i | „reg + t“ – warum geht das nicht? | Bild – zerlegen – Klasse zuordnen – Tabelle | alle fünf Gruppen bekannt | Markt: Lucius sucht, Tullia hört |
+| infinitiv | Wörterbuch-Eintrag lesen | zuordnen – wählen – übersetzen | „Ich kann …“-Sätze bauen | Was die Kinder schon können |
+| imperativ | Großvater ruft: „Venī!“ – Befehl erkennen | wählen – Tabelle – bauen | Befehle geben | Spiel im Hof: Befehle |
+| imperfekt | Zeitleiste: Großvater beginnt „Ōlim …“ | Bild – zerlegen – Tabelle – bauen | Tempusstein -ba- im Baukasten | Großvater erzählt: früher am Meer |
+| perfekt | v/u im Wort entdecken (vocāvit) | Bild – Endungen zuordnen – bauen – übersetzen | Perfekt-Endungen und v/u-Stein | Der Sturm bricht los |
+| infinitiv-perfekt | „gerufen haben“ ↔ vocāvisse | zuordnen – wählen – Satz | Grundformen beider Zeiten | Die Kinder fassen zusammen |
+| erzaehlen | Erzählung lesen, Band und Punkte auf der Zeitleiste | lesen – zuordnen – Erklärung wählen | ganze Erzählung gedeutet; Rückblick auf Kapitel 2 | Ende der Seefahrt |
+
+- Kapitel enden mit einem Rückblick (letzte Seite fasst den gewachsenen Baukasten zusammen).
+- Spätere Kapitel: neue Steine nur über `steine.yaml`, neue Zeit auf der Zeitleiste ergänzen, Verben in `verben.yaml`.
 
 ## Code
 
