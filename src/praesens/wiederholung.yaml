@@ -18,14 +18,14 @@ blocks:
           Wenn du unsicher bist, übe zuerst mit der App [„Der Wortbaum“, Seite Wortarten](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/wortarten/).
       - type: single-choice
         id: verb-finden
-        text: "Lucius sagt: „Tullia singt laut.“ Welches Wort ist das Verb?"
+        text: "Lucius sagt: „Tullia singt oft.“ Welches Wort ist das Verb?"
         options:
           - text: Tullia
             correct: false
             info: Tullia ist ein Name, also ein Substantiv (Eigenname).
-          - text: laut
+          - text: oft
             correct: false
-            info: Laut sagt, wie jemand etwas tut. Das ist ein Adverb.
+            info: Oft sagt, wie häufig jemand etwas tut. Das ist ein Adverb.
           - text: singt
             correct: true
             info: Singt sagt, was Tullia tut. Das ist ein Verb.

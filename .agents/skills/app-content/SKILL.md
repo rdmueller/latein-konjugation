@@ -153,8 +153,8 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 
 | Lemma | Inf. | Bedeutung | Klasse | Perfekt |
 |---|---|---|---|---|
-| vocō | vocāre | rufen | a | vocāvī |
-| clāmō | clāmāre | rufen, schreien | a | clāmāvī |
+| vocō | vocāre | rufen, herbeirufen | a | vocāvī |
+| clāmō | clāmāre | (laut) rufen, schreien | a | clāmāvī |
 | amō | amāre | lieben | a | amāvī |
 | laudō | laudāre | loben | a | laudāvī |
 | labōrō | labōrāre | arbeiten | a | labōrāvī |

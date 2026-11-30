@@ -53,7 +53,7 @@ blocks:
       - type: figure
         image: images/baukasten-endungen-plural.svg
         alt: "Drei Formen von clāmāre aus je zwei Steinen: clāmā und mus (wir rufen), clāmā und tis (ihr ruft), clāma und nt (sie rufen)."
-        caption: "Plural: Dieselben Stämme, aber andere Endungen."
+        caption: "Plural: Derselbe Stamm, aber andere Endungen."
         source: eigene Zeichnung
         licence: CC-BY-4.0
       - type: table
@@ -78,7 +78,7 @@ blocks:
               Im Lateinischen steht meist kein Wort für ich, du oder wir: **Clāmō.** heißt schon „Ich rufe.“ Die Endung
               sagt es. Die 1. Person Singular endet auf -ō, bei manchen Verben und Zeiten auf -m (das kommt bald).
 
-              Der Stamm sieht nicht immer gleich aus: Vor -ō fällt das a weg, vor -t und -nt wird es kurz gesprochen.
+              Der Stamm sieht nicht immer gleich aus: Vor -ō fällt das a weg, vor -t und -nt wird es kurz gesprochen und ohne Strich geschrieben.
               Warum, erfährst du bei der a-Konjugation.
 
   - type: section
@@ -88,13 +88,14 @@ blocks:
       - type: text
         text: |
           So sprichst du: v wie w (vocat klingt „wokat“), c immer wie k. Ein Strich über einem Vokal (ā) heißt: lang
-          sprechen. Im Wörterbuch steht ein Verb in der **Grundform (Infinitiv)**, zum Beispiel vocāre: rufen.
+          sprechen. In Wörterlisten steht ein Verb in der **Grundform (Infinitiv)** und in der 1. Person Singular: vocāre,
+          vocō – rufen.
       - type: vocabulary
         caption: Neue Wörter
         languages: { source: de, target: la }
         entries:
           - target: vocāre
-            source: rufen
+            source: rufen, herbeirufen
             forms: [vocō]
           - target: laudāre
             source: loben
@@ -146,24 +147,32 @@ blocks:
             mistakes:
               - answer: Tullia cantant.
                 message: "-nt steht für mehrere (3. Person Plural). Tullia ist aber eine Person."
-          - source: Wir rufen.
-            target: "[Vocāmus]."
-            distractors: [[Vocātis, Vocant]]
+              - answer: Tullia cantās.
+                message: "-s steht für die 2. Person Singular (du). Über Tullia spricht man in der 3. Person."
+          - source: Wir singen.
+            target: "[Cantāmus]."
+            distractors: [[Cantātis, Cantant]]
             mistakes:
-              - answer: Vocātis.
-                message: "-tis steht für ihr (2. Person Plural). Gesucht ist wir."
-          - source: Tullia und Lucius loben.
-            target: Tullia et Lūcius [laudant].
-            distractors: [[laudat, laudāmus]]
+              - answer: Cantātis.
+                message: "-tis steht für die 2. Person Plural (ihr). Gesucht ist die 1. Person Plural."
+              - answer: Cantant.
+                message: "-nt steht für die 3. Person Plural (sie). Gesucht ist die 1. Person Plural."
+          - source: Tullia und Lucius arbeiten.
+            target: Tullia et Lūcius [labōrant].
+            distractors: [[labōrat, labōrāmus]]
             mistakes:
-              - answer: Tullia et Lūcius laudat.
+              - answer: Tullia et Lūcius labōrat.
                 message: "Tullia und Lucius sind zwei, also Plural. -t steht für eine Person."
-          - source: Der Großvater arbeitet.
-            target: Avus [labōrat].
-            distractors: [[labōrō, labōrant]]
+              - answer: Tullia et Lūcius labōrāmus.
+                message: "-mus steht für die 1. Person Plural (wir). Über Tullia und Lucius spricht man in der 3. Person."
+          - source: Der Großvater ruft.
+            target: Avus [vocat].
+            distractors: [[vocō, vocant]]
             mistakes:
-              - answer: Avus labōrō.
-                message: "-ō steht für ich (1. Person Singular). Hier arbeitet der Großvater: 3. Person."
+              - answer: Avus vocō.
+                message: "-ō steht für die 1. Person Singular (ich). Hier ruft der Großvater: 3. Person."
+              - answer: Avus vocant.
+                message: "-nt steht für mehrere. Der Großvater ist eine Person."
 
       - type: vue-component
         id: endung-bauen
@@ -176,38 +185,38 @@ blocks:
             - modus: bauen
               auftrag: "Baue die Form: wir singen."
               teile: [{ art: stamm, text: cantā }, { art: endung, text: mus }]
-              wahl: [[laudā, cantā, labōrā], [tis, mus, nt, s]]
+              wahl: [[vocā, cantā, labōrā], [s, mus, tis]]
               regeln: &regeln-bauen
-                - "Der Stamm zeigt, was jemand tut: cantā- singen, laudā- loben, labōrā- arbeiten."
-                - "Die Endung zeigt, wer handelt: ‑s du, ‑t er/sie/es, ‑mus wir, ‑tis ihr, ‑nt sie."
+                - "Der Stamm zeigt, was jemand tut: cantā- singen, vocā- rufen, labōrā- arbeiten."
+                - "Die Endung zeigt, wer handelt: ‑ō ich, ‑s du, ‑t er/sie/es, ‑mus wir, ‑tis ihr, ‑nt sie."
             - modus: bauen
               auftrag: "Baue die Form: ihr arbeitet."
               teile: [{ art: stamm, text: labōrā }, { art: endung, text: tis }]
-              wahl: [[cantā, labōrā, laudā], [nt, mus, tis, t]]
+              wahl: [[cantā, labōrā, vocā], [s, mus, tis]]
               regeln: *regeln-bauen
             - modus: bauen
-              auftrag: "Baue die Form: du lobst."
-              teile: [{ art: stamm, text: laudā }, { art: endung, text: s }]
-              wahl: [[laudā, labōrā, cantā], [t, s, ō, tis]]
+              auftrag: "Baue die Form: du rufst."
+              teile: [{ art: stamm, text: vocā }, { art: endung, text: s }]
+              wahl: [[vocā, labōrā, cantā], [s, mus, tis]]
               regeln: *regeln-bauen
             - modus: bauen
               auftrag: "Baue die Form: wir arbeiten."
               teile: [{ art: stamm, text: labōrā }, { art: endung, text: mus }]
-              wahl: [[labōrā, cantā, laudā], [mus, nt, tis, s]]
+              wahl: [[labōrā, cantā, vocā], [s, mus, tis]]
               regeln: *regeln-bauen
             - modus: bauen
-              auftrag: "Baue die Form: ihr lobt."
-              teile: [{ art: stamm, text: laudā }, { art: endung, text: tis }]
-              wahl: [[cantā, laudā, labōrā], [mus, s, nt, tis]]
+              auftrag: "Baue die Form: ihr ruft."
+              teile: [{ art: stamm, text: vocā }, { art: endung, text: tis }]
+              wahl: [[cantā, vocā, labōrā], [s, mus, tis]]
               regeln: *regeln-bauen
             - modus: bauen
               auftrag: "Baue die Form: du singst."
               teile: [{ art: stamm, text: cantā }, { art: endung, text: s }]
-              wahl: [[labōrā, laudā, cantā], [s, t, mus, ō]]
+              wahl: [[labōrā, vocā, cantā], [s, mus, tis]]
               regeln: *regeln-bauen
         examples:
           accepted: [{ answer: [cantā, mus], seed: 1 }, { answer: [labōrā, tis], seed: 2 }]
-          rejected: [{ answer: [cantā, nt], seed: 1 }, { answer: [laudā, tis], seed: 2 }]
+          rejected: [{ answer: [cantā, nt], seed: 1 }, { answer: [vocā, tis], seed: 2 }]
 
       - type: vue-component
         id: form-zerlegen
@@ -221,7 +230,7 @@ blocks:
               auftrag: "Trenne Stamm und Personalendung: vocātis."
               teile: [{ art: stamm, text: vocā }, { art: endung, text: tis }]
               regeln: &regeln-zerlegen
-                - "Der Stamm ist der Teil, der in allen Formen gleich bleibt (bis auf die Länge des a)."
+                - "Der Stamm bleibt in allen Formen fast gleich: Vor ‑ō fällt das a weg, vor ‑t und ‑nt ist es kurz."
                 - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: laudant."
@@ -250,20 +259,22 @@ blocks:
             target: Labōrātis.
             mistakes:
               - answer: Sie arbeiten.
-                message: "-tis steht für ihr (2. Person Plural), nicht für sie."
+                message: "-tis zeigt die 2. Person Plural, nicht die 3."
             examples: { accepted: [ihr arbeitet], rejected: [Ihr arbeitetet.] }
-          - source: (Der |)Großvater singt.
+          - source: (Der |)(Großvater|Opa) singt.
             target: Avus cantat.
             mistakes:
               - answer: Der Großvater singen.
                 message: "-t steht für eine Person (3. Person Singular): er singt."
             examples: { accepted: [Großvater singt.], rejected: [Der Großvater sang.] }
-          - source: Wir loben.
-            target: Laudāmus.
+          - source: Wir rufen.
+            target: Vocāmus.
             mistakes:
-              - answer: Ihr lobt.
-                message: "-mus steht für wir (1. Person Plural)."
-            examples: { accepted: [wir loben], rejected: [Wir lobten.] }
+              - answer: Ihr ruft.
+                message: "-mus zeigt die 1. Person Plural, nicht die 2."
+            examples: { accepted: [wir rufen], rejected: [Wir riefen.] }
 
       - type: text
-        text: Als Nächstes lernst du esse (sein) und posse (können) kennen. Sie haben einen eigenen Stamm, aber dieselben Endungen.
+        text: >-
+          Als Nächstes lernst du esse (sein) und posse (können) kennen. Ihre Stämme wechseln, die Endungen kennst du
+          schon – in der 1. Person mit -m: sum.
