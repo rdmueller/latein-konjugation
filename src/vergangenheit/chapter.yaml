@@ -1,4 +1,4 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Erzählen in der Vergangenheit
 summary: Imperfekt und Perfekt bilden, den Infinitiv Perfekt erkennen und in einer Erzählung Hintergrund und Handlung unterscheiden.
-pages: [imperfekt]
+pages: [imperfekt, perfekt]
