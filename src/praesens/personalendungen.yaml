@@ -186,7 +186,7 @@ blocks:
               teile: [{ art: stamm, text: cantā }, { art: endung, text: mus }]
               wahl: [[vocā, cantā, labōrā], [s, mus, tis]]
               regeln: &regeln-bauen
-                - "Der Stamm zeigt, was jemand tut: cantā- singen, vocā- rufen, labōrā- arbeiten."
+                - "Der Stamm zeigt, was jemand tut. Schau in die Wörterliste: Welches Verb passt zum Auftrag?"
                 - "Die Endung zeigt, wer handelt: ‑ō ich, ‑s du, ‑t er/sie/es, ‑mus wir, ‑tis ihr, ‑nt sie."
             - modus: bauen
               auftrag: "Baue die Form: ihr arbeitet."
@@ -230,7 +230,7 @@ blocks:
               auftrag: "Trenne Stamm und Personalendung: vocātis."
               teile: [{ art: stamm, text: vocā }, { art: endung, text: tis }]
               regeln: &regeln-zerlegen
-                - "Der Stamm reicht bis zum a: Nimm die Grundform ohne ‑re (vocā‑re, laudā‑re). Danach beginnt die Endung."
+                - "Der Stamm reicht bis zum a: Nimm die Grundform ohne ‑re (wie clāmā‑re → clāmā‑). Danach beginnt die Endung."
                 - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: laudant."
@@ -265,7 +265,7 @@ blocks:
             target: Avus cantat.
             mistakes:
               - answer: Der Großvater singen.
-                message: "-t steht für eine Person (3. Person Singular): er singt."
+                message: "-t zeigt die 3. Person Singular, also eine Person."
             examples: { accepted: [Großvater singt., Opa singt], rejected: [Der Großvater sang.] }
           - source: Wir rufen.
             target: Vocāmus.

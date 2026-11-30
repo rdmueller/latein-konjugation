@@ -86,7 +86,7 @@ blocks:
             source: schweigen
             forms: [taceō, tacuī]
           - target: terrēre
-            source: erschrecken
+            source: (jemanden) erschrecken
             forms: [terreō, terruī]
           - target: dormīre
             source: schlafen
@@ -158,7 +158,7 @@ blocks:
               teile: [{ art: perfektstamm, text: fu }, { art: infinitiv, text: isse }]
               wahl: [[es, fu], [re, isse]]
               regeln:
-                - "Der Perfektstamm von esse ist fu‑ (fuī)."
+                - "Nimm den Perfektstamm aus der 1. Person Singular Perfekt ohne ‑ī."
                 - "Der Infinitiv Perfekt endet auf ‑isse."
         examples:
           accepted: [{ answer: [labōrāv, isse], seed: 1 }, { answer: [tacu, isse], seed: 2 }]
@@ -179,7 +179,7 @@ blocks:
             target: rapuisse
             mistakes:
               - answer: rapisse
-                message: "-isse hängt am ganzen Perfektstamm: rapu-isse."
+                message: "-isse hängt am ganzen Perfektstamm (wie monu-isse)."
           - cue: "posse (potuī)"
             target: potuisse
             mistakes:

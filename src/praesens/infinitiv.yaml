@@ -202,7 +202,7 @@ blocks:
             target: Lūcius dormīre nōn potest.
             mistakes:
               - answer: Lucius schläft nicht.
-                message: "potest heißt „er kann“: Lucius kann nicht schlafen."
+                message: "potest heißt „er kann“; dormīre ist die Grundform, die dazugehört."
             examples: { accepted: [lucius kann nicht schlafen], rejected: [Lucius muss nicht schlafen.] }
           - source: Ihr müsst lesen.
             target: Legere dēbētis.

@@ -23,7 +23,7 @@ blocks:
             info: "-mus zeigt die 1. Person Plural, wie bei clāmāmus (wir rufen)."
           - text: -us
             correct: false
-            info: Eine Endung -us gibt es bei den Verben nicht. Schau, welche Endung für „wir“ steht.
+            info: "-us ist keine Personalendung. Schau, welche Endung für „wir“ steht."
           - text: -s
             correct: false
             info: "-s zeigt die 2. Person Singular (du). Sumus heißt aber „wir sind“."
@@ -171,7 +171,7 @@ blocks:
               - answer: Wo sind sie?
                 message: "-tis zeigt die 2. Person Plural (ihr)."
             examples: { accepted: [wo seid ihr], rejected: [Wo bist du?] }
-          - source: (Heute bist du nicht froh|Du bist heute nicht froh).
+          - source: (Heute bist du nicht|Du bist heute nicht) (froh|fröhlich).
             target: Hodiē nōn laetus es.
             mistakes:
               - answer: Heute ist er nicht froh.

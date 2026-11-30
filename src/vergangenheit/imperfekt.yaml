@@ -70,7 +70,7 @@ blocks:
         title: Merke
         blocks:
           - type: text
-            text: esse hat im Imperfekt keinen ba-Stein, aber dieselben Endungen mit -m vorne. posse ist wieder pot- + esse.
+            text: esse hat im Imperfekt keinen ba-Stein, aber dieselben Endungen, in der 1. Person Singular -m (eram). posse ist wieder pot- + esse.
 
   - type: section
     id: woerter
@@ -86,7 +86,7 @@ blocks:
             source: segeln
             forms: [nāvigō]
           - target: nauta
-            source: der Seemann
+            source: der Seemann, der Matrose
             gender: m
           - target: ōlim
             source: einst, früher
@@ -145,7 +145,7 @@ blocks:
               auftrag: "Trenne Stamm, Tempuszeichen und Endung: labōrābātis."
               teile: [{ art: stamm, text: labōrā }, { art: tempus, text: bā }, { art: endung, text: tis }]
               regeln: &regeln-ba
-                - "a‑ und e‑Konjugation: Der Stamm reicht bis zum langen Vokal (labōrā‑, timē‑)."
+                - "a‑ und e‑Konjugation: Der Stamm reicht bis zum langen Vokal (wie clāmā‑, monē‑)."
                 - "Das Tempuszeichen des Imperfekts ist ‑ba‑ (in der a‑ und e‑Konjugation)."
                 - "Die Personalendung steht ganz am Ende."
             - modus: zerlegen
@@ -156,14 +156,14 @@ blocks:
               auftrag: "Trenne Stamm, Tempuszeichen und Endung: petēbat."
               teile: [{ art: stamm, text: pet }, { art: tempus, text: ēba }, { art: endung, text: t }]
               regeln: &regeln-eba
-                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (pet‑ere → pet‑)."
+                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (wie reg‑ere → reg‑)."
                 - "Hier heißt das Tempuszeichen ‑ēba‑ – das ē gehört dazu."
                 - "Die Personalendung steht ganz am Ende."
             - modus: zerlegen
               auftrag: "Trenne Stamm, Tempuszeichen und Endung: dormiēbam."
               teile: [{ art: stamm, text: dormi }, { art: tempus, text: ēba }, { art: endung, text: m }]
               regeln:
-                - "i‑Konjugation: Der Stamm reicht bis zum i (dormī‑re → dormi‑)."
+                - "i‑Konjugation: Der Stamm reicht bis zum i (wie audī‑re → audi‑)."
                 - "Hier heißt das Tempuszeichen ‑ēba‑ – das ē gehört dazu."
                 - "Die 1. Person Singular endet im Imperfekt auf ‑m."
         examples:
@@ -206,7 +206,7 @@ blocks:
             target: poterat
             mistakes:
               - answer: possēbat
-                message: "posse bildet das Imperfekt aus pot- und erat: pot-erat."
+                message: "posse bildet das Imperfekt aus pot- und den Imperfektformen von esse."
           - cue: "petere · 1. Person Plural"
             target: petēbāmus
             mistakes:
@@ -220,17 +220,17 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: (Einst|Früher) war ich (ein |)Seemann.
+          - source: (Einst|Früher) war ich (ein |)(Seemann|Matrose).
             target: Ōlim nauta eram.
             mistakes:
               - answer: Einst bin ich Seemann.
-                message: "eram ist Imperfekt: ich war."
+                message: "eram ist Imperfekt, also Vergangenheit."
             examples: { accepted: [Früher war ich ein Seemann], rejected: [Einst war er Seemann.] }
-          - source: (Wir segelten oft|Oft segelten wir).
+          - source: (Wir segelten oft|Oft segelten wir|Wir sind oft gesegelt|Oft sind wir gesegelt).
             target: Saepe nāvigābāmus.
             mistakes:
               - answer: Wir segeln oft.
-                message: "Das -bā- zeigt das Imperfekt: wir segelten."
+                message: "Das -bā- zeigt das Imperfekt, also Vergangenheit."
             examples: { accepted: [oft segelten wir], rejected: [Ihr segeltet oft.] }
 
       - type: text

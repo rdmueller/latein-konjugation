@@ -59,7 +59,7 @@ blocks:
     title: Wörter für die Übungen
     blocks:
       - type: text
-        text: Sprich tempestās wie „tempestas“ mit langem a am Ende, appāruit wie „appa-ruit“.
+        text: Sprich tempestās wie „tempestas“ mit langem a am Ende, appāruit wie „ap-pā-ru-it“ mit langem a.
       - type: vocabulary
         caption: Neue Wörter
         languages: { source: de, target: la }
@@ -72,6 +72,7 @@ blocks:
           - target: tempestās
             source: der Sturm
             gender: f
+            forms: [tempestāte (nach dē)]
           - target: appārēre
             source: erscheinen, auftauchen
             forms: [appāreō, appāruī]
@@ -170,20 +171,20 @@ blocks:
               auftrag: "Zerlege die Form aus Satz 9 in ihre Steine: narrābat."
               teile: [{ art: stamm, text: narrā }, { art: tempus, text: ba }, { art: endung, text: t }]
               regeln:
-                - "Der Stamm reicht bis zum a (narrā‑re → narrā‑)."
+                - "Der Stamm reicht bis zum a (wie clāmā‑re → clāmā‑)."
                 - "Das Tempuszeichen ‑ba‑ zeigt das Imperfekt."
                 - "Die Personalendung steht ganz am Ende."
             - modus: zerlegen
               auftrag: "Zerlege die Form aus Satz 4 in ihre Steine: appāruit."
               teile: [{ art: perfektstamm, text: appāru }, { art: endung, text: it }]
               regeln:
-                - "Der Perfektstamm endet mit dem Perfektkennzeichen u (appāruī → appāru‑)."
+                - "Der Perfektstamm endet mit dem Perfektkennzeichen u (wie monuī → monu‑)."
                 - "Danach kommt die Perfekt-Endung: hier ‑it."
             - modus: zerlegen
               auftrag: "Zerlege die Form aus Satz 7 in ihre Steine: labōrāvērunt."
               teile: [{ art: perfektstamm, text: labōrāv }, { art: endung, text: ērunt }]
               regeln:
-                - "Der Perfektstamm endet mit dem Perfektkennzeichen v (labōrāvī → labōrāv‑)."
+                - "Der Perfektstamm endet mit dem Perfektkennzeichen v (wie clāmāvī → clāmāv‑)."
                 - "Danach kommt die Perfekt-Endung: hier ‑ērunt."
         examples:
           accepted: [{ answer: [narrā, ba, t], seed: 1 }, { answer: [appāru, it], seed: 2 }]
@@ -208,8 +209,8 @@ blocks:
             mistakes:
               - answer: clāmābat
                 message: "Das Rufen geschieht einmal und plötzlich (subitō): Das ist Handlung, also Perfekt."
-          - source: Ich sang oft.
-            target: Saepe [cantābam].
+          - source: Früher sang ich oft, immer wieder.
+            target: Ōlim saepe [cantābam].
             distractors: [[cantāvī]]
             mistakes:
               - answer: cantāvī

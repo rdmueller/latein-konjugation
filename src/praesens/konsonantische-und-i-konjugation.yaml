@@ -9,7 +9,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Auf dem Markt ist Gedränge. Der Großvater lenkt den Karren: Er „lenkt“ heißt im Lateinischen von regere.
+          Auf dem Markt ist Gedränge. Der Großvater lenkt den Karren. „Lenken“ heißt im Lateinischen regere.
           Der Stamm ist **reg-**, er endet auf einen Konsonanten. Was passiert, wenn du die Endung -t anhängst?
 
           Nach dieser Seite kannst du auch Verben wie regere, audīre und capere im Präsens bilden und bestimmen.
@@ -153,28 +153,28 @@ blocks:
               auftrag: "Trenne Stamm, Bindevokal und Endung: currunt."
               teile: [{ art: stamm, text: curr }, { art: bindevokal, text: u }, { art: endung, text: nt }]
               regeln:
-                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (curr‑ere → curr‑)."
+                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (wie reg‑ere → reg‑)."
                 - "Vor ‑nt steht der Bindevokal u."
                 - "Die Personalendung steht ganz am Ende: hier die 3. Person Plural."
             - modus: zerlegen
               auftrag: "Trenne Stamm, Bindevokal und Endung: dormiunt."
               teile: [{ art: stamm, text: dormi }, { art: bindevokal, text: u }, { art: endung, text: nt }]
               regeln:
-                - "i-Konjugation: Der Stamm reicht bis zum i (dormī‑re → dormi‑)."
+                - "i-Konjugation: Der Stamm reicht bis zum i (wie audī‑re → audi‑)."
                 - "Vor ‑nt steht auch hier der Bindevokal u."
                 - "Die Personalendung steht ganz am Ende: hier die 3. Person Plural."
             - modus: zerlegen
               auftrag: "Trenne Stamm, Bindevokal und Endung: petitis."
               teile: [{ art: stamm, text: pet }, { art: bindevokal, text: i }, { art: endung, text: tis }]
               regeln:
-                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (pet‑ere → pet‑)."
+                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (wie reg‑ere → reg‑)."
                 - "Zwischen Stamm und Endung steht der Bindevokal i."
                 - "Die Personalendung steht ganz am Ende: hier die 2. Person Plural."
             - modus: zerlegen
               auftrag: "Trenne Stamm und Endung: cupis."
               teile: [{ art: stamm, text: cupi }, { art: endung, text: s }]
               regeln:
-                - "Gemischte Konjugation: Der Stamm reicht bis zum i (cupi‑s, cupi‑ō). Ein Bindevokal steht nur vor ‑nt."
+                - "Gemischte Konjugation: Der Stamm reicht bis zum i (wie capi‑s, capi‑ō). Ein Bindevokal steht nur vor ‑nt."
                 - "Die Personalendung steht ganz am Ende: hier die 2. Person Singular."
         examples:
           accepted: [{ answer: [curr, u, nt], seed: 1 }, { answer: [dormi, u, nt], seed: 2 }]
@@ -197,7 +197,7 @@ blocks:
             target: veniunt
             mistakes:
               - answer: venint
-                message: "i-Konjugation: Vor -nt kommt der Bindevokal u: veni-u-nt."
+                message: "i-Konjugation: Vor -nt kommt der Bindevokal u."
           - cue: "fugere · 1. Person Singular"
             target: fugiō
             mistakes:
@@ -216,11 +216,11 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Lucius läuft, (der |)(Großvater|Opa) kommt.
+          - source: Lucius (läuft|rennt), (der |)(Großvater|Grossvater|Opa) kommt.
             target: Lūcius currit, avus venit.
             mistakes:
               - answer: Lucius läuft, der Großvater kommen.
-                message: "venit hat die Endung -t: 3. Person Singular, er kommt."
+                message: "venit hat die Endung -t: 3. Person Singular."
             examples: { accepted: [lucius läuft großvater kommt], rejected: [Lucius kommt, der Großvater läuft.] }
           - source: Was sucht ihr?
             target: Quid quaeritis?

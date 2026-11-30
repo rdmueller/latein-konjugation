@@ -100,7 +100,7 @@ blocks:
             source: (sich) fürchten
             forms: [timeō]
           - target: terrēre
-            source: erschrecken
+            source: (jemanden) erschrecken
             forms: [terreō]
 
   - type: section
@@ -153,13 +153,13 @@ blocks:
               auftrag: "Trenne Stamm und Personalendung: spectātis."
               teile: [{ art: stamm, text: spectā }, { art: endung, text: tis }]
               regeln: &regeln-a
-                - "a-Konjugation: Der Stamm reicht bis zum a (spectā‑re → spectā‑). Danach beginnt die Endung."
+                - "a-Konjugation: Der Stamm reicht bis zum a (wie amā‑re → amā‑). Danach beginnt die Endung."
                 - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: timent."
               teile: [{ art: stamm, text: time }, { art: endung, text: nt }]
               regeln: &regeln-e
-                - "e-Konjugation: Der Stamm reicht bis zum e (timē‑re → timē‑). Danach beginnt die Endung."
+                - "e-Konjugation: Der Stamm reicht bis zum e (wie monē‑re → monē‑). Danach beginnt die Endung."
                 - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
             - modus: zerlegen
               auftrag: "Trenne Stamm und Personalendung: habēmus."
@@ -192,7 +192,7 @@ blocks:
             target: terreō
             mistakes:
               - answer: terrō
-                message: "In der e-Konjugation bleibt das e vor -ō: terre-ō."
+                message: "In der e-Konjugation bleibt das e vor -ō erhalten."
           - cue: "narrāre · 1. Person Singular"
             target: narrō
             mistakes:
@@ -211,13 +211,13 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: Tullia erzählt, Lucius schweigt.
+          - source: Tullia erzählt(,| und) Lucius schweigt.
             target: Tullia narrat, Lūcius tacet.
             mistakes:
               - answer: Tullia erzählt, Lucius schweigen.
-                message: "tacet hat die Endung -t: 3. Person Singular, er schweigt."
+                message: "tacet hat die Endung -t: 3. Person Singular."
             examples: { accepted: [tullia erzählt lucius schweigt], rejected: [Tullia schweigt, Lucius erzählt.] }
-          - source: (Wir fürchten uns|Wir fürchten) nicht.
+          - source: (Wir fürchten uns nicht|Wir fürchten nicht|Wir haben keine Angst).
             target: Nōn timēmus.
             mistakes:
               - answer: Ihr fürchtet euch nicht.

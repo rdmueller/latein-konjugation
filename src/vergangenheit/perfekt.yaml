@@ -38,9 +38,9 @@ blocks:
           Das **Perfekt** ist eine zweite Zeit der Vergangenheit. Es hat einen eigenen Stamm, den **Perfektstamm**
           (dunkelblauer Stein mit Streifen). Er endet hier auf das **Perfektkennzeichen v oder u** (unterstrichen):
 
-          - a-Konjugation: **-āv-** (clāmāv-)
+          - a-Konjugation: meist **-āv-** (clāmāv-)
           - e-Konjugation: meist **-u-**, das ē fällt weg (monu-)
-          - i-Konjugation: **-īv-** (audīv-)
+          - i-Konjugation: meist **-īv-** (audīv-)
           - konsonantische und gemischte Konjugation: Den Perfektstamm lernst du mit: petō, petīvī; rapiō, rapuī.
 
           Danach kommen **eigene Perfekt-Endungen**. Ins Deutsche übersetzt du das Perfekt mit dem Perfekt (er hat
@@ -145,7 +145,7 @@ blocks:
               auftrag: "Trenne Perfektstamm und Endung: nāvigāvērunt."
               teile: [{ art: perfektstamm, text: nāvigāv }, { art: endung, text: ērunt }]
               regeln: &regeln-perf
-                - "Der Perfektstamm endet mit dem Perfektkennzeichen v oder u (nāvigāv‑, timu‑)."
+                - "Der Perfektstamm endet mit dem Perfektkennzeichen v oder u (wie clāmāv‑, monu‑)."
                 - "Danach kommt die Perfekt-Endung: ‑ī, ‑istī, ‑it, ‑imus, ‑istis oder ‑ērunt."
             - modus: zerlegen
               auftrag: "Trenne Perfektstamm und Endung: timuistī."
@@ -192,7 +192,7 @@ blocks:
             target: tacuī
             mistakes:
               - answer: tacēvī
-                message: "In der e-Konjugation ist das Perfektkennzeichen meist u, und das ē fällt weg: tacu-."
+                message: "In der e-Konjugation ist das Perfektkennzeichen meist u, und das ē fällt weg."
           - cue: "dormīre · 2. Person Singular"
             target: dormīvistī
             mistakes:
@@ -211,7 +211,7 @@ blocks:
         direction: to-source
         form: { punctuation: ok, case: ok }
         items:
-          - source: (Der |)(Großvater|Opa) (schwieg nicht|hat nicht geschwiegen).
+          - source: (Der |)(Großvater|Grossvater|Opa) (schwieg nicht|hat nicht geschwiegen).
             target: Avus nōn tacuit.
             mistakes:
               - answer: Der Großvater schweigt nicht.
@@ -221,7 +221,7 @@ blocks:
             target: Tullia et Lūcius dormīvērunt.
             mistakes:
               - answer: Tullia und Lucius schlafen.
-                message: "dormīv- ist der Perfektstamm: Sie haben geschlafen."
+                message: "dormīv- ist der Perfektstamm: Vergangenheit."
             examples: { accepted: [tullia und lucius haben geschlafen], rejected: [Tullia und Lucius schlief.] }
 
       - type: text

@@ -197,6 +197,7 @@ Component `Baukasten` (`src/components/Baukasten.vue`, logic `Baukasten.ts`):
 | terreō | terrēre | erschrecken | e | terruī |
 | dēbeō | dēbēre | müssen | e | dēbuī |
 | doceō | docēre | lehren | e | docuī |
+| appāreō | appārēre | erscheinen, auftauchen | e | appāruī |
 | videō | vidēre | sehen | e | (vīdī, not in ch. 2) |
 | rīdeō | rīdēre | lachen | e | (rīsī, not in ch. 2) |
 | respondeō | respondēre | antworten | e | (respondī, not in ch. 2) |

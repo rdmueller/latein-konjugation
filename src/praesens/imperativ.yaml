@@ -35,10 +35,11 @@ blocks:
       - type: text
         text: |
           Die **Befehlsform (Imperativ)** an **eine** Person ist der reine Stamm: amā! (Liebe!), monē! (Mahne!),
-          audī! (Höre!). Bei Stämmen auf Konsonant kommt der Bindevokal **e** dazu: reg-e! (Lenke!).
+          audī! (Höre!). Bei Stämmen auf Konsonant und in der gemischten Konjugation kommt der Bindevokal **e** dazu: reg-e!
+          (Lenke!), cap-e! (Fang!).
 
           An **mehrere** Personen hängst du **-te** an: amā-te, monē-te, audī-te. Nach einem Konsonanten steht der
-          Bindevokal **i**: reg-i-te.
+          Bindevokal **i**: reg-i-te, cap-i-te.
       - type: figure
         image: images/baukasten-imperativ.svg
         alt: "Vier Zeilen: amā neben amā und te; monē neben monē und te; reg und e neben reg, i und te; audī neben audī und te."
@@ -145,7 +146,7 @@ blocks:
               teile: [{ art: stamm, text: leg }, { art: bindevokal, text: i }, { art: endung, text: te }]
               wahl: [[curr, leg], [e, i, u], [tis, te]]
               regeln: &regeln-imp
-                - "Der Stamm zeigt, was getan werden soll: leg‑ lesen, curr‑ laufen."
+                - "Der Stamm zeigt, was getan werden soll. Schau in die Wörterliste: Welches Verb passt zum Auftrag?"
                 - "Im Plural steht nach einem Konsonanten der Bindevokal i: reg‑i‑te."
                 - "Der Befehl an mehrere endet auf ‑te; ‑tis ist die Aussage „ihr …“."
             - modus: bauen
@@ -158,7 +159,7 @@ blocks:
               teile: [{ art: stamm, text: dormī }, { art: endung, text: te }]
               wahl: [[dormī, cantā], [tis, te]]
               regeln:
-                - "Der Stamm zeigt, was getan werden soll: dormī‑ schlafen, cantā‑ singen."
+                - "Der Stamm zeigt, was getan werden soll. Schau in die Wörterliste: Welches Verb passt zum Auftrag?"
                 - "Der Befehl an mehrere endet auf ‑te; ‑tis ist die Aussage „ihr …“."
         examples:
           accepted: [{ answer: [leg, i, te], seed: 1 }, { answer: [curr, i, te], seed: 2 }]
@@ -191,7 +192,7 @@ blocks:
             target: legite
             mistakes:
               - answer: legete
-                message: "Im Plural steht nach einem Konsonanten der Bindevokal i: leg-i-te."
+                message: "Im Plural steht nach einem Konsonanten der Bindevokal i."
 
   - type: section
     id: rueckblick
