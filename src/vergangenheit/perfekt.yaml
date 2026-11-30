@@ -1,0 +1,229 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Perfekt: Perfektstamm mit v oder u"
+description: Das Perfekt mit v- und u-Kennzeichen erkennen und bilden, die Perfekt-Endungen kennen, dazu fuī und potuī.
+competencies: [perfekt-v-und-u, esse-und-posse]
+blocks:
+  - type: section
+    id: einstieg
+    title: Plötzlich ein Sturm
+    blocks:
+      - type: text
+        text: |
+          Der Großvater erzählt weiter: „Subitō clāmāvimus.“ – „Plötzlich riefen wir.“ Jetzt
+          passiert etwas, und dafür nimmt er eine andere Zeit.
+
+          Nach dieser Seite kannst du das Perfekt mit v oder u erkennen und bilden. Du brauchst dafür die Stämme und
+          die Personalendungen.
+      - type: single-choice
+        id: neu-in-clamavit
+        text: "clāmat heißt „er ruft“, clāmāvit „er hat gerufen“. Welcher Buchstabe ist neu?"
+        options:
+          - text: das v
+            correct: true
+            info: Das v zeigt das Perfekt. Es heißt Perfektkennzeichen.
+          - text: das t
+            correct: false
+            info: Das t steht in beiden Formen. Es zeigt die 3. Person Singular.
+          - text: das a
+            correct: false
+            info: Das a gehört zum Stamm clāmā-. Es steht in beiden Formen.
+        explanation: "Im Perfekt wird der Stamm länger: clāmā- wird zu clāmāv-."
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – Perfektstamm und Perfekt-Endung
+    blocks:
+      - type: text
+        text: |
+          Das **Perfekt** ist eine zweite Zeit der Vergangenheit. Es hat einen eigenen Stamm, den **Perfektstamm**
+          (dunkelblauer Stein mit Streifen). Er endet hier auf das **Perfektkennzeichen v oder u** (unterstrichen):
+
+          - a-Konjugation: meist **-āv-** (clāmāv-)
+          - e-Konjugation: meist **-u-**, das ē fällt weg (monu-)
+          - i-Konjugation: meist **-īv-** (audīv-)
+          - konsonantische und gemischte Konjugation: Den Perfektstamm lernst du mit: petō, petīvī (aufsuchen); rapiō, rapuī (rauben).
+
+          Danach kommen eigene Personalendungen des Perfekts, die **Perfekt-Endungen** (lila Steine). Ins Deutsche übersetzt du das Perfekt mit dem Perfekt (er hat
+          gerufen) oder dem Präteritum (er rief); das hängt vom Zusammenhang ab.
+      - type: figure
+        image: images/baukasten-perfekt.svg
+        alt: "Drei Zeilen aus gestreiftem Perfektstamm und Endung: clāmāv und ī neben clāmāv und imus; monu und it neben monu und ērunt; audīv und istī neben audīv und istis. v und u sind unterstrichen."
+        caption: Der gestreifte Perfektstamm endet auf v oder u; dahinter steht eine Perfekt-Endung.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Die Perfekt-Endungen
+        header: [Singular, Plural]
+        rows:
+          - ["-ī (ich)", "-imus (wir)"]
+          - ["-istī (du)", "-istis (ihr)"]
+          - ["-it (er, sie, es)", "-ērunt (sie)"]
+      - type: table
+        caption: Perfekt von esse und posse
+        header: [esse, posse]
+        rows:
+          - ["fuī – ich bin gewesen", "potuī – ich habe gekonnt"]
+          - ["fuistī – du bist gewesen", "potuistī – du hast gekonnt"]
+          - ["fuit – er, sie, es ist gewesen", "potuit – er, sie, es hat gekonnt"]
+          - ["fuimus – wir sind gewesen", "potuimus – wir haben gekonnt"]
+          - ["fuistis – ihr seid gewesen", "potuistis – ihr habt gekonnt"]
+          - ["fuērunt – sie sind gewesen", "potuērunt – sie haben gekonnt"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              -it gibt es auch im Präsens: audit (er hört). Erst der Perfektstamm zeigt das Perfekt: audīvit (er hat
+              gehört). esse hat den Perfektstamm fu-, posse potu-.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Hinter jedem Verb steht jetzt auch die 1. Person Singular Perfekt. Sprich das v wie w.
+      - type: vocabulary
+        caption: Verben mit Perfekt
+        languages: { source: de, target: la }
+        entries:
+          - target: labōrāre
+            source: arbeiten
+            forms: [labōrō, labōrāvī]
+          - target: nāvigāre
+            source: segeln
+            forms: [nāvigō, nāvigāvī]
+          - target: timēre
+            source: (sich) fürchten
+            forms: [timeō, timuī]
+          - target: tacēre
+            source: schweigen
+            forms: [taceō, tacuī]
+          - target: dormīre
+            source: schlafen
+            forms: [dormiō, dormīvī]
+          - target: petere
+            source: aufsuchen, erstreben
+            forms: [petō, petīvī]
+          - target: rapere
+            source: rauben, packen
+            forms: [rapiō, rapuī]
+          - target: subitō
+            source: plötzlich
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: perfekt-endungen
+        text: Welche Person steckt in der Perfektform? Ordne zu.
+        pairs:
+          - { left: dormīvistī, right: 2. Person Singular (du) }
+          - { left: dormīvērunt, right: 3. Person Plural (sie) }
+          - { left: dormīvī, right: 1. Person Singular (ich) }
+          - { left: dormīvistis, right: 2. Person Plural (ihr) }
+          - { left: dormīvimus, right: 1. Person Plural (wir) }
+        explanation: "Die Perfekt-Endungen: -ī, -istī, -it, -imus, -istis, -ērunt."
+
+      - type: true-false
+        id: navigavmus
+        text: "„Wir haben gesegelt“ heißt nāvigāvmus."
+        answer: false
+        hint: Hat das Perfekt dieselben Endungen wie das Präsens?
+        explanation: "Das Perfekt hat eigene Endungen: nāvigāv-imus."
+
+      - type: vue-component
+        id: perfekt-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: nāvigāvērunt."
+              teile: [{ art: perfektstamm, text: nāvigāv }, { art: endung, text: ērunt }]
+              regeln: &regeln-perf
+                - "Der Perfektstamm endet mit dem Perfektkennzeichen v oder u (wie clāmāv‑, monu‑)."
+                - "Danach kommt die Perfekt-Endung: ‑ī, ‑istī, ‑it, ‑imus, ‑istis oder ‑ērunt."
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: timuistī."
+              teile: [{ art: perfektstamm, text: timu }, { art: endung, text: istī }]
+              regeln: *regeln-perf
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: petīvit."
+              teile: [{ art: perfektstamm, text: petīv }, { art: endung, text: it }]
+              regeln: *regeln-perf
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm und Endung: rapuimus."
+              teile: [{ art: perfektstamm, text: rapu }, { art: endung, text: imus }]
+              regeln: *regeln-perf
+        examples:
+          accepted: [{ answer: [nāvigāv, ērunt], seed: 1 }, { answer: [timu, istī], seed: 2 }]
+          rejected: [{ answer: [nāvigā, vērunt], seed: 1 }, { answer: [tim, uistī], seed: 2 }]
+
+      - type: language-task
+        id: esse-perfekt
+        task: Ergänze das Perfekt von esse. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: esse im Perfekt
+          header: [Singular, Plural]
+          rows:
+            - [fuī, "[fuimus]"]
+            - ["[fuistī]", fuistis]
+            - ["[fuit]", "[fuērunt]"]
+
+      - type: language-task
+        id: perfekt-bilden
+        task: Bilde die Form im Perfekt. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "labōrāre · 3. Person Plural"
+            target: labōrāvērunt
+            mistakes:
+              - answer: labōrāvunt
+                message: "Das Perfekt hat eigene Endungen: Die 3. Person Plural endet auf -ērunt."
+          - cue: "tacēre · 1. Person Singular"
+            target: tacuī
+            mistakes:
+              - answer: tacēvī
+                message: "In der e-Konjugation ist das Perfektkennzeichen meist u, und das ē fällt weg."
+          - cue: "dormīre · 2. Person Singular"
+            target: dormīvistī
+            mistakes:
+              - answer: dormīvis
+                message: "Die 2. Person Singular endet im Perfekt auf -istī."
+          - cue: "posse · 3. Person Singular"
+            target: potuit
+            mistakes:
+              - answer: potest
+                message: "Das ist Präsens. Der Perfektstamm von posse ist potu-."
+
+      - type: language-task
+        id: perfekt-uebersetzen
+        task: Was geschah? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: (Der |)(Großvater|Grossvater|Opa) (schwieg nicht|hat nicht geschwiegen).
+            target: Avus nōn tacuit.
+            mistakes:
+              - answer: Der Großvater schweigt nicht.
+                message: "tacuit hat den Perfektstamm tacu-: Vergangenheit."
+            examples: { accepted: [Der Großvater hat nicht geschwiegen], rejected: [Der Großvater schwieg.] }
+          - source: Tullia und Lucius (schliefen|haben geschlafen).
+            target: Tullia et Lūcius dormīvērunt.
+            mistakes:
+              - answer: Tullia und Lucius schlafen.
+                message: "dormīv- ist der Perfektstamm: Vergangenheit."
+            examples: { accepted: [tullia und lucius haben geschlafen], rejected: [Tullia und Lucius schlief.] }
+
+      - type: text
+        text: Als Nächstes baust du mit dem Perfektstamm auch eine Grundform – den Infinitiv Perfekt.

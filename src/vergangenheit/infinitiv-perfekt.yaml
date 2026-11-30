@@ -1,0 +1,190 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Der Infinitiv Perfekt
+description: Den Infinitiv Perfekt Aktiv wie vocāvisse bilden und erkennen.
+competencies: [infinitiv-perfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Lucius schreibt mit
+    blocks:
+      - type: text
+        text: |
+          Lucius schreibt in sein Heft, was der Großvater auf dem Meer alles erlebt hat. Neben nāvigāre (segeln)
+          schreibt er ein neues Wort: nāvigāvisse.
+
+          Nach dieser Seite kannst du den Infinitiv Perfekt bilden und erkennen. Du brauchst dafür den Infinitiv
+          Präsens und den Perfektstamm.
+      - type: single-choice
+        id: navigavisse
+        text: "nāvigāre heißt „segeln“. Was heißt dann nāvigāvisse?"
+        options:
+          - text: gesegelt haben
+            correct: true
+            info: "nāvigāv- ist der Perfektstamm. Mit -isse wird daraus eine Grundform der Vergangenheit."
+          - text: segeln
+            correct: false
+            info: Segeln heißt nāvigāre, der Infinitiv Präsens.
+          - text: er hat gesegelt
+            correct: false
+            info: "Das wäre nāvigāvit mit der Personalendung -it. nāvigāvisse zeigt keine Person."
+        explanation: Am Perfektstamm erkennst du die Vergangenheit, an -isse die Grundform.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – Perfektstamm und -isse
+    blocks:
+      - type: text
+        text: |
+          Der **Infinitiv Perfekt** ist eine Grundform wie vocāre, aber für etwas Abgeschlossenes. Du baust ihn aus
+          dem gestreiften **Perfektstamm** und der Infinitivendung **-isse** (pinker Stein mit Spitze). Im Deutschen
+          sagst du dazu „… haben“ oder „… sein“: gerufen haben, gewesen sein.
+
+          Wie jede Grundform zeigt er keine Person. Wofür man ihn in Sätzen braucht, lernst du später.
+      - type: figure
+        image: images/baukasten-infinitiv-perfekt.svg
+        alt: "Zwei Zeilen: clāmāv und isse neben monu und isse; audīv und isse neben fu und isse."
+        caption: Gestreifter Perfektstamm plus pinkes -isse ergibt den Infinitiv Perfekt.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Infinitiv Präsens und Infinitiv Perfekt
+        header: [Infinitiv Präsens, Infinitiv Perfekt]
+        rows:
+          - ["clāmāre – rufen", "clāmāvisse – gerufen haben"]
+          - ["monēre – mahnen", "monuisse – gemahnt haben"]
+          - ["audīre – hören", "audīvisse – gehört haben"]
+          - ["esse – sein", "fuisse – gewesen sein"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: "-isse hängt immer am ganzen Perfektstamm: monu-isse, nicht mon-isse."
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Bei jedem Verb steht die 1. Person Singular Perfekt. Daraus nimmst du den Perfektstamm.
+      - type: vocabulary
+        caption: Verben mit Perfekt
+        languages: { source: de, target: la }
+        entries:
+          - target: nāvigāre
+            source: segeln
+            forms: [nāvigō, nāvigāvī]
+          - target: labōrāre
+            source: arbeiten
+            forms: [labōrō, labōrāvī]
+          - target: servāre
+            source: retten
+            forms: [servō, servāvī]
+          - target: timēre
+            source: (sich) fürchten
+            forms: [timeō, timuī]
+          - target: tacēre
+            source: schweigen
+            forms: [taceō, tacuī]
+          - target: terrēre
+            source: (jemanden) erschrecken
+            forms: [terreō, terruī]
+          - target: dormīre
+            source: schlafen
+            forms: [dormiō, dormīvī]
+          - target: rapere
+            source: rauben, packen
+            forms: [rapiō, rapuī]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: infinitive-zuordnen
+        text: Was heißt die Grundform? Ordne zu.
+        pairs:
+          - { left: timuisse, right: sich gefürchtet haben }
+          - { left: nāvigāre, right: segeln }
+          - { left: fuisse, right: gewesen sein }
+          - { left: timēre, right: sich fürchten }
+          - { left: nāvigāvisse, right: gesegelt haben }
+        explanation: "Mit Perfektstamm und -isse ist es der Infinitiv Perfekt, mit -re der Infinitiv Präsens."
+
+      - type: single-choice
+        id: welche-ist-inf-perf
+        text: Welche Form ist ein Infinitiv Perfekt?
+        options:
+          - text: terruit
+            correct: false
+            info: "terruit hat die Endung -it: 3. Person Singular Perfekt, er hat erschreckt."
+          - text: terrēre
+            correct: false
+            info: terrēre ist der Infinitiv Präsens, erschrecken.
+          - text: terruisse
+            correct: true
+            info: "terru- ist der Perfektstamm, -isse die Infinitivendung: erschreckt haben."
+        explanation: Den Infinitiv Perfekt erkennst du an Perfektstamm und -isse.
+
+      - type: true-false
+        id: dormivisse-person
+        text: dormīvisse zeigt, wer geschlafen hat.
+        answer: false
+        hint: Hat dormīvisse eine Personalendung?
+        explanation: "dormīvisse ist eine Grundform: geschlafen haben. Wer geschlafen hat, sagt erst ein anderes Wort im Satz."
+
+      - type: vue-component
+        id: inf-perf-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue den Infinitiv Perfekt von labōrāre: gearbeitet haben."
+              teile: [{ art: perfektstamm, text: labōrāv }, { art: infinitiv, text: isse }]
+              wahl: [[labōrā, labōrāv], [re, isse]]
+              regeln: &regeln-infperf
+                - "Nimm den ganzen Perfektstamm mit v oder u (aus der 1. Person Singular Perfekt ohne ‑ī)."
+                - "Der Infinitiv Perfekt endet auf ‑isse; ‑re ist der Infinitiv Präsens."
+            - modus: bauen
+              auftrag: "Baue den Infinitiv Perfekt von tacēre: geschwiegen haben."
+              teile: [{ art: perfektstamm, text: tacu }, { art: infinitiv, text: isse }]
+              wahl: [[tacu, tacē], [isse, re]]
+              regeln: *regeln-infperf
+            - modus: bauen
+              auftrag: "Baue den Infinitiv Perfekt von esse: gewesen sein."
+              teile: [{ art: perfektstamm, text: fu }, { art: infinitiv, text: isse }]
+              wahl: [[es, fu], [re, isse]]
+              regeln:
+                - "Nimm den Perfektstamm aus der 1. Person Singular Perfekt ohne ‑ī."
+                - "Der Infinitiv Perfekt endet auf ‑isse."
+        examples:
+          accepted: [{ answer: [labōrāv, isse], seed: 1 }, { answer: [tacu, isse], seed: 2 }]
+          rejected: [{ answer: [labōrā, re], seed: 1 }, { answer: [tacē, isse], seed: 2 }]
+
+      - type: language-task
+        id: inf-perf-bilden
+        task: Bilde den Infinitiv Perfekt. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "servāre (servāvī)"
+            target: servāvisse
+            mistakes:
+              - answer: servāre
+                message: "Das ist der Infinitiv Präsens. Der Infinitiv Perfekt endet auf -isse."
+          - cue: "rapere (rapuī)"
+            target: rapuisse
+            mistakes:
+              - answer: rapisse
+                message: "-isse hängt am ganzen Perfektstamm (wie monu-isse)."
+          - cue: "posse (potuī)"
+            target: potuisse
+            mistakes:
+              - answer: posse
+                message: "Das ist der Infinitiv Präsens. Nimm den Perfektstamm potu- und -isse."
+
+      - type: text
+        text: Als Nächstes erzählt der Großvater die ganze Geschichte – mit Imperfekt und Perfekt.

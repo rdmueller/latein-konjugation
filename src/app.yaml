@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+# A unit app across the strands formenlehre and satzlehre of the subject latein (explainerFocus: competency).
+subject: latein
+title: Der Konjugationsbaukasten
+intro: >-
+  Eine lateinische Verbform ist gebaut wie aus Bausteinen: Stamm, Tempuszeichen und Personalendung. Hier lernst du,
+  Verbformen im Aktiv zu bauen, zu bestimmen und in einer Erzählung zu deuten.
+languages: [de]
+chapters: [praesens, vergangenheit]

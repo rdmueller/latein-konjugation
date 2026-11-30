@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Die Grundform: Infinitiv Präsens"
+description: Den Infinitiv Präsens Aktiv bilden und erkennen und ihn zusammen mit posse oder dēbēre übersetzen.
+competencies: [infinitiv-praesens]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was die Kinder schon können
+    blocks:
+      - type: text
+        text: |
+          Lucius prahlt: „Currere possum!“ – „Ich kann laufen!“ Zwei Verben stehen da: eines mit Endung, eines in der
+          Grundform.
+
+          Nach dieser Seite kannst du die Grundform (Infinitiv) jedes Verbs bilden und Sätze mit posse (können) und
+          dēbēre (müssen) übersetzen. Du brauchst dafür die Konjugationsgruppen der Seiten davor.
+      - type: single-choice
+        id: wer-kann
+        text: "„Currere possum.“ Welches Wort zeigt, wer etwas kann?"
+        options:
+          - text: currere
+            correct: false
+            info: currere ist die Grundform. Sie hat keine Personalendung und sagt nicht, wer läuft.
+          - text: possum
+            correct: true
+            info: possum hat die Endung -m der 1. Person Singular. Es zeigt, wer kann – ich.
+        explanation: Nur das konjugierte Verb zeigt Person und Zahl. Die Grundform bleibt immer gleich.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – Stamm und Infinitivendung
+    blocks:
+      - type: text
+        text: |
+          Die **Grundform (Infinitiv)** hat statt der Personalendung eine **Infinitivendung** (pinker Stein mit
+          Spitze): **-re**. Bei Stämmen auf Konsonant und in der gemischten Konjugation steht der Bindevokal **e**
+          (kurz) dazwischen: reg-e-re, cap-e-re (das i von capi- fällt vor e weg). esse und posse enden auf **-se**.
+
+          Der Infinitiv zeigt keine Person. Darum steht er oft neben einem konjugierten Verb: **Avus audīre nōn
+          potest.** – Der Großvater kann nicht hören. Im Deutschen steht der Infinitiv dann am Satzende.
+      - type: figure
+        image: images/baukasten-infinitiv.svg
+        alt: "Sechs Grundformen aus Steinen: vocā und re, monē und re, reg und e und re, audī und re, cap und e und re, es und se."
+        caption: Der pinke Stein zeigt die Grundform. Der graue Bindevokal e steht nur nach einem Konsonanten.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Grundform und 1. Person Singular
+        header: [Grundform, 1. Person Singular]
+        rows:
+          - ["vocāre – rufen", "vocō – ich rufe"]
+          - ["regere – lenken", "regō – ich lenke"]
+          - ["audīre – hören", "audiō – ich höre"]
+          - ["posse – können", "possum – ich kann"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Neben possum oder dēbeō steht die Grundform, nicht noch einmal eine Personalform: possum cantāre, nicht
+              possum cantō.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Sprich dēbēre mit zwei langen e, scrībere mit langem i.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: dēbēre
+            source: müssen
+            forms: [dēbeō]
+          - target: scrībere
+            source: schreiben
+            forms: [scrībō]
+          - target: legere
+            source: lesen
+            forms: [legō]
+          - target: iam
+            source: schon
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: infinitiv-erkennen
+        text: Welche Form ist eine Grundform (Infinitiv)?
+        options:
+          - text: legunt
+            correct: false
+            info: "legunt hat die Endung -nt: 3. Person Plural, sie lesen."
+          - text: legit
+            correct: false
+            info: "legit hat die Endung -t: 3. Person Singular, er liest."
+          - text: legere
+            correct: true
+            info: "legere endet auf -re: Stamm leg-, Bindevokal e, Infinitivendung -re."
+        explanation: Die Grundform erkennst du an der Infinitivendung -re (bei esse und posse -se).
+
+      - type: true-false
+        id: infinitiv-person
+        text: "In „Tullia scrībere potest“ zeigt scrībere, wer schreibt."
+        answer: false
+        hint: Welches der beiden Verben hat eine Personalendung?
+        explanation: "scrībere ist die Grundform und zeigt keine Person. potest (-t) zeigt: Tullia kann."
+
+      - type: vue-component
+        id: grundform-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue die Grundform von scrībō (ich schreibe)."
+              teile: [{ art: stamm, text: scrīb }, { art: bindevokal, text: e }, { art: infinitiv, text: re }]
+              wahl: [[scrīb, scrībi], [i, e, u], [se, re]]
+              regeln: &regeln-inf
+                - "Bei scrībō und legō ist der Stamm die 1. Person Singular ohne ‑ō."
+                - "Nach einem Konsonanten steht in der Grundform der Bindevokal e (kurz)."
+                - "Die Infinitivendung ist ‑re; nur esse und posse haben ‑se."
+            - modus: bauen
+              auftrag: "Baue die Grundform von dēbeō (ich muss)."
+              teile: [{ art: stamm, text: dēbē }, { art: infinitiv, text: re }]
+              wahl: [[dēbē, dēb], [se, re]]
+              regeln:
+                - "dēbeō gehört zur e‑Konjugation: Der Stamm endet auf langes ē."
+                - "Die Infinitivendung ist ‑re; nur esse und posse haben ‑se."
+            - modus: bauen
+              auftrag: "Baue die Grundform von legō (ich lese)."
+              teile: [{ art: stamm, text: leg }, { art: bindevokal, text: e }, { art: infinitiv, text: re }]
+              wahl: [[legi, leg], [e, u, i], [re, se]]
+              regeln: *regeln-inf
+        examples:
+          accepted: [{ answer: [scrīb, e, re], seed: 1 }, { answer: [dēbē, re], seed: 2 }]
+          rejected: [{ answer: [scrīb, i, re], seed: 1 }, { answer: [dēb, re], seed: 2 }]
+
+      - type: language-task
+        id: grundform-bilden
+        task: Schreib die Grundform. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "dormiō (ich schlafe)"
+            target: dormīre
+            mistakes:
+              - answer: dormere
+                message: "dormiō gehört zur i-Konjugation: Grundform auf -īre."
+          - cue: "taceō (ich schweige)"
+            target: tacēre
+            mistakes:
+              - answer: tacāre
+                message: "taceō hat ein e vor dem -ō: e-Konjugation, Grundform auf -ēre."
+          - cue: "fugiō (ich fliehe)"
+            target: fugere
+            mistakes:
+              - answer: fugīre
+                message: "fugere gehört zur gemischten Konjugation: Die Grundform geht wie bei der konsonantischen, mit kurzem e."
+          - cue: "currō (ich laufe)"
+            target: currere
+            mistakes:
+              - answer: currāre
+                message: "currō ist konsonantisch: Stamm curr-, Bindevokal e, -re."
+
+      - type: language-task
+        id: posse-debere
+        task: Wähle die passende Form.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Lucius kann schon lesen.
+            target: Lūcius iam [legere] potest.
+            distractors: [[legit, legunt]]
+            mistakes:
+              - answer: legit
+                message: "Neben potest steht die Grundform. Wer handelt, zeigt schon potest."
+              - answer: legunt
+                message: "Neben potest steht die Grundform, keine Personalform."
+          - source: Wir müssen schreiben.
+            target: Scrībere [dēbēmus].
+            distractors: [[dēbēre, dēbētis]]
+            mistakes:
+              - answer: dēbēre
+                message: "Eines der Verben braucht eine Personalendung: Wer muss? Wir."
+              - answer: dēbētis
+                message: "-tis zeigt die 2. Person Plural. Gesucht ist die 1. Person Plural."
+
+      - type: language-task
+        id: infinitiv-uebersetzen
+        task: Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Lucius kann nicht schlafen.
+            target: Lūcius dormīre nōn potest.
+            mistakes:
+              - answer: Lucius schläft nicht.
+                message: "potest heißt „er kann“; dormīre ist die Grundform, die dazugehört."
+            examples: { accepted: [lucius kann nicht schlafen], rejected: [Lucius muss nicht schlafen.] }
+          - source: Ihr müsst lesen.
+            target: Legere dēbētis.
+            mistakes:
+              - answer: Ihr könnt lesen.
+                message: "dēbēre heißt müssen, posse heißt können."
+            examples: { accepted: [ihr müsst lesen], rejected: [Wir müssen lesen.] }
+
+      - type: text
+        text: "Als Nächstes lernst du die Befehlsform (Imperativ): Wie sagt der Großvater „Komm!“?"

@@ -1,0 +1,234 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Präsens: konsonantische, i- und gemischte Konjugation"
+description: Verben der konsonantischen, der i- und der gemischten Konjugation im Präsens bilden und bestimmen – mit dem Bindevokal.
+competencies: [praesens-konsonantische-und-i-konjugation]
+blocks:
+  - type: section
+    id: einstieg
+    title: Reg und t – das geht nicht
+    blocks:
+      - type: text
+        text: |
+          Auf dem Markt ist Gedränge. Der Großvater lenkt den Karren. „Lenken“ heißt im Lateinischen regere.
+          Der Stamm ist **reg-**, er endet auf einen Konsonanten. Was passiert, wenn du die Endung -t anhängst?
+
+          Nach dieser Seite kannst du auch Verben wie regere, audīre und capere im Präsens bilden und bestimmen.
+      - type: single-choice
+        id: reg-t
+        text: "Probier es aus: Wie könnte „er lenkt“ heißen?"
+        options:
+          - text: regt
+            correct: false
+            info: reg und t direkt hintereinander kann man kaum sprechen. Es fehlt etwas dazwischen.
+          - text: regat
+            correct: false
+            info: Ein a gehört zur a-Konjugation (amat). regere hat aber keinen Stamm auf a.
+          - text: regit
+            correct: true
+            info: Zwischen Stamm und Endung steht ein i. Es verbindet die beiden.
+        explanation: "Ein Vokal zwischen Stamm und Endung hilft beim Sprechen: reg-i-t."
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – der Bindevokal kommt dazu
+    blocks:
+      - type: text
+        text: |
+          Der kleine graue Stein heißt **Bindevokal**. Er steht zwischen einem Stamm auf Konsonant und der Endung:
+          meist **i** (reg-i-s, reg-i-t), vor -nt aber **u** (reg-u-nt). Vor -ō steht keiner: reg-ō.
+
+          - **Konsonantische Konjugation**: Stamm auf Konsonant, Grundform auf kurzes -ere (regere).
+          - **i-Konjugation**: Stamm auf ī (audī-re). Vor -nt kommt der Bindevokal u: audi-u-nt.
+          - **Gemischte Konjugation**: eine eigene Gruppe. Ihr Stamm endet auf ein kurzes i (capi-), das vor e
+            wegfällt: Die Grundform cap-e-re sieht aus wie regere, aber capiō und capiunt gehen wie audīre.
+      - type: figure
+        image: images/baukasten-kons-i.svg
+        alt: "Drei Zeilen: reg, i, t neben reg, u, nt; audi, t neben audi, u, nt; capi, t neben capi, u, nt."
+        caption: Der graue Bindevokal steht nur, wo der Stamm allein nicht an die Endung passt.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Singular
+        header: ["regere (lenken)", "audīre (hören)"]
+        rows:
+          - [regō, audiō]
+          - [regis, audīs]
+          - [regit, audit]
+      - type: table
+        caption: Plural
+        header: ["regere (lenken)", "audīre (hören)"]
+        rows:
+          - [regimus, audīmus]
+          - [regitis, audītis]
+          - [regunt, audiunt]
+      - type: table
+        caption: "Gemischte Konjugation: capere (fangen)"
+        header: [Singular, Plural]
+        rows:
+          - [capiō, capimus]
+          - [capis, capitis]
+          - [capit, capiunt]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Die Gruppe erkennst du an Grundform und 1. Person Singular zusammen:
+              -ere und -ō: konsonantisch (regere, regō) · -īre und -iō: i-Konjugation (audīre, audiō) · -ere und
+              -iō: gemischt (capere, capiō).
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Sprich quaerere wie „kwairere“, cupere wie „kupere“.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: quaerere
+            source: suchen
+            forms: [quaerō]
+          - target: currere
+            source: laufen
+            forms: [currō]
+          - target: petere
+            source: aufsuchen, erstreben
+            forms: [petō]
+          - target: dormīre
+            source: schlafen
+            forms: [dormiō]
+          - target: venīre
+            source: kommen
+            forms: [veniō]
+          - target: cupere
+            source: wünschen
+            forms: [cupiō]
+          - target: fugere
+            source: fliehen
+            forms: [fugiō]
+          - target: quid
+            source: was
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: gruppe-zuordnen
+        text: Zu welcher Gruppe gehört das Verb? Ordne zu.
+        pairs:
+          - { left: "quaerere, quaerō", right: konsonantische Konjugation }
+          - { left: "portāre, portō", right: a-Konjugation }
+          - { left: "fugere, fugiō", right: gemischte Konjugation }
+          - { left: "dormīre, dormiō", right: i-Konjugation }
+          - { left: "tacēre, taceō", right: e-Konjugation }
+        explanation: Schau auf Grundform und 1. Person Singular zusammen. Nur so trennst du konsonantisch und gemischt.
+
+      - type: generated
+        id: gruppe-erkennen
+        given:
+          v: { pick: 1, from: { data: verben } }
+        task:
+          text: "Zu welcher Gruppe gehört {{v.inf}}, {{v.sg1}} ({{v.bedeutung}})?"
+        answer:
+          value: v.klasse
+          compare:
+            choice: [a-Konjugation, e-Konjugation, konsonantische Konjugation, i-Konjugation, gemischte Konjugation]
+        hint: "Nimm -re von der Grundform weg und schau auf die 1. Person Singular."
+        steps:
+          - "{{v.inf}}, {{v.sg1}}: {{v.grund}}. Also {{answer}}."
+
+      - type: vue-component
+        id: bindevokal-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Bindevokal und Endung: currunt."
+              teile: [{ art: stamm, text: curr }, { art: bindevokal, text: u }, { art: endung, text: nt }]
+              regeln:
+                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (wie reg‑ere → reg‑)."
+                - "Vor ‑nt steht der Bindevokal u."
+                - "Die Personalendung steht ganz am Ende: hier die 3. Person Plural."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Bindevokal und Endung: dormiunt."
+              teile: [{ art: stamm, text: dormi }, { art: bindevokal, text: u }, { art: endung, text: nt }]
+              regeln:
+                - "i-Konjugation: Der Stamm reicht bis zum i (wie audī‑re → audi‑)."
+                - "Vor ‑nt steht auch hier der Bindevokal u."
+                - "Die Personalendung steht ganz am Ende: hier die 3. Person Plural."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm, Bindevokal und Endung: petitis."
+              teile: [{ art: stamm, text: pet }, { art: bindevokal, text: i }, { art: endung, text: tis }]
+              regeln:
+                - "Konsonantische Konjugation: Der Stamm endet auf einen Konsonanten (wie reg‑ere → reg‑)."
+                - "Zwischen Stamm und Endung steht der Bindevokal i."
+                - "Die Personalendung steht ganz am Ende: hier die 2. Person Plural."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Endung: cupis."
+              teile: [{ art: stamm, text: cupi }, { art: endung, text: s }]
+              regeln:
+                - "Gemischte Konjugation: Der Stamm reicht bis zum i (wie capi‑s, capi‑ō). Ein Bindevokal steht nur vor ‑nt."
+                - "Die Personalendung steht ganz am Ende: hier die 2. Person Singular."
+        examples:
+          accepted: [{ answer: [curr, u, nt], seed: 1 }, { answer: [dormi, u, nt], seed: 2 }]
+          rejected: [{ answer: [curr, unt], seed: 1 }, { answer: [dorm, iunt], seed: 2 }]
+
+      - type: language-task
+        id: formen-bilden-kons
+        task: Bilde die Form. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "currere · 3. Person Plural"
+            target: currunt
+            mistakes:
+              - answer: currint
+                message: "Vor -nt heißt der Bindevokal u, nicht i."
+              - answer: current
+                message: "currere hat ein kurzes e in der Grundform: konsonantische Konjugation, Bindevokal u vor -nt."
+          - cue: "venīre · 3. Person Plural"
+            target: veniunt
+            mistakes:
+              - answer: venint
+                message: "i-Konjugation: Vor -nt kommt der Bindevokal u."
+          - cue: "fugere · 1. Person Singular"
+            target: fugiō
+            mistakes:
+              - answer: fugō
+                message: "fugere gehört zur gemischten Konjugation: Die 1. Person Singular geht wie audiō."
+          - cue: "quaerere · 1. Person Plural"
+            target: quaerimus
+            mistakes:
+              - answer: quaeremus
+                message: "Vor -mus steht in der konsonantischen Konjugation der Bindevokal i."
+
+      - type: language-task
+        id: markt-uebersetzen
+        task: Was passiert auf dem Markt? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Lucius (läuft|rennt), (der |)(Großvater|Grossvater|Opa) kommt.
+            target: Lūcius currit, avus venit.
+            mistakes:
+              - answer: Lucius läuft, der Großvater kommen.
+                message: "venit hat die Endung -t: 3. Person Singular."
+            examples: { accepted: [lucius läuft großvater kommt], rejected: [Lucius kommt, der Großvater läuft.] }
+          - source: Was sucht ihr?
+            target: Quid quaeritis?
+            mistakes:
+              - answer: Was suchen sie?
+                message: "-tis zeigt die 2. Person Plural, nicht die 3."
+            examples: { accepted: [was sucht ihr], rejected: [Was suchst du?] }
+
+      - type: text
+        text: Als Nächstes schaust du dir die Grundform (Infinitiv) genauer an – und was du mit ihr bauen kannst.

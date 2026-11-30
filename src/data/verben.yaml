@@ -1,0 +1,67 @@
+# Übungsverben für generierte Aufgaben. Längen geprüft in en.wiktionary.org (Vorlage la-verb), siehe Content-Guide.
+# inf: Grundform · sg1: 1. Person Singular · bedeutung: Bedeutung · klasse: Gruppe · grund: woran man die Gruppe erkennt
+- inf: spectāre
+  sg1: spectō
+  bedeutung: anschauen
+  klasse: a-Konjugation
+  grund: Stamm auf ā (spectā-re)
+- inf: portāre
+  sg1: portō
+  bedeutung: tragen
+  klasse: a-Konjugation
+  grund: Stamm auf ā (portā-re)
+- inf: labōrāre
+  sg1: labōrō
+  bedeutung: arbeiten
+  klasse: a-Konjugation
+  grund: Stamm auf ā (labōrā-re)
+- inf: habēre
+  sg1: habeō
+  bedeutung: haben
+  klasse: e-Konjugation
+  grund: Stamm auf langes ē (habē-re)
+- inf: timēre
+  sg1: timeō
+  bedeutung: fürchten
+  klasse: e-Konjugation
+  grund: Stamm auf langes ē (timē-re)
+- inf: tacēre
+  sg1: taceō
+  bedeutung: schweigen
+  klasse: e-Konjugation
+  grund: Stamm auf langes ē (tacē-re)
+- inf: mittere
+  sg1: mittō
+  bedeutung: schicken
+  klasse: konsonantische Konjugation
+  grund: Grundform auf kurzes -ere, 1. Person Singular auf -ō
+- inf: scrībere
+  sg1: scrībō
+  bedeutung: schreiben
+  klasse: konsonantische Konjugation
+  grund: Grundform auf kurzes -ere, 1. Person Singular auf -ō
+- inf: legere
+  sg1: legō
+  bedeutung: lesen
+  klasse: konsonantische Konjugation
+  grund: Grundform auf kurzes -ere, 1. Person Singular auf -ō
+- inf: scīre
+  sg1: sciō
+  bedeutung: wissen
+  klasse: i-Konjugation
+  grund: Grundform auf -īre, 1. Person Singular auf -iō
+- inf: pūnīre
+  sg1: pūniō
+  bedeutung: bestrafen
+  klasse: i-Konjugation
+  grund: Grundform auf -īre, 1. Person Singular auf -iō
+- inf: facere
+  sg1: faciō
+  bedeutung: machen
+  klasse: gemischte Konjugation
+  grund: Grundform auf kurzes -ere, aber 1. Person Singular auf -iō
+- inf: rapere
+  sg1: rapiō
+  bedeutung: rauben
+  klasse: gemischte Konjugation
+  grund: Grundform auf kurzes -ere, aber 1. Person Singular auf -iō

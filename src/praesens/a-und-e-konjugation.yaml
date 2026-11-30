@@ -1,0 +1,229 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Präsens: a- und e-Konjugation"
+description: Den Stamm an der Grundform erkennen und Verben der a- und e-Konjugation im Präsens bilden und bestimmen.
+competencies: [praesens-a-e-konjugation]
+blocks:
+  - type: section
+    id: einstieg
+    title: Woher kommt der Stamm?
+    blocks:
+      - type: text
+        text: |
+          Am Morgen gibt es im Haus viel zu tun. Der Großvater schreibt eine Liste mit Verben in der Grundform: amāre
+          (lieben), monēre (mahnen, ermahnen). Wie kommst du von dort zu „ich liebe“ oder „er mahnt“?
+
+          Nach dieser Seite kannst du den Stamm an der Grundform ablesen und alle Präsensformen der a- und
+          e-Konjugation bilden. Du brauchst dafür die Personalendungen.
+      - type: single-choice
+        id: grundform-ende
+        text: "Vergleiche amāre und monēre. Welche Silbe steht bei beiden am Ende?"
+        options:
+          - text: -āre
+            correct: false
+            info: amāre endet auf -āre, monēre aber auf -ēre. Der Vokal davor ist verschieden.
+          - text: -re
+            correct: true
+            info: Beide enden auf -re. Davor steht der Stamm.
+          - text: -ēre
+            correct: false
+            info: Auf -ēre endet nur monēre. amāre hat davor ein ā.
+        explanation: "Die Grundform (Infinitiv) ist Stamm + -re: amā-re, monē-re."
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – Stamm aus der Grundform
+    blocks:
+      - type: text
+        text: |
+          Nimm von der Grundform das **-re** weg (der pinke Stein mit Spitze). Übrig bleibt der Stamm. Er endet auf
+          einen langen Vokal, und der gibt der Gruppe ihren Namen:
+
+          - Stamm auf **ā**: **a-Konjugation** (amā-re → amā-).
+          - Stamm auf **ē**: **e-Konjugation** (monē-re → monē-).
+
+          Dann hängst du die Personalendungen an. In der 1. Person Singular gibt es einen Unterschied: Das a der
+          a-Konjugation verschwindet (am-ō), das e der e-Konjugation bleibt, wird aber kurz (mone-ō).
+      - type: figure
+        image: images/baukasten-a-e.svg
+        alt: "Zwei Zeilen: amā und re (lieben) neben am und ō (ich liebe); monē und re (mahnen) neben mone und ō (ich mahne)."
+        caption: "Links die Grundform mit dem pinken -re, rechts die 1. Person Singular: das a ist weg, das e bleibt."
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Singular
+        header: ["a-Konjugation: amāre", "e-Konjugation: monēre"]
+        rows:
+          - ["amō – ich liebe", "moneō – ich mahne"]
+          - ["amās – du liebst", "monēs – du mahnst"]
+          - ["amat – er, sie, es liebt", "monet – er, sie, es mahnt"]
+      - type: table
+        caption: Plural
+        header: ["a-Konjugation: amāre", "e-Konjugation: monēre"]
+        rows:
+          - ["amāmus – wir lieben", "monēmus – wir mahnen"]
+          - ["amātis – ihr liebt", "monētis – ihr mahnt"]
+          - ["amant – sie lieben", "monent – sie mahnen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Vor -t und -nt ist der Vokal kurz: amat, monent. Achte bei der Grundform auf den Strich: monēre hat ein
+              langes ē. Verben mit kurzem e wie regere gehören zu einer anderen Gruppe (nächste Seite).
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Sprich tacēre wie „takere“ mit langem e in der Mitte, terrēre mit zwei r.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: spectāre
+            source: anschauen
+            forms: [spectō]
+          - target: narrāre
+            source: erzählen
+            forms: [narrō]
+          - target: portāre
+            source: tragen
+            forms: [portō]
+          - target: habēre
+            source: haben
+            forms: [habeō]
+          - target: tacēre
+            source: schweigen
+            forms: [taceō]
+          - target: timēre
+            source: (sich) fürchten
+            forms: [timeō]
+          - target: terrēre
+            source: (jemanden) erschrecken
+            forms: [terreō]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: single-choice
+        id: tacere-gruppe
+        text: Zu welcher Gruppe gehört tacēre (schweigen)?
+        options:
+          - text: zur a-Konjugation
+            correct: false
+            info: Zur a-Konjugation gehören Verben, deren Stamm auf ā endet, wie spectā-re.
+          - text: zur e-Konjugation
+            correct: true
+            info: "Ohne -re bleibt tacē-. Der Stamm endet auf ē."
+        explanation: "tacē-re: Der Stamm endet auf langes ē, also e-Konjugation."
+
+      - type: true-false
+        id: amo-stamm
+        text: In amō ist der ganze Stamm amā- zu sehen.
+        answer: false
+        hint: Vergleiche amō mit amās.
+        explanation: "In der 1. Person Singular der a-Konjugation verschwindet das a: am-ō."
+
+      - type: language-task
+        id: habere-tabelle
+        task: Ergänze die Formen von habēre (haben). Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: habēre im Präsens
+          header: [Singular, Plural]
+          rows:
+            - ["[habeō]", habēmus]
+            - ["[habēs]", "[habētis]"]
+            - [habet, "[habent]"]
+
+      - type: vue-component
+        id: a-e-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: spectātis."
+              teile: [{ art: stamm, text: spectā }, { art: endung, text: tis }]
+              regeln: &regeln-a
+                - "a-Konjugation: Der Stamm reicht bis zum a (wie amā‑re → amā‑). Danach beginnt die Endung."
+                - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: timent."
+              teile: [{ art: stamm, text: time }, { art: endung, text: nt }]
+              regeln: &regeln-e
+                - "e-Konjugation: Der Stamm reicht bis zum e (wie monē‑re → monē‑). Danach beginnt die Endung."
+                - "Die Personalendung steht ganz am Ende: ‑ō, ‑s, ‑t, ‑mus, ‑tis oder ‑nt."
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: habēmus."
+              teile: [{ art: stamm, text: habē }, { art: endung, text: mus }]
+              regeln: *regeln-e
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: portat."
+              teile: [{ art: stamm, text: porta }, { art: endung, text: t }]
+              regeln: *regeln-a
+            - modus: zerlegen
+              auftrag: "Trenne Stamm und Personalendung: terreō."
+              teile: [{ art: stamm, text: terre }, { art: endung, text: ō }]
+              regeln: *regeln-e
+        examples:
+          accepted: [{ answer: [spectā, tis], seed: 1 }, { answer: [time, nt], seed: 2 }]
+          rejected: [{ answer: [spect, ātis], seed: 1 }, { answer: [tim, ent], seed: 2 }]
+
+      - type: language-task
+        id: formen-bilden
+        task: Bilde die Form. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok }
+        items:
+          - cue: "portāre · 3. Person Plural"
+            target: portant
+            mistakes:
+              - answer: portunt
+                message: "portāre gehört zur a-Konjugation: Stamm portā-, dann -nt."
+          - cue: "terrēre · 1. Person Singular"
+            target: terreō
+            mistakes:
+              - answer: terrō
+                message: "In der e-Konjugation bleibt das e vor -ō erhalten."
+          - cue: "narrāre · 1. Person Singular"
+            target: narrō
+            mistakes:
+              - answer: narraō
+                message: "In der a-Konjugation verschwindet das a vor -ō."
+          - cue: "timēre · 2. Person Plural"
+            target: timētis
+            mistakes:
+              - answer: timent
+                message: "-nt ist die 3. Person Plural. Gesucht ist die 2. Person Plural."
+
+      - type: language-task
+        id: morgen-uebersetzen
+        task: Was geschieht am Morgen? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Tullia erzählt(,| und) Lucius schweigt.
+            target: Tullia narrat, Lūcius tacet.
+            mistakes:
+              - answer: Tullia erzählt, Lucius schweigen.
+                message: "tacet hat die Endung -t: 3. Person Singular."
+            examples: { accepted: [tullia erzählt lucius schweigt], rejected: [Tullia schweigt, Lucius erzählt.] }
+          - source: (Wir fürchten uns nicht|Wir fürchten nicht|Wir haben keine Angst).
+            target: Nōn timēmus.
+            mistakes:
+              - answer: Ihr fürchtet euch nicht.
+                message: "-mus zeigt die 1. Person Plural, nicht die 2."
+            examples: { accepted: [wir fürchten uns nicht], rejected: [Wir fürchten uns.] }
+
+      - type: text
+        text: Als Nächstes lernst du Verben kennen, deren Stamm auf einen Konsonanten oder auf i endet.

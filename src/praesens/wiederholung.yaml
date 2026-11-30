@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Kurz wiederholt: die Wortarten, besonders das Verb."
+recap: [latein/wortarten]
+blocks:
+  - type: section
+    id: wortarten
+    title: Wortarten
+    blocks:
+      - type: text
+        text: |
+          Kannst du das schon? **Ich kann die Wortarten Substantiv, Adjektiv, Verb, Pronomen, Adverb, Präposition und
+          Konjunktion unterscheiden.**
+
+          In diesem Kapitel geht es um eine Wortart: das **Verb** (Tätigkeitswort). Es sagt, was jemand tut oder was
+          geschieht: rufen, singen, arbeiten. Ein Verb kann man beugen: ich rufe, du rufst, wir rufen.
+
+          Wenn du unsicher bist, übe zuerst mit der App [„Der Wortbaum“, Seite Wortarten](https://rdmueller.github.io/latein-wortbaum/lesen-lernen-ordnen/wortarten/).
+      - type: single-choice
+        id: verb-finden
+        text: "„Tullia singt oft.“ Welches Wort ist das Verb?"
+        options:
+          - text: Tullia
+            correct: false
+            info: Tullia ist ein Name, also ein Substantiv (Eigenname).
+          - text: oft
+            correct: false
+            info: Oft sagt, wie häufig jemand etwas tut. Das ist ein Adverb.
+          - text: singt
+            correct: true
+            info: Singt sagt, was Tullia tut. Das ist ein Verb.
+        explanation: Das Verb sagt, was jemand tut. Tullia tut etwas – sie singt.
