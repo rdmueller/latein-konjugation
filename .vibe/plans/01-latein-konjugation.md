@@ -380,7 +380,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [x] Seite praesens/imperativ; zeigt: Befehlsform Singular und Plural, Kapitelrückblick
 - [x] Seite vergangenheit/imperfekt; zeigt: Tempuszeichen -ba-, eram/poteram, Zeitleiste mit Band
 - [x] Seite vergangenheit/perfekt; zeigt: Perfektstamm mit v/u, Perfekt-Endungen, fuī/potuī
-- [ ] Seite vergangenheit/infinitiv-perfekt; zeigt: Perfektstamm + -isse
+- [x] Seite vergangenheit/infinitiv-perfekt; zeigt: Perfektstamm + -isse
 - [ ] Seite vergangenheit/erzaehlen; zeigt: Erzählung des Großvaters, Hintergrund und Handlung, Kapitelrückblick
 - [ ] src/data/verben.yaml mit dem ersten generated-Exercise anlegen (Datensätze aus der Wortliste des Content-Guides)
 <!-- tasks: pages (10 added): the other pages or screens, after the pattern -->
