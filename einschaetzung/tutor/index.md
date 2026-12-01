@@ -57,6 +57,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Der Infinitiv Perfekt“ · Aufgaben A17, A18
 - „Erzählen: Imperfekt und Perfekt“ · Aufgaben A19, A20
 
+### Kapitel „Stammformen und Vorvergangenheit“
+
+- Selbsteinschätzung des Kapitels
+- „Perfekt: vier weitere Bildungen“ · Aufgaben A21, A22
+- „Stammformen: vier Formen, ein Verb“ · Aufgaben A23, A24
+- „Plusquamperfekt: die Vorvergangenheit“ · Aufgaben A25, A26
+- „Historisches Präsens: mittendrin statt nur dabei“ · Aufgaben A27, A28
+
+### Kapitel „Verben mit eigenem Kopf“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du hier“
+- „ferre: tragen und bringen“ · Aufgaben A29, A30
+- „īre: gehen“ · Aufgaben A31, A32
+- „velle, nōlle, mālle: wollen, nicht wollen, lieber wollen“ · Aufgaben A33, A34
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe endungen-zuordnen der Seite „Personalendungen: Wer tut was?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
@@ -79,3 +95,17 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A18: Aufgabe inf-perf-bilden der Seite „Der Infinitiv Perfekt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A19: Aufgabe zeit-erkennen der Seite „Erzählen: Imperfekt und Perfekt“
 - A20: Aufgabe tullia-erzaehlt der Seite „Erzählen: Imperfekt und Perfekt“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A21: Aufgabe perfekt-erkennen der Seite „Perfekt: vier weitere Bildungen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A22: Aufgabe perfektstamm-zerlegen der Seite „Perfekt: vier weitere Bildungen“
+- A23: Aufgabe stammformen-bauen der Seite „Stammformen: vier Formen, ein Verb“
+- A24: Aufgabe grundform-schreiben der Seite „Stammformen: vier Formen, ein Verb“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A25: Aufgabe pqp-zerlegen der Seite „Plusquamperfekt: die Vorvergangenheit“
+- A26: Aufgabe pqp-bilden der Seite „Plusquamperfekt: die Vorvergangenheit“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A27: Aufgabe zeit-am-stein der Seite „Historisches Präsens: mittendrin statt nur dabei“
+- A28: Aufgabe muss-praesens der Seite „Historisches Präsens: mittendrin statt nur dabei“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A29: Aufgabe ferre-erkennen der Seite „ferre: tragen und bringen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A30: Aufgabe ferre-bauen der Seite „ferre: tragen und bringen“
+- A31: Aufgabe ire-komposita der Seite „īre: gehen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A32: Aufgabe ire-zerlegen der Seite „īre: gehen“
+- A33: Aufgabe velle-waehlen der Seite „velle, nōlle, mālle: wollen, nicht wollen, lieber wollen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A34: Aufgabe velle-bauen der Seite „velle, nōlle, mālle: wollen, nicht wollen, lieber wollen“

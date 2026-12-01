@@ -183,11 +183,11 @@ Nr. | Auftrag | Lösung | F1
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente egal, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
 1. labōrāre · 3. Person Plural → labōrāvērunt
-     - labōrāvunt: Das Perfekt hat eigene Endungen: Die 3. Person Plural endet auf -ērunt.
+     - laboravunt: Das Perfekt hat eigene Endungen: Die 3. Person Plural endet auf -ērunt.
 2. tacēre · 1. Person Singular → tacuī
-     - tacēvī: In der e-Konjugation ist das Perfektkennzeichen meist u, und das ē fällt weg.
+     - tacevi: In der e-Konjugation ist das Perfektkennzeichen meist u, und das ē fällt weg.
 3. dormīre · 2. Person Singular → dormīvistī
-     - dormīvis: Die 2. Person Singular endet im Perfekt auf -istī.
+     - dormivis: Die 2. Person Singular endet im Perfekt auf -istī.
 4. posse · 3. Person Singular → potuit
      - potest: Das ist Präsens. Der Perfektstamm von posse ist potu-.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.

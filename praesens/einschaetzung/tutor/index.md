@@ -57,6 +57,22 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - „Der Infinitiv Perfekt“
 - „Erzählen: Imperfekt und Perfekt“
 
+### Kapitel „Stammformen und Vorvergangenheit“
+
+- Selbsteinschätzung des Kapitels
+- „Perfekt: vier weitere Bildungen“
+- „Stammformen: vier Formen, ein Verb“
+- „Plusquamperfekt: die Vorvergangenheit“
+- „Historisches Präsens: mittendrin statt nur dabei“
+
+### Kapitel „Verben mit eigenem Kopf“
+
+- Selbsteinschätzung des Kapitels
+- „Das brauchst du hier“
+- „ferre: tragen und bringen“
+- „īre: gehen“
+- „velle, nōlle, mālle: wollen, nicht wollen, lieber wollen“
+
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe endungen-zuordnen der Seite „Personalendungen: Wer tut was?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

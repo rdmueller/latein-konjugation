@@ -182,11 +182,11 @@ Nr. | Auftrag | Lösung | F1
      - habent: Das ist Präsens. Im Imperfekt steht -ba- zwischen Stamm und Endung.
 2. cupere · 1. Person Singular → cupiēbam
      - cupibam: cupere ist gemischt: Stamm cupi-, Tempuszeichen -ēba-.
-     - cupiēbō: Im Imperfekt endet die 1. Person Singular auf -m.
+     - cupiebo: Im Imperfekt endet die 1. Person Singular auf -m.
 3. posse · 3. Person Singular → poterat
-     - possēbat: posse bildet das Imperfekt aus pot- und den Imperfektformen von esse.
+     - possebat: posse bildet das Imperfekt aus pot- und den Imperfektformen von esse.
 4. petere · 1. Person Plural → petēbāmus
-     - petbāmus: In der konsonantischen Konjugation heißt das Tempuszeichen -ēba-.
+     - petbamus: In der konsonantischen Konjugation heißt das Tempuszeichen -ēba-.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#imperfekt-bilden](../?via=tutor#imperfekt-bilden)
 

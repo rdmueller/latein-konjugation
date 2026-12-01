@@ -159,11 +159,11 @@ Nr. | Auftrag | Lösung | F1
 1. dormiō (ich schlafe) → dormīre
      - dormere: dormiō gehört zur i-Konjugation: Grundform auf -īre.
 2. taceō (ich schweige) → tacēre
-     - tacāre: taceō hat ein e vor dem -ō: e-Konjugation, Grundform auf -ēre.
+     - tacare: taceō hat ein e vor dem -ō: e-Konjugation, Grundform auf -ēre.
 3. fugiō (ich fliehe) → fugere
-     - fugīre: fugere gehört zur gemischten Konjugation: Die Grundform geht wie bei der konsonantischen, mit kurzem e.
+     - fugire: fugere gehört zur gemischten Konjugation: Die Grundform geht wie bei der konsonantischen, mit kurzem e.
 4. currō (ich laufe) → currere
-     - currāre: currō ist konsonantisch: Stamm curr-, Bindevokal e, -re.
+     - currare: currō ist konsonantisch: Stamm curr-, Bindevokal e, -re.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
 - Link: [../?via=tutor#grundform-bilden](../?via=tutor#grundform-bilden)
 

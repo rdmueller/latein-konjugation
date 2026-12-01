@@ -183,9 +183,9 @@ Nr. | Auftrag | Lösung | F1
 1. portāre · 3. Person Plural → portant
      - portunt: portāre gehört zur a-Konjugation: Stamm portā-, dann -nt.
 2. terrēre · 1. Person Singular → terreō
-     - terrō: In der e-Konjugation bleibt das e vor -ō erhalten.
+     - terro: In der e-Konjugation bleibt das e vor -ō erhalten.
 3. narrāre · 1. Person Singular → narrō
-     - narraō: In der a-Konjugation verschwindet das a vor -ō.
+     - narrao: In der a-Konjugation verschwindet das a vor -ō.
 4. timēre · 2. Person Plural → timētis
      - timent: -nt ist die 3. Person Plural. Gesucht ist die 2. Person Plural.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.

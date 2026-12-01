@@ -175,9 +175,9 @@ Nr. | Auftrag | Lösung | F1
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente egal, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
 1. venīre · an eine Person → venī
-     - venīte: -te richtet sich an mehrere. An eine Person reicht der Stamm.
+     - venite: -te richtet sich an mehrere. An eine Person reicht der Stamm.
 2. tacēre · an mehrere → tacēte
-     - tacētis: -tis ist die Aussage „ihr schweigt“. Der Befehl endet auf -te.
+     - tacetis: -tis ist die Aussage „ihr schweigt“. Der Befehl endet auf -te.
 3. currere · an eine Person → curre
      - curr: Nach einem Konsonanten steht im Singular der Bindevokal e: reg-e.
      - curri: Im Singular heißt der Bindevokal e, nicht i.

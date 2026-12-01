@@ -78,6 +78,60 @@
       "competencies": [
         "imperfekt-und-perfekt-gebrauch"
       ]
+    },
+    {
+      "path": "stammformen/perfekt-weitere-bildungen/",
+      "title": "Perfekt: vier weitere Bildungen",
+      "competencies": [
+        "perfekt-weitere-bildungen"
+      ]
+    },
+    {
+      "path": "stammformen/stammformen/",
+      "title": "Stammformen: vier Formen, ein Verb",
+      "competencies": [
+        "stammformen"
+      ]
+    },
+    {
+      "path": "stammformen/plusquamperfekt/",
+      "title": "Plusquamperfekt: die Vorvergangenheit",
+      "competencies": [
+        "plusquamperfekt"
+      ]
+    },
+    {
+      "path": "stammformen/historisches-praesens/",
+      "title": "Historisches Präsens: mittendrin statt nur dabei",
+      "competencies": [
+        "historisches-praesens"
+      ]
+    },
+    {
+      "path": "eigener-kopf/wiederholung/",
+      "title": "Das brauchst du hier",
+      "recap": "latein/lautgesetze"
+    },
+    {
+      "path": "eigener-kopf/ferre/",
+      "title": "ferre: tragen und bringen",
+      "competencies": [
+        "ferre"
+      ]
+    },
+    {
+      "path": "eigener-kopf/ire/",
+      "title": "īre: gehen",
+      "competencies": [
+        "ire"
+      ]
+    },
+    {
+      "path": "eigener-kopf/velle-nolle-malle/",
+      "title": "velle, nōlle, mālle: wollen, nicht wollen, lieber wollen",
+      "competencies": [
+        "velle-nolle-malle"
+      ]
     }
   ]
 }

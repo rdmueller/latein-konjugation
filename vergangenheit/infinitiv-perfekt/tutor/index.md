@@ -166,7 +166,7 @@ Nr. | Auftrag | Lösung | F1
 - Wie die App Fehler der Form zählt: Groß- und Kleinschreibung falsch, Akzente egal, Bindestrich falsch, Apostroph falsch, Satzzeichen falsch
 - Einträge (Vorgabe → Lösung):
 1. servāre (servāvī) → servāvisse
-     - servāre: Das ist der Infinitiv Präsens. Der Infinitiv Perfekt endet auf -isse.
+     - servare: Das ist der Infinitiv Präsens. Der Infinitiv Perfekt endet auf -isse.
 2. rapere (rapuī) → rapuisse
      - rapisse: -isse hängt am ganzen Perfektstamm (wie monu-isse).
 3. posse (potuī) → potuisse

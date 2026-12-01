@@ -192,7 +192,7 @@ Nr. | Auftrag | Lösung | F1
 2. venīre · 3. Person Plural → veniunt
      - venint: i-Konjugation: Vor -nt kommt der Bindevokal u.
 3. fugere · 1. Person Singular → fugiō
-     - fugō: fugere gehört zur gemischten Konjugation: Die 1. Person Singular geht wie audiō.
+     - fugo: fugere gehört zur gemischten Konjugation: Die 1. Person Singular geht wie audiō.
 4. quaerere · 1. Person Plural → quaerimus
      - quaeremus: Vor -mus steht in der konsonantischen Konjugation der Bindevokal i.
 - So hilfst du: Die App prüft Wort für Wort gegen die Lösungen oben und nennt Fehler der Form (zum Beispiel Akzente) mit den Wörtern des Kindes. Sag nicht die Lösung vor: Frag nach der Regel (Endung, Geschlecht, Zeitform) oder nach einem ähnlichen Satz der Seite. Hält die App eine Fassung des Kindes für falsch, die du für richtig hältst, sag es dem Kind: Die App kennt nur die Fassungen oben.
