@@ -1,0 +1,251 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Historisches Präsens: mittendrin statt nur dabei"
+description: Das historische Präsens in einer Erzählung erkennen und entscheiden, ob man es mit Präsens oder Präteritum übersetzt.
+competencies: [historisches-praesens]
+blocks:
+  - type: section
+    id: einstieg
+    title: Piraten im Hafen
+    blocks:
+      - type: text
+        text: |
+          Der Großvater erzählt eine Geschichte aus seiner Kindheit am Hafen.
+
+          **Tullia:** „Moment – eben hast du noch spectābat gesagt, jetzt sagst du currit. Ist das jetzt?“
+
+          **Großvater:** „Hör einfach weiter zu.“
+
+          Im zweiten Kapitel hast du Imperfekt und Perfekt in einer Erzählung gedeutet, eben das Plusquamperfekt. Nach dieser Seite erkennst du
+          das Präsens mitten in einer Erzählung über früher und entscheidest, wie du es übersetzt.
+      - type: single-choice
+        id: wann-laeuft
+        text: "„Puer currit.“ steht mitten in der Geschichte aus der Kindheit des Großvaters. Wann läuft der Junge?"
+        options:
+          - text: jetzt, während der Großvater erzählt
+            correct: false
+            info: Der Großvater sitzt beim Erzählen ruhig da. Das Laufen gehört zur Geschichte von früher.
+          - text: damals, in der Geschichte
+            correct: true
+            info: currit ist Präsens, erzählt aber etwas Vergangenes.
+        explanation: Ein Präsens kann in einer Erzählung Vergangenes so erzählen, als geschähe es gerade.
+
+  - type: section
+    id: baukasten
+    title: Präsens mitten in der Vergangenheit
+    blocks:
+      - type: text
+        text: |
+          Steht in einer Erzählung über früher plötzlich das Präsens, heißt es **historisches Präsens**. Der Erzähler
+          holt die Handlung ganz nah heran, meist an der spannendsten Stelle. Die Formen sind die bekannten des Präsens.
+
+          Ins Deutsche übersetzt du es meist mit dem **Präteritum**, weil die deutsche Erzählung im Präteritum bleibt.
+          Das Präsens ist möglich, wo der deutsche Text es trägt: wenn die ganze Stelle im Präsens weitererzählt wird.
+      - type: figure
+        image: images/zeitleiste-historisch.svg
+        alt: "Zeitpfeil mit einem Band für die Erzählung in der Vergangenheit. Darauf zwei volle Punkte und zwei Ringe: Präsens mitten in der Vergangenheit. Rechts jetzt."
+        caption: Die Ringe sind Präsensformen – sie liegen trotzdem in der Vergangenheit, nicht bei jetzt.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Ein Präsens heißt nicht automatisch „jetzt“. Schau, wovon der Text erzählt: Geht es um früher, ist es ein
+              historisches Präsens.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Sprich pīrāta mit langem i und langem erstem a; das a am Ende ist kurz.
+      - type: vocabulary
+        caption: Wörter der Geschichte
+        languages: { source: de, target: la }
+        entries:
+          - target: puer
+            source: der Junge
+            gender: m
+          - target: portus
+            source: der Hafen
+            gender: m
+            forms: [in portū (am Hafen)]
+          - target: habitō
+            source: wohnen
+            forms: [habitāre, habitāvī, habitātum]
+          - target: spectō
+            source: anschauen
+            forms: [spectāre, spectāvī, spectātum]
+          - target: nāvis
+            source: das Schiff
+            gender: f
+            forms: [nāvēs (die Schiffe)]
+          - target: ūnō diē
+            source: eines Tages
+          - target: amīcus
+            source: der Freund
+            gender: m
+          - target: pīrāta
+            source: der Pirat
+            gender: m
+            forms: [pīrātae (die Piraten), pīrātās (die Piraten als Objekt), dē pīrātīs (von den Piraten)]
+          - target: adsum
+            source: da sein
+            forms: [adesse, adfuī]
+          - target: currō
+            source: laufen
+            forms: [currere, cucurrī, cursum]
+          - target: videō
+            source: sehen
+            forms: [vidēre, vīdī, vīsum]
+          - target: nauta
+            source: der Seemann
+            gender: m
+            forms: [nautae (die Seeleute)]
+          - target: arma
+            source: die Waffen
+            gender: n
+          - target: capiō
+            source: fangen, nehmen, ergreifen
+            forms: [capere, cēpī, captum]
+          - target: fugiō
+            source: fliehen
+            forms: [fugere, fūgī]
+          - target: cotīdiē
+            source: jeden Tag
+          - target: posteā
+            source: später
+          - target: saepe
+            source: oft
+
+  - type: section
+    id: geschichte
+    title: Die Piraten
+    blocks:
+      # reading-text
+      - type: table
+        caption: Die Piraten (die Übersetzung steht daneben, im Präteritum)
+        header: [Latein, Deutsch]
+        rows:
+          - ["1 Ōlim avus puer in portū habitābat.", "Einst wohnte der Großvater als Junge am Hafen."]
+          - ["2 Cotīdiē nāvēs spectābat.", "Jeden Tag schaute er die Schiffe an."]
+          - [
+              "3 Ūnō diē amīcus clāmāvit: „Venī! Pīrātae adsunt!“",
+              "Eines Tages rief ein Freund: „Komm! Piraten sind da!“",
+            ]
+          - ["4 Puer currit.", "Der Junge lief."]
+          - ["5 Pīrātās videt.", "Er sah die Piraten."]
+          - ["6 Nautae arma capiunt.", "Die Seeleute griffen zu den Waffen."]
+          - ["7 Pīrātae fugiunt.", "Die Piraten flohen."]
+          - ["8 Posteā avus saepe dē pīrātīs narrābat.", "Später erzählte der Großvater oft von den Piraten."]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: multiple-choice
+        id: hist-praesens-finden
+        text: Welche Verben der Geschichte stehen im historischen Präsens? Wähle alle passenden.
+        options:
+          - text: clāmāvit (Satz 3)
+            correct: false
+            info: "clāmāv- ist ein Perfektstamm: Perfekt."
+          - text: currit (Satz 4)
+            correct: true
+            info: "curr-i-t ist Präsens, erzählt aber von damals."
+          - text: capiunt (Satz 6)
+            correct: true
+            info: "capi-u-nt ist Präsens, erzählt aber von damals."
+          - text: narrābat (Satz 8)
+            correct: false
+            info: "Das -ba- zeigt das Imperfekt."
+        explanation: In den Sätzen 4 bis 7 erzählt der Großvater im Präsens – an der spannendsten Stelle.
+
+      - type: single-choice
+        id: warum-praesens
+        text: Warum wechselt der Großvater in Satz 4 ins Präsens?
+        options:
+          - text: Weil das Laufen jetzt geschieht, während er erzählt.
+            correct: false
+            info: Der Großvater sitzt beim Erzählen. Das Laufen gehört zur Geschichte von früher.
+          - text: Weil es spannend wird und er die Handlung nah heranholt.
+            correct: true
+            info: Das historische Präsens macht eine Erzählung lebendig, als wäre man dabei.
+          - text: Weil nach einem Perfekt im Lateinischen ein Präsens folgen muss.
+            correct: false
+            info: Eine solche Regel gibt es nicht. Satz 8 steht nach den Präsensformen sogar wieder im Imperfekt.
+        explanation: Das historische Präsens steht an Stellen, die der Erzähler besonders lebendig machen will.
+
+      - type: vue-component
+        id: zeit-am-stein
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Zerlege die Form aus Satz 6 in ihre Steine: capiunt."
+              teile: [{ art: stamm, text: capi }, { art: bindevokal, text: u }, { art: endung, text: nt }]
+              regeln:
+                - "Gemischte Konjugation: Der Stamm reicht bis zum i (wie capi‑s); vor ‑nt steht der Bindevokal u."
+                - "Vor ‑nt steht der Bindevokal u."
+                - "Die Personalendung steht ganz am Ende."
+            - modus: zerlegen
+              auftrag: "Zerlege die Form aus Satz 2 in ihre Steine: spectābat."
+              teile: [{ art: stamm, text: spectā }, { art: tempus, text: ba }, { art: endung, text: t }]
+              regeln:
+                - "Der Stamm reicht bis zum a (wie clāmā‑re → clāmā‑)."
+                - "Das Tempuszeichen ‑ba‑ zeigt das Imperfekt."
+                - "Die Personalendung steht ganz am Ende."
+            - modus: zerlegen
+              auftrag: "Zerlege die Form aus Satz 3 in ihre Steine: clāmāvit."
+              teile: [{ art: perfektstamm, text: clāmāv }, { art: endung, text: it }]
+              regeln:
+                - "Der Perfektstamm endet hier mit dem Perfektkennzeichen v."
+                - "Danach kommt die Perfekt-Endung."
+        examples:
+          accepted: [{ answer: [capi, u, nt], seed: 1 }, { answer: [spectā, ba, t], seed: 2 }]
+          rejected: [{ answer: [cap, iu, nt], seed: 1 }, { answer: [spect, āba, t], seed: 2 }]
+
+      - type: true-false
+        id: muss-praesens
+        text: Ein historisches Präsens muss man im Deutschen mit dem Präsens übersetzen.
+        answer: false
+        hint: Schau, wie die Sätze 4 bis 7 übersetzt sind.
+        explanation: "Meist nimmt man das Präteritum, weil die deutsche Erzählung im Präteritum bleibt. Das Präsens geht, wenn man die ganze Stelle so weitererzählt."
+
+      - type: language-task
+        id: hist-uebersetzen
+        task: Übersetze die Sätze aus der Geschichte ins Deutsche. Präteritum und Präsens sind beide möglich.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Die (Piraten|Seeräuber) (flohen|fliehen).
+            target: Pīrātae fugiunt.
+            mistakes:
+              - answer: Der Pirat floh.
+                message: "-nt zeigt die 3. Person Plural: mehrere Piraten."
+            examples: { accepted: [die Piraten flohen, die Piraten fliehen], rejected: [Die Piraten fliehen nicht.] }
+          - source: Er (sah|sieht) die Piraten.
+            target: Pīrātās videt.
+            accepted: [Der Junge sah die Piraten., Der Junge sieht die Piraten.]
+            mistakes:
+              - answer: Sie sahen die Piraten.
+                message: "-t zeigt die 3. Person Singular: er, der Junge."
+            examples: { accepted: [er sah die Piraten], rejected: [Er hat die Piraten gesehen und gelacht.] }
+
+  - type: section
+    id: rueckblick
+    title: "Rückblick: Kapitel 3"
+    blocks:
+      - type: text
+        text: |
+          Dein Perfektstamm-Stein kennt jetzt die wichtigsten Gesichter: v oder u, s, Dehnung, Verdopplung und keine Veränderung.
+          Mit den Stammformen findest du von jeder Form zur Grundform zurück. Auf der Zeitleiste liegen jetzt das
+          Plusquamperfekt vor dem Perfekt und das historische Präsens mitten in der Vergangenheit. Im nächsten Kapitel
+          triffst du Verben, die sich an keine Regel ganz halten.

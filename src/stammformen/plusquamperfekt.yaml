@@ -1,0 +1,240 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "Plusquamperfekt: die Vorvergangenheit"
+description: Das Plusquamperfekt Aktiv bilden und erkennen und seine Bedeutung als Vorvergangenheit erklären.
+competencies: [plusquamperfekt]
+blocks:
+  - type: section
+    id: einstieg
+    title: Was war vorher?
+    blocks:
+      - type: text
+        text: |
+          Der Großvater erzählt noch einmal vom Sturm, diesmal genauer:
+
+          **Großvater:** „Tempestās appāruit. Nautae iam labōrāverant.“ – „Der Sturm kam auf. Die Seeleute hatten schon
+          gearbeitet.“
+
+          Imperfekt und Perfekt kennst du schon. Nach dieser Seite kannst du eine dritte Zeit der Vergangenheit bilden
+          und erkennen: das Plusquamperfekt.
+      - type: single-choice
+        id: was-zuerst
+        text: Was geschah zuerst?
+        options:
+          - text: Der Sturm kam auf.
+            correct: false
+            info: "Als der Sturm aufkam, hatten die Seeleute schon gearbeitet. Das Arbeiten lag also davor."
+          - text: Die Seeleute arbeiteten.
+            correct: true
+            info: "„Hatten schon gearbeitet“: Das geschah vor dem Sturm."
+        explanation: Das Plusquamperfekt erzählt, was vor einem anderen vergangenen Ereignis geschehen war.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – Perfektstamm und -era-
+    blocks:
+      - type: text
+        text: |
+          Das **Plusquamperfekt** zeigt die **Vorvergangenheit**: Etwas war schon geschehen, bevor etwas anderes in der
+          Vergangenheit geschah. Im Deutschen sagst du „hatte …“ oder „war …“: er hatte gerufen, er war gekommen.
+
+          Du baust es aus dem gestreiften **Perfektstamm**, dem orangen **Tempuszeichen -era-** und der Personalendung.
+          Die 1. Person Singular endet auf **-m**: clāmāv-era-m. Vor -m, -t und -nt ist das a kurz, sonst lang.
+      - type: figure
+        image: images/baukasten-plusquamperfekt.svg
+        alt: "Drei Zeilen: clāmāv, era, m neben clāmāv, erā, mus; vēn, era, t neben vēn, era, nt; fu, era, t neben potu, era, t."
+        caption: Gestreifter Perfektstamm, oranges -era-, lila Endung.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: figure
+        image: images/zeitleiste-vorvergangenheit.svg
+        alt: "Zeitpfeil: links ein oranges Quadrat für das Plusquamperfekt, rechts davon ein Band für das Imperfekt mit Punkten für das Perfekt, ganz rechts jetzt."
+        caption: Das Plusquamperfekt liegt noch vor Imperfekt und Perfekt.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: "Plusquamperfekt von clāmāre"
+        header: [Singular, Plural]
+        rows:
+          - ["clāmāveram – ich hatte gerufen", "clāmāverāmus – wir hatten gerufen"]
+          - ["clāmāverās – du hattest gerufen", "clāmāverātis – ihr hattet gerufen"]
+          - ["clāmāverat – er, sie, es hatte gerufen", "clāmāverant – sie hatten gerufen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              erat allein ist Imperfekt von esse: er war. Steht -era- hinter einem Perfektstamm, ist es Plusquamperfekt:
+              vēnerat – er war gekommen, fuerat – er war gewesen.
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Den Perfektstamm findest du in der 3. Stammform ohne das -ī.
+      - type: vocabulary
+        caption: Verben mit Stammformen
+        languages: { source: de, target: la }
+        entries:
+          - target: parō
+            source: vorbereiten
+            forms: [parāre, parāvī, parātum]
+          - target: labōrō
+            source: arbeiten
+            forms: [labōrāre, labōrāvī, labōrātum]
+          - target: nāvigō
+            source: segeln
+            forms: [nāvigāre, nāvigāvī, nāvigātum]
+          - target: dēfendō
+            source: verteidigen
+            forms: [dēfendere, dēfendī, dēfēnsum]
+          - target: dormiō
+            source: schlafen
+            forms: [dormīre, dormīvī, dormītum]
+          - target: videō
+            source: sehen
+            forms: [vidēre, vīdī, vīsum]
+          - target: legō
+            source: lesen
+            forms: [legere, lēgī, lēctum]
+          - target: mittō
+            source: schicken
+            forms: [mittere, mīsī, missum]
+          - target: appāreō
+            source: erscheinen, auftauchen
+            forms: [appārēre, appāruī]
+          - target: nauta
+            source: der Seemann
+            gender: m
+            forms: [nautae (die Seeleute)]
+          - target: nāvis
+            source: das Schiff
+            gender: f
+            forms: [nāvem (das Schiff als Objekt)]
+          - target: tempestās
+            source: der Sturm
+            gender: f
+          - target: avus
+            source: der Großvater
+            gender: m
+          - target: narrō
+            source: erzählen
+            forms: [narrāre, narrāvī, narrātum]
+          - target: iam
+            source: schon
+          - target: nunc
+            source: jetzt
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: zeit-bestimmen
+        text: Welche Zeit ist es? Ordne zu.
+        pairs:
+          - { left: dormīverat, right: Plusquamperfekt }
+          - { left: dormiēbat, right: Imperfekt }
+          - { left: dormit, right: Präsens }
+          - { left: dormīvit, right: Perfekt }
+        explanation: "Perfektstamm + -era- ist Plusquamperfekt, Perfektstamm + Perfekt-Endung Perfekt, -ēba- Imperfekt, Präsensstamm + Endung Präsens."
+
+      - type: true-false
+        id: fuerat-erat
+        text: fuerat und erat bedeuten dasselbe.
+        answer: false
+        hint: Steht vor dem -era- ein Perfektstamm?
+        explanation: "erat heißt „er war“ (Imperfekt), fuerat „er war gewesen“ (Plusquamperfekt): fu- ist der Perfektstamm von esse."
+
+      - type: vue-component
+        id: pqp-zerlegen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Steine: {form}"
+          hinweis: "Tippe auf den letzten Buchstaben eines Steins. Dahinter steht dann ein Trennstrich."
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine. Setze weniger Trennstriche."
+          aufgaben:
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm, Tempuszeichen und Endung: parāverant."
+              teile: [{ art: perfektstamm, text: parāv }, { art: tempus, text: era }, { art: endung, text: nt }]
+              regeln: &regeln-pqp
+                - "Der Perfektstamm steht in der 3. Stammform vor dem ‑ī (wie clāmāvī → clāmāv‑)."
+                - "Das Tempuszeichen des Plusquamperfekts ist ‑era‑ (vor ‑s, ‑mus, ‑tis lang: ‑erā‑)."
+                - "Die Personalendung steht ganz am Ende; die 1. Person Singular endet auf ‑m."
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm, Tempuszeichen und Endung: vīderās."
+              teile: [{ art: perfektstamm, text: vīd }, { art: tempus, text: erā }, { art: endung, text: s }]
+              regeln: *regeln-pqp
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm, Tempuszeichen und Endung: dormīveram."
+              teile: [{ art: perfektstamm, text: dormīv }, { art: tempus, text: era }, { art: endung, text: m }]
+              regeln: *regeln-pqp
+            - modus: zerlegen
+              auftrag: "Trenne Perfektstamm, Tempuszeichen und Endung: mīserātis."
+              teile: [{ art: perfektstamm, text: mīs }, { art: tempus, text: erā }, { art: endung, text: tis }]
+              regeln: *regeln-pqp
+        examples:
+          accepted: [{ answer: [parāv, era, nt], seed: 1 }, { answer: [vīd, erā, s], seed: 2 }]
+          rejected: [{ answer: [parā, vera, nt], seed: 1 }, { answer: [vīde, rā, s], seed: 2 }]
+
+      - type: language-task
+        id: pqp-bilden
+        task: Bilde das Plusquamperfekt. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        form: { accents: ok, punctuation: ok }
+        items:
+          - cue: "nāvigāre · 3. Person Plural"
+            target: nāvigāverant
+            mistakes:
+              - answer: navigabant
+                message: "Das ist Imperfekt. Das Plusquamperfekt baut auf dem Perfektstamm auf."
+          - cue: "dēfendere · 1. Person Singular"
+            target: dēfenderam
+            mistakes:
+              - answer: defendebam
+                message: "Das ist Imperfekt. Nimm den Perfektstamm und -era-."
+          - cue: "esse · 3. Person Singular"
+            target: fuerat
+            mistakes:
+              - answer: erat
+                message: "erat ist Imperfekt. Das Plusquamperfekt braucht den Perfektstamm von esse."
+          - cue: "legere · 2. Person Plural"
+            target: lēgerātis
+            mistakes:
+              - answer: legistis
+                message: "Das ist Perfekt. Im Plusquamperfekt steht -erā- vor der Endung."
+
+      - type: ordering
+        id: was-wann
+        text: "Bring die Sätze in die Reihenfolge, in der es geschah – das Früheste zuerst."
+        items:
+          - Avus nāvem parāverat.
+          - Tempestās appāruit.
+          - Nunc avus narrat.
+        explanation: "parāverat (Plusquamperfekt) liegt vor appāruit (Perfekt); narrat (Präsens) ist jetzt."
+
+      - type: language-task
+        id: pqp-uebersetzen
+        task: Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Lucius hatte (schon|bereits) geschlafen.
+            target: Lūcius iam dormīverat.
+            mistakes:
+              - answer: Lucius schlief schon.
+                message: "dormīv-era-t ist Plusquamperfekt: Es war schon vorher geschehen."
+            examples: { accepted: [lucius hatte schon geschlafen], rejected: [Lucius hat schon geschlafen.] }
+          - source: (Die |)(Seeleute|Seemänner|Matrosen) hatten (schon|bereits) gearbeitet.
+            target: Nautae iam labōrāverant.
+            mistakes:
+              - answer: Die Seeleute arbeiteten schon.
+                message: "labōrāv-era-nt ist Plusquamperfekt: Vorvergangenheit."
+            examples:
+              { accepted: [die Seeleute hatten schon gearbeitet], rejected: [Die Seeleute haben schon gearbeitet.] }
+
+      - type: text
+        text: Als Nächstes erzählt der Großvater eine ganz neue Geschichte – und springt dabei mitten hinein ins Präsens.

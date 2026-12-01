@@ -187,17 +187,17 @@ blocks:
           - cue: "labōrāre · 3. Person Plural"
             target: labōrāvērunt
             mistakes:
-              - answer: labōrāvunt
+              - answer: laboravunt
                 message: "Das Perfekt hat eigene Endungen: Die 3. Person Plural endet auf -ērunt."
           - cue: "tacēre · 1. Person Singular"
             target: tacuī
             mistakes:
-              - answer: tacēvī
+              - answer: tacevi
                 message: "In der e-Konjugation ist das Perfektkennzeichen meist u, und das ē fällt weg."
           - cue: "dormīre · 2. Person Singular"
             target: dormīvistī
             mistakes:
-              - answer: dormīvis
+              - answer: dormivis
                 message: "Die 2. Person Singular endet im Perfekt auf -istī."
           - cue: "posse · 3. Person Singular"
             target: potuit

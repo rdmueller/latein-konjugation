@@ -173,7 +173,7 @@ blocks:
           - cue: "servāre (servāvī)"
             target: servāvisse
             mistakes:
-              - answer: servāre
+              - answer: servare
                 message: "Das ist der Infinitiv Präsens. Der Infinitiv Perfekt endet auf -isse."
           - cue: "rapere (rapuī)"
             target: rapuisse

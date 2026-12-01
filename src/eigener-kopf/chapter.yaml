@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Verben mit eigenem Kopf
+summary: Die Formen von ferre, īre und velle, nōlle, mālle bilden und erkennen – mit ihren Zusammensetzungen.
+pages: [wiederholung, ferre, ire, velle-nolle-malle]
+selfAssessment:
+  pages:
+    - exercises:
+        - /eigener-kopf/ferre/#ferre-erkennen
+        - /eigener-kopf/ferre/#ferre-bauen
+        - /eigener-kopf/ire/#ire-komposita
+    - exercises:
+        - /eigener-kopf/ire/#ire-zerlegen
+        - /eigener-kopf/velle-nolle-malle/#velle-waehlen
+        - /eigener-kopf/velle-nolle-malle/#velle-bauen

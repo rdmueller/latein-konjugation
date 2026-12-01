@@ -201,17 +201,17 @@ blocks:
             mistakes:
               - answer: cupibam
                 message: "cupere ist gemischt: Stamm cupi-, Tempuszeichen -ēba-."
-              - answer: cupiēbō
+              - answer: cupiebo
                 message: "Im Imperfekt endet die 1. Person Singular auf -m."
           - cue: "posse · 3. Person Singular"
             target: poterat
             mistakes:
-              - answer: possēbat
+              - answer: possebat
                 message: "posse bildet das Imperfekt aus pot- und den Imperfektformen von esse."
           - cue: "petere · 1. Person Plural"
             target: petēbāmus
             mistakes:
-              - answer: petbāmus
+              - answer: petbamus
                 message: "In der konsonantischen Konjugation heißt das Tempuszeichen -ēba-."
 
       - type: language-task

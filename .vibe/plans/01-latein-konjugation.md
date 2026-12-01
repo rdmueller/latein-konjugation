@@ -439,7 +439,7 @@ Kapitel 2 braucht nur Bausteine aus Kapitel 1: keine eigene Wiederholung.
 - [x] **Checkpoint:** list. Open the listing pull request as skill `lernapps-listing` says, without asking first: the
       pull request is the review. See it to "bestanden", then show the creator the pull request and its result.
       Creator: Der Eintrag mit commit: 3398f87… liegt im Fork, Listing-Prüfung bestanden; den Listing-PR stellt der Mensch.
-- [ ] If the plan changed since its last push, commit it on `main` and push again.
+- [x] If the plan changed since its last push, commit it on `main` and push again.
 
 ### Entry draft
 

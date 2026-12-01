@@ -1,0 +1,243 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: "velle, nōlle, mālle: wollen, nicht wollen, lieber wollen"
+description: Die Formen von velle, nōlle und mālle im Präsens und Imperfekt erkennen und übersetzen.
+competencies: [velle-nolle-malle]
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer will was?
+    blocks:
+      - type: text
+        text: |
+          Am nächsten Tag soll es wieder zum Forum gehen – und es gibt Streit.
+
+          **Lucius:** „Ad forum īre volō!“ – „Ich will zum Forum gehen!“
+
+          **Tullia:** „Ego nōlō. Domī manēre mālō.“
+
+          Du kennst den Infinitiv und die Verben mit Infinitiv-Ergänzung wie posse. Nach dieser Seite erkennst und
+          übersetzt du die Formen von velle (wollen), nōlle (nicht wollen) und mālle (lieber wollen).
+      - type: single-choice
+        id: nolo-heisst
+        text: "volō heißt „ich will“. Was heißt dann nōlō?"
+        options:
+          - text: ich will nicht
+            correct: true
+            info: "nōlō ist aus nē (nicht) und volō zusammengewachsen."
+          - text: ich will lieber
+            correct: false
+            info: „Ich will lieber“ heißt mālō – das sagt Tullia im zweiten Satz.
+          - text: ich kann nicht
+            correct: false
+            info: „Ich kann nicht“ hieße nōn possum.
+        explanation: Wie posse stehen auch velle, nōlle und mālle oft mit einem Infinitiv – hier īre und manēre.
+
+  - type: section
+    id: baukasten
+    title: Der Baukasten – ein Stamm mit drei Vokalen
+    blocks:
+      - type: text
+        text: |
+          Der Stamm von **velle** wechselt den Vokal: **vol-** vor Vokalen und vor l (volō, volumus, volunt, volēbam),
+          **vul-** vor t (vult, vultis, ohne Bindevokal) und **vel-** in der Grundform velle. **vīs** (du willst) ist eine
+          eigene Form. Das Imperfekt geht regelmäßig: **vol-ēba-m** (ich wollte). Die
+          Grundform vel-le hat -le statt -re – auch das ist ein Lautgesetz, das du nur wiedererkennen musst.
+
+          **nōlle** (nicht wollen) ist aus nē + velle entstanden, **mālle** (lieber wollen) aus magis (mehr) + velle.
+          Ihre Imperfekte: nōlēbam, mālēbam. Das Perfekt bilden alle drei mit u: voluī, nōluī, māluī.
+
+          Alle drei stehen gern mit einem Infinitiv: **Lūcius īre vult.** – Lucius will gehen.
+      - type: figure
+        image: images/baukasten-velle.svg
+        alt: "Drei Zeilen: vol und ō neben vul und t; nōl und ō neben māl und ō; vol, ēba und m neben vel und le."
+        caption: Der blaue Stamm wechselt zwischen vol-, vul- und vel-; nōl- und māl- sind Zusammensetzungen.
+        source: eigene Zeichnung
+        licence: CC-BY-4.0
+      - type: table
+        caption: Präsens von velle
+        header: [Singular, Plural]
+        rows:
+          - ["volō – ich will", "volumus – wir wollen"]
+          - ["vīs – du willst", "vultis – ihr wollt"]
+          - ["vult – er, sie, es will", "volunt – sie wollen"]
+      - type: table
+        caption: Präsens von nōlle und mālle
+        header: [nōlle (nicht wollen), mālle (lieber wollen)]
+        rows:
+          - [nōlō, mālō]
+          - [nōn vīs, māvīs]
+          - [nōn vult, māvult]
+          - [nōlumus, mālumus]
+          - [nōn vultis, māvultis]
+          - [nōlunt, mālunt]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              Wo velle vul- oder vīs hat, steht bei nōlle nōn + Form von velle (nōn vīs, nōn vult, nōn vultis). mālle
+              hat dort māv- (māvīs, māvult, māvultis).
+
+  - type: section
+    id: woerter
+    title: Wörter für die Übungen
+    blocks:
+      - type: text
+        text: Sprich vult mit kurzem u, vīs mit langem i.
+      - type: vocabulary
+        caption: Neue Wörter
+        languages: { source: de, target: la }
+        entries:
+          - target: volō
+            source: wollen
+            forms: [velle, voluī]
+          - target: nōlō
+            source: nicht wollen
+            forms: [nōlle, nōluī]
+          - target: mālō
+            source: lieber wollen
+            forms: [mālle, māluī]
+          - target: lūdō
+            source: spielen
+            forms: [lūdere, lūsī, lūsum]
+          - target: maneō
+            source: bleiben
+            forms: [manēre, mānsī, mānsum]
+          - target: dormiō
+            source: schlafen
+            forms: [dormīre, dormīvī, dormītum]
+          - target: domī
+            source: zu Hause
+          - target: forum
+            source: das Forum
+            gender: n
+            forms: [ad forum (zum Forum)]
+
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: velle-zuordnen
+        text: Was heißt die Form? Ordne zu.
+        pairs:
+          - { left: vult, right: "er, sie, es will" }
+          - { left: nōlunt, right: sie wollen nicht }
+          - { left: māvīs, right: du willst lieber }
+          - { left: volumus, right: wir wollen }
+          - { left: vultis, right: ihr wollt }
+        explanation: "vol- und vul- gehören zu velle, nōl- zu nōlle, māl- und māv- zu mālle."
+
+      - type: language-task
+        id: velle-waehlen
+        task: Wähle die passende Form.
+        languages: { source: de, target: la }
+        mode: choice
+        items:
+          - source: Lucius will zum Forum gehen.
+            target: Lūcius ad forum īre [vult].
+            distractors: [[volunt, vīs]]
+            mistakes:
+              - answer: volunt
+                message: "-nt zeigt die 3. Person Plural. Lucius ist eine Person."
+              - answer: vīs
+                message: "vīs ist die 2. Person Singular: du willst."
+          - source: Tullia und Lucius wollen spielen.
+            target: Tullia et Lūcius lūdere [volunt].
+            distractors: [[vult, volumus]]
+            mistakes:
+              - answer: vult
+                message: "Tullia und Lucius sind zwei: 3. Person Plural."
+              - answer: volumus
+                message: "-mus zeigt die 1. Person Plural (wir)."
+
+      - type: language-task
+        id: velle-tabelle
+        task: Ergänze das Imperfekt von nōlle. Längenzeichen musst du nicht schreiben.
+        languages: { source: de, target: la }
+        mode: table
+        form: { accents: ok }
+        table:
+          caption: nōlle im Imperfekt
+          header: [Singular, Plural]
+          rows:
+            - [nōlēbam, "[nōlēbāmus]"]
+            - ["[nōlēbās]", nōlēbātis]
+            - ["[nōlēbat]", "[nōlēbant]"]
+
+      - type: vue-component
+        id: velle-bauen
+        component: Baukasten
+        props:
+          steine: { data: steine }
+          deineForm: "Deine Form: {form}"
+          trennen: "Trennstrich nach dem {n}. Buchstaben ({b})"
+          zuViele: "Diese Form hat nur {n} Steine."
+          aufgaben:
+            - modus: bauen
+              auftrag: "Baue die Form: ich wollte."
+              teile: [{ art: stamm, text: vol }, { art: tempus, text: ēba }, { art: endung, text: m }]
+              wahl: [[vul, vol], [ēba, ba], [ō, m]]
+              regeln: &regeln-velle
+                - "Im Imperfekt heißt der Stamm von velle vol‑."
+                - "Das Imperfekt von velle hat das Tempuszeichen ‑ēba‑."
+                - "Im Imperfekt endet die 1. Person Singular auf ‑m."
+            - modus: bauen
+              auftrag: "Baue die Form: er will."
+              teile: [{ art: stamm, text: vul }, { art: endung, text: t }]
+              wahl: [[vol, vul], [it, t]]
+              regeln:
+                - "Vor ‑t und ‑tis heißt der Stamm von velle vul‑."
+                - "Bei velle hängt das ‑t ohne Bindevokal am Stamm."
+            - modus: bauen
+              auftrag: "Baue die Form: ich will lieber."
+              teile: [{ art: stamm, text: māl }, { art: endung, text: ō }]
+              wahl: [[nōl, māl], [ō, m]]
+              regeln:
+                - "nōl‑ heißt „nicht wollen“, māl‑ „lieber wollen“."
+                - "Im Präsens endet die 1. Person Singular auf ‑ō."
+        examples:
+          accepted: [{ answer: [vol, ēba, m], seed: 1 }, { answer: [vul, t], seed: 2 }]
+          rejected: [{ answer: [vul, ēba, m], seed: 1 }, { answer: [vol, t], seed: 2 }]
+
+      - type: true-false
+        id: mavult
+        text: māvult heißt „er will nicht“.
+        answer: false
+        hint: Zu welchem Verb gehört māv-?
+        explanation: "māvult gehört zu mālle: er will lieber. „Er will nicht“ heißt nōn vult."
+
+      - type: language-task
+        id: velle-uebersetzen
+        task: Wer will was? Übersetze ins Deutsche.
+        languages: { source: de, target: la }
+        direction: to-source
+        form: { punctuation: ok, case: ok }
+        items:
+          - source: Tullia will lieber (zu Hause|daheim) bleiben.
+            target: Tullia domī manēre māvult.
+            accepted:
+              - Tullia bleibt lieber zu Hause.
+              - Tullia möchte lieber zu Hause bleiben.
+              - Tullia möchte lieber daheim bleiben.
+              - Tullia bleibt lieber daheim.
+            mistakes:
+              - answer: Tullia will nicht zu Hause bleiben.
+                message: "māvult gehört zu mālle: lieber wollen."
+            examples: { accepted: [tullia will lieber zu hause bleiben], rejected: [Tullia will zu Hause bleiben.] }
+          - source: (Der Großvater|Opa) wollte schlafen.
+            target: Avus dormīre volēbat.
+            mistakes:
+              - answer: Der Großvater will schlafen.
+                message: "vol-ēba-t ist Imperfekt: Vergangenheit."
+            examples: { accepted: [der Großvater wollte schlafen], rejected: [Der Großvater konnte schlafen.] }
+
+  - type: section
+    id: rueckblick
+    title: "Rückblick: Kapitel 4"
+    blocks:
+      - type: text
+        text: |
+          ferre, īre und velle haben ihren eigenen Kopf: ferre lässt den Bindevokal weg und hat im Perfekt tul-, īre
+          kommt mit einem Buchstaben als Stamm aus, velle wechselt zwischen vol-, vul- und vel-. Dein Baukasten hilft
+          trotzdem: Endungen, Tempuszeichen und Perfekt-Endungen sind die bekannten. Später kommt noch die Zukunft dazu.

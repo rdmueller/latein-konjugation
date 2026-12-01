@@ -192,12 +192,12 @@ blocks:
           - cue: "terrēre · 1. Person Singular"
             target: terreō
             mistakes:
-              - answer: terrō
+              - answer: terro
                 message: "In der e-Konjugation bleibt das e vor -ō erhalten."
           - cue: "narrāre · 1. Person Singular"
             target: narrō
             mistakes:
-              - answer: narraō
+              - answer: narrao
                 message: "In der a-Konjugation verschwindet das a vor -ō."
           - cue: "timēre · 2. Person Plural"
             target: timētis
