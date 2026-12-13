@@ -246,33 +246,58 @@ velle/nōlle/mālle (Stufe 7-8, Kapitel 3 und 4).
       as it says. Commit.
 - [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: Danke – PR #3, CI und Vorschau selbst geprüft. Entry übernehme ich mit „die wichtigsten Arten, ein Perfekt zu bilden“. Merge liegt jetzt beim Menschen.
+- [x] (skipped: Squash-Merge von PR #3 hat der Mensch gemacht (0b2c4ef); Pages-Lauf auf main: app, deploy success) Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Listing-PR stellt der Orchestrator/Mensch über den Fork; Entry-Änderung übergeben) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
-- [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
+- [x] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
+      Creator: Listing-PR lernapps/apps#1100 aktualisiert, Listing-Prüfung bestanden; Merge entscheidet lernapps.net.
 - [ ] If the plan changed since its last push, commit it on `main` and push again.
 
 ## Retrospective
 
-<!-- At the end of Commit. Facts, short, no names. Read by review and evals. -->
+### Entry change
+
+Vom Creator übernommen (im Fork, Listing-PR stellt der Mensch):
+
+```yaml
+grades: [6, 7, 8, 9]
+summary: >-
+  Du baust lateinische Verbformen aus Steinen: Stamm, Bindevokal, Tempuszeichen und Personalendung. Du bildest und
+  bestimmst Formen im Präsens, Imperfekt, Perfekt und Plusquamperfekt, auch von esse und posse, Grundform und
+  Befehlsform, nennst Stammformen und erkennst die wichtigsten Arten, ein Perfekt zu bilden. Du deutest in Erzählungen
+  Imperfekt, Perfekt und historisches Präsens und lernst die eigenwilligen Verben ferre, īre und velle, nōlle, mālle
+  kennen.
+commit: 0b2c4efabb6ffe6bfd41ee470fc2bc0be1369fbf
+```
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+commit; Checkpoints Recherche+Plan (gemeinsam), Musterseite und Veröffentlichen bestanden; veröffentlicht durch den
+Menschen (Squash-Merge 0b2c4ef), Deploy geprüft (alle 8 neuen Seiten und 3 Selbsteinschätzungen live, 360 px).
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+4: (1) Freigabe des Tooling-Updates durch den Menschen; (2) Musterseite freigegeben, Hinweis deutsche Namen ohne
+Makron; (3) Prüfauftrag „Präsens = Perfekt“ nach dem respondit-Fund; (4) Abnahme Veröffentlichen, Entry mit „die
+wichtigsten Arten“.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+- Merkmal des Perfektstamms als Unterstreichung; Zeitleisten-Darstellung (Quadrat für Plusquamperfekt, Ringe für das
+  historische Präsens) – vom Creator bestätigt.
+- Dialog statt Bildszenen für Stufe 7-8; Piraten-Geschichte aus der Kindheit des Großvaters; Gang zum Forum.
+- īre ohne Futur, Perfekt von velle nur genannt; Tabellen-Übungen fragen das Imperfekt ab statt der gedruckten
+  Präsens-Tabelle.
+- Neuer optionaler Prop `platz` in der Komponente Baukasten (neutraler Platz), nach dem Lernenden-Check.
+- Fehlermeldungen ohne Makron in allen Kapiteln (Runtime vergleicht sie wörtlich) – betraf auch Kapitel 1–2.
+- Fehler aus der Musterseite (respondit als Präsens) erst in der Gesamtprüfung gefunden und korrigiert.
